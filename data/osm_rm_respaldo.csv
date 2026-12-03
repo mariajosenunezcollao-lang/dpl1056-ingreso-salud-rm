@@ -1,0 +1,2233 @@
+osm_tipo,osm_id,lat,lon,tipo,nombre,comuna_dir
+node,240434655,-33.376238,-70.5250533,Farmacia,Farmacias Ahumada,Las Condes
+node,252853201,-33.4186414,-70.572086,Farmacia,Farmacias Ahumada,Las Condes
+node,252952749,-33.4264296,-70.57693,Farmacia,SalcoBrand,Las Condes
+node,253282925,-33.4401028,-70.8415256,Farmacia,Farmacias Ahumada,
+node,255469268,-33.4265433,-70.6021662,Farmacia,Farmacias Ahumada,Providencia
+node,273501434,-33.4151386,-70.5850271,Farmacia,Cruz Verde,Las Condes
+node,318271242,-33.609141,-70.5761765,Farmacia,Farmacia Roubillard,
+node,318381821,-33.6120271,-70.5760603,Clínica o centro de salud,Integramédica,
+node,330051401,-33.5688879,-70.5569443,Clínica o centro de salud,Integramedica Tobalaba,Puente Alto
+node,336139653,-33.4172998,-70.5527189,Farmacia,Cruz Verde,Las Condes
+node,338511099,-33.5764518,-70.5809003,Consulta médica,Centro de Diagnostico y Tratamiento,
+node,338511118,-33.5745464,-70.5813935,Hospital,Hospital de Niños,
+node,343480339,-33.4251486,-70.5647485,Farmacia,Farmacias Ahumada,Las Condes
+node,388029201,-33.6102283,-70.5759643,Farmacia,Farmacia Estrella,
+node,394948393,-33.4110287,-70.5763604,Farmacia,Cruz Verde,Las Condes
+node,394952102,-33.4281512,-70.5937689,Farmacia,Farmacia Lido,Providencia
+node,403750576,-33.4162944,-70.5929242,Farmacia,Cruz Verde,Las Condes
+node,428831242,-33.4246145,-70.5923034,Farmacia,SalcoBrand,Las Condes
+node,450414507,-33.4152789,-70.6014766,Farmacia,Cruz Verde,Las Condes
+node,450414510,-33.415095,-70.6016454,Farmacia,SalcoBrand,Las Condes
+node,454044406,-33.4215272,-70.6098437,Farmacia,Cruz Verde,Providencia
+node,454063242,-33.4221372,-70.6081311,Farmacia,Cruz Verde,Providencia
+node,454070215,-33.4223664,-70.609443,Farmacia,Cruz Verde,Providencia
+node,460180316,-33.3557615,-70.51723,Farmacia,Cruz Verde,Lo Barnechea
+node,565540653,-33.6012228,-70.5790751,Farmacia,Cruz Verde,
+node,570975181,-33.4404241,-70.6686562,Farmacia,Cruz Verde,
+node,572686001,-33.4274659,-70.6174573,Farmacia,Cruz Verde,Providencia
+node,576094864,-33.4276163,-70.617703,Farmacia,Farmacias del Doctor Simi,Providencia
+node,577427289,-33.4232939,-70.6124086,Farmacia,Cruz Verde,Providencia
+node,577449523,-33.4224606,-70.6112252,Farmacia,SalcoBrand,Providencia
+node,581119243,-33.5354113,-70.5934437,Farmacia,Farmacias Ahumada,
+node,582617341,-33.4278345,-70.6182377,Farmacia,RpFARMA,Providencia
+node,582707033,-33.4236144,-70.5785042,Farmacia,Cruz Verde,Las Condes
+node,583063584,-33.4258019,-70.6138527,Farmacia,Cruz Verde,Providencia
+node,583358969,-33.3622911,-70.5149047,Farmacia,Farmacias Ahumada,Lo Barnechea
+node,598506982,-33.426303,-70.6147372,Farmacia,Farmacia Aravil,Santiago
+node,668455176,-33.4255559,-70.6178673,Clínica o centro de salud,Clínica Costanera,Providencia
+node,668459104,-33.4250023,-70.6189398,Farmacia,,Providencia
+node,671603618,-33.4550525,-70.598484,Farmacia,Farmacias Ahumada,Ñuñoa
+node,671635877,-33.4649337,-70.5978876,Farmacia,SalcoBrand,Ñuñoa
+node,673030151,-33.4294364,-70.6218069,Farmacia,Farmacia Tajamar,Providencia
+node,673031987,-33.4307412,-70.6228769,Farmacia,La Botica Natural,Providencia
+node,678963208,-33.466062,-70.5880432,Farmacia,Farmacias Ahumada,Ñuñoa
+node,685013520,-33.4145884,-70.5977274,Farmacia,Cruz Verde,Las Condes
+node,685013599,-33.4137767,-70.5843307,Farmacia,Cruz Verde,Las Condes
+node,685859034,-33.3914307,-70.5461657,Farmacia,Farmacias Ahumada,
+node,685930009,-33.428148,-70.5400451,Farmacia,Farmacias Ahumada,Las Condes
+node,685956695,-33.4302659,-70.5782294,Farmacia,Cruz Verde,Las Condes
+node,685956696,-33.4304002,-70.5783474,Farmacia,Farmacias Ahumada,Las Condes
+node,685956701,-33.4095794,-70.5671949,Farmacia,Farmacias Ahumada,Las Condes
+node,685956705,-33.4013067,-70.5607581,Farmacia,Farmacias Ahumada,Las Condes
+node,685956707,-33.4015068,-70.5157857,Farmacia,Farmacias Ahumada,Las Condes
+node,685958679,-33.4921863,-70.6178069,Farmacia,Damyfar,
+node,685958680,-33.4918047,-70.6169244,Farmacia,Farmacias Ahumada,
+node,702558046,-33.4277357,-70.6188483,Farmacia,Bioformula Farmacia,Providencia
+node,703490680,-33.4165533,-70.5941798,Farmacia,Farmacias Ahumada,Las Condes
+node,703863617,-33.4341712,-70.626172,Farmacia,Cruz Verde,Providencia
+node,704144570,-33.4236798,-70.6121846,Farmacia,Farmacias Ahumada,Providencia
+node,763653871,-33.4095703,-70.5687008,Farmacia,Cruz Verde,Las Condes
+node,768975527,-33.4331388,-70.6173404,Farmacia,Farmacia Lembach,Providencia
+node,770561273,-33.4094524,-70.5708023,Farmacia,Cruz Verde,Las Condes
+node,823646672,-33.3763364,-70.5448948,Farmacia,Cruz Verde,
+node,861815305,-33.4137549,-70.5824649,Farmacia,Cruz Verde,Las Condes
+node,867951488,-33.5938618,-70.7055737,Farmacia,SalcoBrand,San Bernardo
+node,867951533,-33.4515837,-70.6801104,Farmacia,SalcoBrand,Estación Central
+node,867951547,-33.4106374,-70.5745636,Farmacia,SalcoBrand,Las Condes
+node,867951554,-33.4397388,-70.6510162,Farmacia,SalcoBrand,Santiago
+node,867951604,-33.3587789,-70.5159616,Farmacia,Cruz Verde,Lo Barnechea
+node,867951613,-33.4375353,-70.6356283,Farmacia,Ecofarmacias,Santiago
+node,867951637,-33.4117944,-70.5608712,Farmacia,SalcoBrand,Las Condes
+node,867951663,-33.3897496,-70.5456739,Farmacia,SalcoBrand,Las Condes
+node,867951721,-33.5725498,-70.5826424,Farmacia,SalcoBrand,Puente Alto
+node,867951741,-33.4446344,-70.6575797,Farmacia,SalcoBrand,Santiago
+node,867951810,-33.4906721,-70.6509548,Farmacia,SalcoBrand,San Miguel
+node,867951833,-33.4540564,-70.6073134,Farmacia,SalcoBrand,Ñuñoa
+node,867951887,-33.3520536,-70.5186413,Farmacia,SalcoBrand,Lo Barnechea
+node,867951955,-33.5255802,-70.5974843,Farmacia,SalcoBrand,La Florida
+node,867952034,-33.519272,-70.6008493,Farmacia,La Botika,La Florida
+node,867952102,-33.4282564,-70.6194612,Farmacia,SalcoBrand,Providencia
+node,867952106,-33.4096117,-70.5689863,Farmacia,SalcoBrand,Las Condes
+node,867952129,-33.4385748,-70.6509212,Farmacia,SalcoBrand,Santiago
+node,867952139,-33.3476569,-70.5424242,Farmacia,SalcoBrand,Lo Barnechea
+node,867952151,-33.5103395,-70.7580385,Farmacia,SalcoBrand,Maipú
+node,867952171,-33.4307199,-70.6473597,Farmacia,SalcoBrand,Recoleta
+node,867952197,-33.4427841,-70.6476378,Farmacia,SalcoBrand,Santiago
+node,867952221,-33.4541688,-70.6032304,Farmacia,SalcoBrand,Ñuñoa
+node,867952384,-33.355181,-70.5323809,Farmacia,SalcoBrand,Lo Barnechea
+node,867952499,-33.4237768,-70.6121618,Farmacia,Farmacias Carmen,Providencia
+node,867952530,-33.7327718,-70.7397103,Farmacia,Farmacias SalcoBrand,Buin
+node,867952558,-33.5454833,-70.6684771,Farmacia,La Bótica,El Bosque
+node,867952579,-33.3509984,-70.5098849,Farmacia,SalcoBrand,Lo Barnechea
+node,867952590,-33.4350999,-70.6261421,Farmacia,SalcoBrand,Providencia
+node,867952594,-33.4369208,-70.648731,Farmacia,Cruz Verde,Santiago
+node,867952598,-33.4436498,-70.7573724,Farmacia,SalcoBrand,Pudahuel
+node,867952614,-33.5825863,-70.6317967,Farmacia,SalcoBrand,La Pintana
+node,867952615,-33.418398,-70.5517781,Farmacia,SalcoBrand,Las Condes
+node,867952633,-33.3982949,-70.5511361,Farmacia,SalcoBrand,Las Condes
+node,867952660,-33.5481773,-70.5687395,Farmacia,SalcoBrand,La Florida
+node,867952683,-33.4433038,-70.649878,Farmacia,SalcoBrand,Santiago
+node,867952717,-33.4543517,-70.6016324,Farmacia,SalcoBrand,Ñuñoa
+node,867952951,-33.5701711,-70.5572525,Farmacia,SalcoBrand,Puente Alto
+node,867952974,-33.4204089,-70.6560857,Farmacia,SalcoBrand,Independencia
+node,867952985,-33.4283789,-70.5407851,Farmacia,SalcoBrand,Las Condes
+node,867952995,-33.4042842,-70.7057002,Farmacia,SalcoBrand,Renca
+node,867953001,-33.3826528,-70.5351476,Farmacia,SalcoBrand,Vitacura
+node,867953024,-33.3883562,-70.5678454,Farmacia,SalcoBrand,Vitacura
+node,867953069,-33.5120691,-70.7558522,Farmacia,SalcoBrand,Maipú
+node,867953083,-33.392575,-70.5151767,Farmacia,SalcoBrand,Las Condes
+node,867953137,-33.4760502,-70.5438446,Farmacia,SalcoBrand,Peñalolén
+node,867953144,-33.4392106,-70.6480712,Farmacia,SalcoBrand,Santiago
+node,867953151,-33.3923099,-70.5729387,Farmacia,SalcoBrand,Vitacura
+node,867953182,-33.5398074,-70.5916,Farmacia,SalcoBrand,La Florida
+node,867953336,-33.4255981,-70.613468,Farmacia,SalcoBrand,Providencia
+node,867953431,-33.4557985,-70.5866243,Farmacia,SalcoBrand,Ñuñoa
+node,867953509,-33.3739486,-70.5194175,Farmacia,SalcoBrand,Las Condes
+node,867953560,-33.4217924,-70.6095256,Farmacia,SalcoBrand,Providencia
+node,867953593,-33.449231,-70.6738939,Farmacia,SalcoBrand,Santiago
+node,867953601,-33.4429872,-70.6481816,Farmacia,Farmacias del Dr. Simi,Santiago
+node,867953620,-33.5101,-70.7730581,Farmacia,SalcoBrand,Maipú
+node,867953717,-33.4305166,-70.5784869,Farmacia,SalcoBrand,Las Condes
+node,867953737,-33.4292804,-70.6187306,Farmacia,SalcoBrand,Providencia
+node,889424147,-33.6848191,-71.2137166,Farmacia,Farmacias Ahumada,
+node,889424186,-33.6865638,-71.2153879,Farmacia,SalcoBrand,
+node,889424380,-33.6881598,-71.2152597,Farmacia,Farmacia Prieto,
+node,889424483,-33.6873258,-71.2155219,Farmacia,Cruz Verde,
+node,890537558,-33.4402089,-70.6454462,Farmacia,Farmacia Manríquez,Santiago
+node,890551387,-33.4402821,-70.6465234,Farmacia,Galenica,
+node,890724883,-33.4036853,-70.6322656,Farmacia,Cruz Verde,
+node,891226877,-33.5610697,-70.5857576,Farmacia,SalcoBrand,La Florida
+node,896707294,-33.5952308,-70.5904097,Farmacia,SalcoBrand,
+node,923066886,-33.3972239,-70.5823636,Farmacia,Farmacias Ahumada,Vitacura
+node,938407728,-33.407857,-70.5649769,Farmacia,Cruz Verde,
+node,945341843,-33.3920014,-70.5928068,Farmacia,Farmacias Ahumada,Vitacura
+node,946189925,-33.4167178,-70.5949366,Farmacia,SalcoBrand,Las Condes
+node,950843034,-33.6795986,-70.9784926,Clínica o centro de salud,Cruz Roja Chilena El Monte,
+node,968887899,-33.4996769,-70.6541342,Farmacia,Farmacias Ahumada,San Miguel
+node,977463766,-33.4574207,-70.6051892,Farmacia,Farmacias Ahumada,
+node,977659826,-33.4533129,-70.5717333,Farmacia,Cruz Verde,Ñuñoa
+node,979570778,-33.4459872,-70.6573803,Farmacia,Cruz Verde,Santiago
+node,987506756,-33.4452798,-70.6196079,Farmacia,Cruz Verde,Providencia
+node,990116928,-33.4108196,-70.5670131,Clínica o centro de salud,Integramédica Manquehue,Las Condes
+node,999676113,-33.445421,-70.6552148,Farmacia,Farmacias del Dr. Simi,Santiago
+node,1002623810,-33.5209325,-70.5999669,Farmacia,Farmacias del Dr. Simi,
+node,1019362106,-33.5714824,-70.5849957,Farmacia,SalcoBrand,
+node,1019362551,-33.5714232,-70.5845371,Farmacia,Cruz Verde,
+node,1019363877,-33.5670121,-70.5858549,Farmacia,Farmacia Herrera,La Florida
+node,1019367043,-33.5541407,-70.6026563,Farmacia,Cruz Verde,
+node,1019374497,-33.5176888,-70.5971313,Farmacia,Farmacias Ahumada,La Florida
+node,1019374605,-33.5169464,-70.5982149,Farmacia,Farmacias Ahumada,La Florida
+node,1019374744,-33.5177604,-70.5973352,Farmacia,Cruz Verde,La Florida
+node,1019374882,-33.5182702,-70.5989874,Farmacia,Cruz Verde,La Florida
+node,1019374932,-33.5180287,-70.5992127,Farmacia,SalcoBrand,La Florida
+node,1019374966,-33.5187179,-70.5967784,Farmacia,Cruz Verde,
+node,1019374986,-33.5197411,-70.6021768,Farmacia,Farmacias Ahumada,
+node,1019375313,-33.5197318,-70.595108,Farmacia,Farmacias Ahumada,
+node,1034505275,-33.6350461,-70.5726177,Clínica o centro de salud,CESFAM José Manuel Balmaceda,Pirque
+node,1038538526,-33.3824119,-70.7298769,Farmacia,Farmacias Ahumada,
+node,1057696366,-33.5205036,-70.762968,Farmacia,Farmacias Ahumada,
+node,1066536243,-33.7506038,-71.1982167,Consulta médica,Posta de Salud Rural Pabellón,Pabellon
+node,1075291368,-33.45394,-70.6923521,Farmacia,Farmacias Ahumada,
+node,1085687292,-33.4110804,-70.5684979,Consulta médica,NovaVida,
+node,1085687437,-33.4112887,-70.5684229,Consulta médica,Cirujias Plasticas Acqua,
+node,1085687481,-33.4094873,-70.5683983,Farmacia,Knop,Las Condes
+node,1085687495,-33.40997,-70.5695094,Farmacia,FarPlus,Las Condes
+node,1098473816,-33.2852632,-70.6806153,Farmacia,Farmacias Ahumada,
+node,1110457871,-33.4167446,-70.5951489,Farmacia,Farmacia Knop,Las Condes
+node,1110829061,-33.390139,-70.5700716,Farmacia,Farmacias Ahumada,Vitacura
+node,1116111215,-33.4190602,-70.5721904,Farmacia,SalcoBrand,Las Condes
+node,1117902322,-33.3527819,-70.5205418,Farmacia,Farmacias Ahumada,Lo Barnechea
+node,1117919810,-33.3535854,-70.5209961,Farmacia,Farmacias Ahumada,Lo Barnechea
+node,1118043087,-33.3576626,-70.5143847,Clínica o centro de salud,Centro Medico Clínica Santa Maria,Lo Barnechea
+node,1119449032,-33.3445562,-70.5438554,Farmacia,Cruz Verde,Lo Barnechea
+node,1120410411,-33.4169751,-70.6045314,Farmacia,Farmacias Elemental,Las Condes
+node,1128530662,-33.3686678,-70.5010105,Farmacia,SalcoBrand,
+node,1128666788,-33.3559581,-70.5070675,Farmacia,Cruz Verde,Lo Barnechea
+node,1152653245,-33.4551096,-70.5927908,Farmacia,Cruz Verde,Ñuñoa
+node,1157142210,-33.5031235,-70.6766945,Farmacia,,
+node,1234321002,-33.6458444,-70.3498976,Consulta médica,Pabellón Central Doctor Octavio Gay Pasche,
+node,1234321004,-33.6438442,-70.3501873,Consulta médica,Sanatorio Elba Guarategua,
+node,1239443771,-33.4316795,-70.6095613,Farmacia,Valdani D,Providencia
+node,1240477893,-33.4198679,-70.6498384,Consulta médica,Clínica Psiquiátrica Universitaria,
+node,1246245854,-33.6177324,-70.5838869,Farmacia,Farmacia San Lázaro,Puente Alto
+node,1258972949,-33.4412716,-70.6391373,Farmacia,Farmacias del Dr. Simi,
+node,1258972950,-33.4436244,-70.6373414,Farmacia,Farmacias Manríquez,
+node,1258972979,-33.4427093,-70.6414795,Farmacia,Cruz Verde,
+node,1258973361,-33.440612,-70.6305761,Farmacia,Farmacias Ahumada,
+node,1259065986,-33.4335165,-70.6519712,Farmacia,Cruz Verde,
+node,1276405607,-33.9007593,-70.660437,Consulta médica,Posta de salud rural chada,Chada
+node,1277849805,-33.8762547,-70.8829065,Consulta médica,Posta de salud rural pintué,Paine
+node,1278535859,-33.4371545,-70.6587122,Farmacia,Farmacias Central,
+node,1278659100,-33.5166786,-70.7176543,Clínica o centro de salud,Integramédica,
+node,1278732757,-33.3662691,-70.6783403,Clínica o centro de salud,Integramédica,Huechuraba
+node,1287216103,-33.454353,-70.5798948,Farmacia,Los Orientales,Ñuñoa
+node,1296246736,-33.437818,-70.634821,Farmacia,Cruz Verde,
+node,1352156004,-33.3922861,-70.542183,Consulta médica,Sanar,
+node,1368126584,-33.3940923,-70.6204863,Farmacia,Cruz Verde,
+node,1395534494,-33.4535398,-70.6005099,Farmacia,Farmacias Ahumada,Ñuñoa
+node,1398782521,-33.4863072,-70.5781801,Farmacia,Cruz Verde,Peñalolén
+node,1476615454,-33.508481,-70.6137483,Farmacia,Cruz Verde,
+node,1477119627,-33.5098792,-70.6569233,Farmacia,Cruz Verde,
+node,1503969687,-33.4464549,-70.6441072,Clínica o centro de salud,Clínica Central,
+node,1516592944,-33.5057508,-70.6236114,Farmacia,,
+node,1538828527,-33.4365179,-70.7470969,Farmacia,Netfarma,
+node,1555786296,-33.2067295,-70.6761916,Hospital,Clínica Marcos Cornejo,
+node,1583512986,-33.4481868,-70.6104122,Farmacia,Cruz Verde,Ñuñoa
+node,1589058690,-33.4398973,-70.6245287,Farmacia,Farmacias Carmen,Providencia
+node,1620291797,-33.4546154,-70.5789728,Farmacia,Cruz Verde,Ñuñoa
+node,1661512416,-33.663779,-70.9287118,Farmacia,Farmacias del Dr. Simi,Talagante
+node,1666274430,-33.3513985,-70.6702734,Farmacia,Farmacias Ahumada,Huechuraba
+node,1686156671,-33.6635121,-70.9291715,Clínica o centro de salud,CESFAM Talagante,Talagante
+node,1696972509,-33.4429352,-70.6457304,Farmacia,Cruz Verde,
+node,1700949421,-33.450023,-70.5707438,Farmacia,Farmacias Ahumada,La Reina
+node,1702068315,-33.4410543,-70.6300481,Farmacia,Cruz Verde,
+node,1721061650,-33.4418437,-70.6505561,Farmacia,SalcoBrand,Santiago
+node,1723440549,-33.4534728,-70.6877882,Farmacia,Cruz Verde,
+node,1747224690,-33.4396931,-70.6522088,Farmacia,Cruz Verde,Santiago
+node,1747264994,-33.4351617,-70.6511075,Farmacia,Farmacias Ahumada,Santiago
+node,1749306442,-33.4849905,-70.59917,Farmacia,Farmacias del Dr. Simi,
+node,1754033579,-33.4419936,-70.6500281,Farmacia,Farmacia del Doctor Ahorro,Santiago
+node,1754033580,-33.4447411,-70.6567488,Farmacia,Cruz Verde,Santiago
+node,1754038246,-33.4390673,-70.657971,Farmacia,Cruz Verde,Santiago
+node,1760532991,-33.5345826,-70.5536721,Farmacia,Cruz Verde,
+node,1806326775,-33.5598405,-70.5515483,Farmacia,Cruz Verde,
+node,1814315304,-33.5577094,-70.5591529,Farmacia,SalcoBrand,
+node,1837167713,-33.5641451,-70.7958911,Consulta médica,Santa Rosa de Chena,
+node,1862267993,-33.3924774,-70.5805195,Farmacia,Cruz Verde,Vitacura
+node,1864995491,-33.5145639,-70.7913266,Farmacia,,
+node,1877106491,-33.5113651,-70.7559059,Farmacia,Farmacias del Dr. Simi,
+node,1905968659,-33.540352,-70.5718488,Farmacia,Cruz Verde,La Florida
+node,1905968678,-33.5433953,-70.5706221,Farmacia,Farmacias Ahumada,
+node,1905994261,-33.5355051,-70.5740032,Farmacia,SalcoBrand,
+node,1906188480,-33.5394907,-70.5835423,Farmacia,Cruz Verde,La Florida
+node,1940862955,-33.5244238,-70.7872846,Farmacia,Belén,
+node,1951912070,-33.4013711,-70.513992,Farmacia,Farmacias Ahumada,Las Condes
+node,2007227787,-33.4517577,-70.8503425,Farmacia,Farmacias Ahumada,
+node,2042681878,-33.551517,-70.6297941,Consulta médica,CESFAM La Granja Sur,
+node,2055372744,-33.4542565,-70.6023025,Farmacia,Cruz Verde,Ñuñoa
+node,2055969270,-33.4175276,-70.7413917,Clínica o centro de salud,,
+node,2056430758,-33.5995557,-70.5784829,Farmacia,Farmacia Olímpica,Puente Alto
+node,2063488508,-33.3944211,-70.5969695,Farmacia,Cruz Verde,Vitacura
+node,2063613342,-33.5279077,-70.7003935,Farmacia,Farmacia Gireno,
+node,2067537612,-33.4224792,-70.6948723,Consulta médica,SAPU Lo Franco,
+node,2070967179,-33.5100637,-70.7752905,Farmacia,Farmacia Mebal,
+node,2251281064,-33.3901353,-70.5867236,Farmacia,Farmacias Ahumada,Vitacura
+node,2312125610,-33.7316145,-70.7476455,Farmacia,Farmacia La Plaza,
+node,2318662596,-33.4055897,-70.7047778,Farmacia,Cruz Verde,Renca
+node,2394681358,-33.582168,-70.6014771,Farmacia,,
+node,2394681394,-33.5821725,-70.6009407,Farmacia,Farmacia Los Paltos,
+node,2412081988,-33.4400945,-70.6453945,Farmacia,La Cápsula,Santiago
+node,2428449891,-33.6793896,-70.9794211,Farmacia,San Juan,
+node,2450044741,-33.4480792,-70.5804123,Farmacia,Farmacias Ahumada,Ñuñoa
+node,2465467416,-33.5164819,-70.5446007,Consulta médica,Posta de salud rural las perdices,La Florida
+node,2473021877,-33.5281006,-70.7671737,Farmacia,,
+node,2491265667,-33.3986856,-70.597601,Farmacia,SalcoBrand,Vitacura
+node,2495730727,-33.4537059,-70.6499529,Farmacia,Damyfar,Santiago
+node,2498353605,-33.4148068,-70.5879506,Farmacia,Centro Médico,Las Condes
+node,2499929616,-33.4885844,-70.5499158,Farmacia,Farmacias Ahumada,Peñalolén
+node,2499933190,-33.4891966,-70.550308,Farmacia,SalcoBrand,Peñalolén
+node,2528365736,-33.5497722,-70.6722068,Farmacia,Cruz Verde,
+node,2528389650,-33.5383165,-70.6650306,Farmacia,SalcoBrand,
+node,2528389651,-33.538364,-70.6633857,Farmacia,Farmacias Ahumada,
+node,2528389652,-33.5386383,-70.6635056,Farmacia,SalcoBrand,
+node,2528389653,-33.5381877,-70.663754,Farmacia,Cruz Verde,
+node,2546270740,-33.4382728,-70.649568,Farmacia,SalcoBrand,
+node,2546270741,-33.4384249,-70.6495633,Farmacia,Cruz Verde,
+node,2548222160,-33.4678891,-70.7319206,Farmacia,Farmacias Ahumada,Pudahuel
+node,2584336818,-33.4397814,-70.6535974,Farmacia,La Botica Salcobrand,Santiago
+node,2625372556,-33.5313983,-70.775299,Farmacia,Farmacias Ahumada,
+node,2705122695,-33.4366047,-70.7465667,Farmacia,Carnicería El Productor,
+node,2781372762,-33.4168351,-70.5605455,Farmacia,SalcoBrand,Las Condes
+node,2782451734,-33.45096,-70.650616,Farmacia,FarmaEco,Santiago
+node,2823293276,-33.5173936,-70.6591122,Farmacia,Cruz Verde,La Cisterna
+node,2827865273,-33.4172934,-70.6007749,Farmacia,Farmacias Ahumada,Las Condes
+node,2831437605,-33.5789965,-70.5822661,Farmacia,Doctor Simi,
+node,2834026801,-33.5809139,-70.5810237,Farmacia,Salud Farma,Puente Alto
+node,2838589219,-33.4500779,-70.5704583,Clínica o centro de salud,Centro Médico La Reina - Clínica Santa María,La Reina
+node,2881717402,-33.3234459,-70.745956,Farmacia,SalcoBrand,
+node,2970887048,-33.4388594,-70.6542186,Farmacia,SalcoBrand,
+node,2976132109,-33.5056163,-70.6557635,Farmacia,SalcoBrand,
+node,2976132111,-33.5088697,-70.6570243,Farmacia,Farmacias Ahumada,
+node,3025951359,-33.4266153,-70.6114599,Farmacia,Farmacia Bio Cuba,Providencia
+node,3050343826,-33.4297255,-70.7404322,Farmacia,Farmacia Santo Thomas,
+node,3050343831,-33.4300399,-70.7386269,Farmacia,Farmacia José Joaquín Pérez,
+node,3050346337,-33.4294581,-70.7371547,Farmacia,Farmacia Dylan 2,
+node,3050346338,-33.4295542,-70.7358666,Farmacia,Cruz Verde,
+node,3056478085,-33.4364045,-70.7506119,Farmacia,Farmacia Efimar,
+node,3057374161,-33.4487175,-70.6525262,Farmacia,Cruz Verde,Santiago
+node,3058138092,-33.4499133,-70.6611506,Clínica o centro de salud,Clínica odontologica UDP,Santiago
+node,3058581690,-33.436401,-70.7328331,Farmacia,Farmacia San Francisco,
+node,3113214572,-33.4768736,-70.543159,Clínica o centro de salud,Consultorio Carol Urzúa Ibáñez,Peñalolén
+node,3117144674,-33.5933533,-70.5594673,Farmacia,Farmacias,
+node,3129620209,-33.4268792,-70.590936,Farmacia,SalcoBrand,Providencia
+node,3155504500,-33.4094652,-70.544243,Farmacia,SalcoBrand,Las Condes
+node,3208951383,-33.4195703,-70.7090237,Consulta médica,Consulta Médica,santiago
+node,3255063672,-33.430033,-70.5573896,Consulta médica,Consultorio Juan Palau,
+node,3259795986,-33.4790012,-70.6631693,Farmacia,Cruz Verde,
+node,3373310093,-33.5780623,-70.5795144,Consulta médica,Maternidad,
+node,3398926184,-33.5864168,-70.6295288,Farmacia,Cruz Verde,
+node,3468378579,-33.4440445,-70.7230228,Farmacia,SalcoBrand,
+node,3471408181,-33.4631744,-70.6205453,Farmacia,Redoxx,Ñuñoa
+node,3481174039,-33.4387766,-70.6724005,Clínica o centro de salud,Cesfam Ignacio Domeyko,Santiago
+node,3564562625,-33.6342816,-70.5706403,Farmacia,Cruz Verde,
+node,3566372068,-33.4316282,-70.7375276,Farmacia,Farmacia Eben Ezer,
+node,3573716195,-33.4361939,-70.754401,Farmacia,Farmacia FarmaOferta,Pudahuel
+node,3611023475,-33.436379,-70.7673805,Farmacia,Farmacia Catherinne II,
+node,3611029568,-33.442215,-70.7637684,Farmacia,Farmacia Las Princesas,
+node,3611036408,-33.4444354,-70.736084,Farmacia,Farmacias Espoz,
+node,3611282839,-33.4441981,-70.7248051,Farmacia,Farmacia Belén,
+node,3661015375,-33.4445791,-70.6366772,Farmacia,SalcoBrand,Santiago
+node,3661031900,-33.4443175,-70.6368492,Farmacia,,Santiago
+node,3677039330,-33.9765166,-71.4688557,Consulta médica,Posta de salud rural loica,
+node,3702280527,-33.5972643,-70.5098643,Farmacia,Cruz Verde,
+node,3712328728,-33.7205453,-70.5532001,Consulta médica,Consultorio El Principal,
+node,3712912625,-33.4462012,-70.6165026,Farmacia,,
+node,3725765524,-33.5163849,-70.658377,Farmacia,Farmacias del Dr. Simi,La Cisterna
+node,3725765625,-33.516217,-70.6588068,Farmacia,Farmacia Dr Ahorro,La Cisterna
+node,3725765626,-33.5177748,-70.6587707,Farmacia,Farmacias Manríquez,La Cisterna
+node,3725765640,-33.5168474,-70.659101,Clínica o centro de salud,Centro Médico Santa Elena,La Cisterna
+node,3823225786,-33.4463252,-70.6588662,Clínica o centro de salud,Vida Integra,
+node,3870188161,-33.4429507,-70.758438,Farmacia,Farmacia Espoz,
+node,3882182222,-33.4139208,-70.5809803,Clínica o centro de salud,Clínica Estética San Pascual,Las Condes
+node,3883484667,-33.7325484,-70.7426324,Clínica o centro de salud,Cruz Roja Chilena Buin,Buin
+node,3883504545,-33.7325266,-70.7428249,Farmacia,Farmacia Vida Productos Naturales Y Homeopatia,Buin
+node,3885322100,-33.7310827,-70.7410221,Clínica o centro de salud,Clínica Dental,Buin
+node,3885336838,-33.7305902,-70.7381327,Clínica o centro de salud,Clínica Odontológica,Buin
+node,3885339306,-33.7306135,-70.7374929,Consulta médica,Centro de Diálisis Neprocare Buin,Buin
+node,3885430653,-33.7320655,-70.7354312,Farmacia,Farmacias Ahumada,Buin
+node,3885476159,-33.7330683,-70.7385493,Farmacia,Farmacia Kurth,Buin
+node,3896578214,-33.5694932,-70.6731876,Farmacia,Belen Farmacias,El Bosque
+node,3896669759,-33.5721929,-70.6682335,Farmacia,Mar Azul,
+node,3900955217,-33.4520085,-70.6643253,Farmacia,Cruz Verde,
+node,3901844303,-33.4508432,-70.6609331,Farmacia,Farmacia Carmen,
+node,3911406732,-33.4410924,-70.5436215,Farmacia,SalcoBrand,La Reina
+node,3912598240,-33.4399204,-70.5359992,Farmacia,Cruz Verde,La Reina
+node,3987114539,-33.376519,-70.5673197,Farmacia,Cruz Verde,Vitacura
+node,4004797745,-33.6624842,-70.9253194,Farmacia,Farmacias Ahumada,Talagante
+node,4005708111,-33.6639244,-70.9293097,Farmacia,SalcoBrand,Talagante
+node,4005708129,-33.6643563,-70.929527,Farmacia,Cruz Verde,Talagante
+node,4005708291,-33.6641029,-70.9288552,Farmacia,Cruz Verde,
+node,4032937535,-33.3039545,-70.6670045,Farmacia,Farmacias Ahumada,Colina
+node,4039117832,-33.4574987,-70.715786,Farmacia,Cruz Verde,
+node,4073647469,-33.6196527,-70.5303193,Consulta médica,Posta de Salud Rural La Puntilla,
+node,4102780390,-33.4378163,-70.648424,Clínica o centro de salud,Laboratorios Médicos Santiago Centro,Santiago
+node,4103696995,-33.4228806,-70.6118069,Farmacia,Farmacias del Dr. Simi,Providencia
+node,4103743295,-33.4208258,-70.6078773,Farmacia,SalcoBrand,Providencia
+node,4107564497,-33.440314,-70.625637,Consulta médica,Fundación Oncológica,Santiago
+node,4137196890,-33.4255029,-70.6086889,Farmacia,Farmacia Ximena Polanco,
+node,4190095794,-33.430437,-70.6457367,Clínica o centro de salud,,
+node,4205083989,-33.4579273,-70.7070754,Farmacia,Farmacias del Dr. Simi,
+node,4286933855,-33.285245,-70.6772393,Farmacia,Cruz Verde,
+node,4286933857,-33.2858563,-70.6755434,Farmacia,SalcoBrand,
+node,4286937751,-33.285854,-70.6994346,Farmacia,Farmacias Ahumada,
+node,4286937753,-33.2780345,-70.7034808,Farmacia,SalcoBrand,
+node,4291316189,-33.4294778,-70.6191394,Farmacia,Cruz Verde,Providencia
+node,4319717389,-33.439661,-70.6529805,Consulta médica,Integramedica Centro,
+node,4331402389,-33.4478964,-70.6346613,Farmacia,Farmacias Ahumada,
+node,4345308890,-33.4720615,-70.6480614,Farmacia,Farmacia Arauco,
+node,4347800567,-33.4534365,-70.6608773,Farmacia,SalcoBrand,
+node,4347970491,-33.4566159,-70.6640025,Farmacia,La Torre,Santiago
+node,4362134851,-33.501802,-70.6807672,Farmacia,Farmacia Popular Dr. Juan Carlos Concha Gutiérrez,
+node,4362779899,-33.4028403,-71.1291808,Farmacia,Cruz Verde,Curacaví
+node,4380809993,-33.6235252,-70.7995775,Farmacia,Cruz Verde,Calera de Tango
+node,4393972092,-33.4731434,-70.6482109,Farmacia,Farmacias del Dr. Simi,
+node,4394238102,-33.4049001,-70.5730618,Farmacia,SalcoBrand,Las Condes
+node,4395328702,-33.4376886,-70.6444916,Farmacia,Manrriquez,
+node,4395410191,-33.4372922,-70.6412228,Farmacia,Manríquez,
+node,4398716397,-33.4681453,-70.6702274,Clínica o centro de salud,CESFAM Arauco,
+node,4401614813,-33.4857732,-70.599189,Farmacia,SalcoBrand,Macul
+node,4406278889,-33.4617374,-70.6554967,Consulta médica,Doctor Benjamín Cousiño,Santiago
+node,4411598793,-33.4180654,-70.6030152,Clínica o centro de salud,Clini Salud,Providencia
+node,4419795110,-33.4166118,-70.6006102,Farmacia,SalcoBrand,Las Condes
+node,4422872395,-33.415814,-70.604455,Farmacia,Cruz Verde,Las Condes
+node,4422876244,-33.427915,-70.622488,Clínica o centro de salud,GESMED,Providencia
+node,4422994747,-33.4916318,-70.6668599,Farmacia,Farmacias del Dr. Simi,Pedro Aguirre Cerda
+node,4423871278,-33.4780765,-70.7568019,Farmacia,Cruz Verde,Santiago
+node,4423963799,-33.413907,-70.6396367,Farmacia,Farmacia Gandana,
+node,4423964229,-33.4207023,-70.6076031,Farmacia,Farmacias del Dr. Simi,Providencia
+node,4423986898,-33.4221448,-70.6447176,Farmacia,,
+node,4424011470,-33.4295117,-70.6468353,Farmacia,Farmacias del Dr. Simi,
+node,4424022498,-33.430423,-70.6471833,Clínica o centro de salud,Centro Medico,
+node,4424173028,-33.4280273,-70.6467807,Farmacia,Farmacia La Botica Cubana,
+node,4424240541,-33.5312149,-70.6051033,Farmacia,Farmacias,
+node,4424273150,-33.2383306,-70.6955594,Farmacia,Farmacias Ahumada,
+node,4424331000,-33.3996143,-70.6289833,Farmacia,Farmacias Torres,
+node,4424358678,-33.4211179,-70.6090926,Farmacia,Farmacias Knop,Providencia
+node,4424404372,-33.5172156,-70.6012721,Farmacia,Cruz Verde,
+node,4424466807,-33.4357606,-70.5918219,Farmacia,Cruz Verde,Providencia
+node,4424522548,-33.4227946,-70.6099834,Farmacia,Farmacias Knop,Providencia
+node,4425102920,-33.4175092,-70.656753,Farmacia,Cruz Verde,
+node,4425252514,-33.4055827,-70.6434273,Farmacia,Farmacias Ahumada,
+node,4425276895,-33.3955969,-70.6429097,Farmacia,Farmacias Bicentenario,
+node,4425334179,-33.2056837,-70.6767097,Farmacia,Farmacia San Martín,
+node,4425355646,-33.4053743,-70.6430237,Farmacia,Farmacias Latinoamericana,Recoleta
+node,4425361755,-33.2071384,-70.6779168,Farmacia,Tu Farmacia,
+node,4425395702,-33.4234231,-70.6102252,Farmacia,Cruz Verde,Providencia
+node,4425428083,-33.384591,-70.6800584,Farmacia,Cruz Verde,
+node,4425428294,-33.3849616,-70.679753,Farmacia,Valle de Vida,
+node,4425537749,-33.4195878,-70.663157,Farmacia,Cruz Verde,
+node,4425575454,-33.4190227,-70.6041567,Farmacia,Cruz Verde,Providencia
+node,4425575456,-33.4188561,-70.6037373,Farmacia,Farmacias del Dr. Simi,Providencia
+node,4425575459,-33.4186001,-70.6030087,Farmacia,Cruz Verde,Providencia
+node,4425594323,-33.3848109,-70.680384,Farmacia,Belén,
+node,4425633293,-33.4056809,-70.6687005,Farmacia,Farmacia Foster,
+node,4425657444,-33.4508074,-70.6775461,Farmacia,Cruz Verde,
+node,4425679992,-33.4185811,-70.672522,Consulta médica,Consulta Medica,
+node,4425686904,-33.4482746,-70.6680449,Farmacia,Farmacias del Dr. Simi,
+node,4425981471,-33.4189503,-70.6028153,Farmacia,SalcoBrand,Providencia
+node,4425981476,-33.4184562,-70.6016317,Farmacia,Cruz Verde,Providencia
+node,4426056122,-33.4229559,-70.5387901,Clínica o centro de salud,Clínica Meds,
+node,4429160995,-33.4381182,-70.6352728,Farmacia,Farmacias del Dr. Simi,
+node,4429444360,-33.5129369,-70.6058561,Farmacia,Farmacias Family,
+node,4429579943,-33.5149167,-70.5991577,Farmacia,Liga Chilena contra La Epilepsia,
+node,4429963410,-33.2042248,-70.6769766,Farmacia,Farmacia Nueva Real,Colina
+node,4429963413,-33.2041626,-70.6772633,Farmacia,Farmacias del Dr. Simi,
+node,4429991198,-33.203634,-70.6817915,Consulta médica,Doctor Cornejo,Colina
+node,4430205523,-33.4407925,-70.6301305,Farmacia,Farmacias del Dr. Simi,
+node,4431056358,-33.2038616,-70.6805437,Farmacia,Farmacia Helifarma,Colina
+node,4431145645,-33.373263,-70.6821178,Farmacia,Farmacia Alosal,
+node,4431287858,-33.3737221,-70.6823938,Farmacia,Farmacia Valle de Vida,
+node,4431400369,-33.3746115,-70.6852549,Farmacia,,
+node,4431931549,-33.4181407,-70.6046681,Farmacia,FarmaExperto,Providencia
+node,4432944343,-33.3708934,-70.635804,Farmacia,Farmacias Sana Sana,
+node,4432991314,-33.5856419,-70.5679668,Farmacia,Farmacias Habana,Puente Alto
+node,4433020322,-33.5931033,-70.6996772,Clínica o centro de salud,Clínica del Pie,San Bernardo
+node,4433191457,-33.3532465,-70.7507097,Farmacia,Farmacia Vecina,
+node,4433197630,-33.3528654,-70.5211117,Clínica o centro de salud,Red de Salud UC Christus,Lo Barnechea
+node,4433212887,-33.3609489,-70.747837,Farmacia,Farmaxal,Quilicura
+node,4433285020,-33.3544753,-70.7486381,Clínica o centro de salud,Medisalud,
+node,4433401876,-33.3557735,-70.730596,Clínica o centro de salud,Centro Medico,
+node,4433690591,-33.4366645,-70.5779654,Farmacia,SalcoBrand,Ñuñoa
+node,4433691924,-33.4343173,-70.5824041,Farmacia,Cruz Verde,Ñuñoa
+node,4434240508,-33.5902323,-70.703832,Farmacia,Cruz Verde,San Bernardo
+node,4434637858,-33.3683735,-70.7303968,Clínica o centro de salud,RedSalud,
+node,4434749588,-33.3682673,-70.7275558,Farmacia,Farmacias Santa Ana,
+node,4434804376,-33.3552479,-70.7205364,Farmacia,Farmacia Vecina Los Jardines,
+node,4434814324,-33.397929,-70.6690646,Farmacia,,
+node,4434909442,-33.3671332,-70.7305042,Farmacia,Farmacias Nueva Real,
+node,4434941449,-33.3672762,-70.7342144,Farmacia,Belén,
+node,4435010250,-33.3670365,-70.734149,Farmacia,Farmacias del Dr. Simi,
+node,4435010253,-33.3669867,-70.7342981,Farmacia,Farmax,
+node,4435018039,-33.4955052,-70.736674,Farmacia,Farmacias NetFarma,
+node,4435018650,-33.3552413,-70.5380321,Farmacia,Cruz Verde,Lo Barnechea
+node,4435118726,-33.3662437,-70.7224124,Farmacia,Farmacia Vecina,
+node,4435182072,-33.3696943,-70.7324293,Farmacia,Farmacia Municipal Solidaria de Quilicura,Quilicura
+node,4435220314,-33.3551493,-70.7379673,Farmacia,Farmavida,Quilicura
+node,4435494729,-33.5960327,-70.7063706,Farmacia,Farmaprecio,San Bernardo
+node,4435494734,-33.5958615,-70.7063202,Farmacia,Farmacias del Dr. Simi,San Bernardo
+node,4436349193,-33.4164157,-70.600686,Clínica o centro de salud,Vidaintegra,Las Condes
+node,4436354791,-33.5010831,-70.7455247,Farmacia,Farmacias Central,
+node,4436408171,-33.4498572,-70.6213915,Farmacia,Cruz Verde,Ñuñoa
+node,4436458676,-33.3617766,-70.7449017,Farmacia,Farmacia Vecina,Quilicura
+node,4436461582,-33.3474362,-70.6700873,Farmacia,Cruz Verde,
+node,4436540510,-33.4356405,-70.6260147,Farmacia,Carmen,
+node,4436570207,-33.4552049,-70.5762336,Clínica o centro de salud,Clínica Oriente,Ñuñoa
+node,4436635045,-33.5943777,-70.7057585,Farmacia,SalcoBrand,San Bernardo
+node,4436635067,-33.5948166,-70.7061748,Farmacia,Farmacia Knop,San Bernardo
+node,4436664827,-33.5995233,-70.5766671,Farmacia,Farmacias Ahumada,Puente Alto
+node,4437200579,-33.4554065,-70.6049596,Farmacia,Farmacias Latinoamericana,
+node,4437205689,-33.4539746,-70.6047135,Farmacia,Cruz Verde,Ñuñoa
+node,4437219037,-33.4534431,-70.6046779,Farmacia,Farmacias del Dr. Simi,
+node,4438175007,-33.454425,-70.6034772,Farmacia,Homeopatica,Ñuñoa
+node,4438175008,-33.4544304,-70.6033958,Farmacia,Galenica,Ñuñoa
+node,4438373113,-33.4379504,-70.6367631,Farmacia,Farmacias del Dr. Simi,
+node,4438510636,-33.4432592,-70.6336804,Farmacia,Farmatotal,
+node,4438519070,-33.4514268,-70.6313214,Farmacia,Farmacias Chile,
+node,4438519073,-33.4517192,-70.631297,Farmacia,Cruz Verde,Santiago
+node,4440923459,-33.5362175,-70.5738835,Farmacia,Cruz Verde,
+node,4440935415,-33.3595624,-70.682544,Farmacia,,
+node,4440997918,-33.5624313,-70.6709632,Farmacia,,
+node,4440997927,-33.5612429,-70.6706921,Farmacia,Farmacia Los Maquis,El Bosque
+node,4441016129,-33.6294024,-70.6122387,Farmacia,Santa Marta,
+node,4441062015,-33.6205403,-70.6129577,Farmacia,Santa Marta,
+node,4441072818,-33.4059215,-70.6607203,Farmacia,Farmacia Santa Laura,
+node,4441093093,-33.545606,-70.6679538,Farmacia,Farmacias Manríquez,
+node,4441093116,-33.5439994,-70.6667459,Farmacia,,
+node,4441173914,-33.5358633,-70.663685,Farmacia,Catedral,La Cisterna
+node,4441173938,-33.6091812,-70.5747088,Farmacia,Central de Homeopatía Hahnemann,
+node,4441173939,-33.6091588,-70.5745519,Farmacia,Farmacias del Dr. Simi,
+node,4441181233,-33.5591819,-70.5598068,Farmacia,Farmacias Su Farma,
+node,4441220604,-33.4009637,-70.7215483,Farmacia,Farmacia Carla,
+node,4441275755,-33.5166068,-70.6584397,Farmacia,Farmacia Carmen,La Cisterna
+node,4441301910,-33.5109419,-70.6568649,Farmacia,Homeofarm,
+node,4441301932,-33.5091857,-70.6563462,Farmacia,Farmacias Manríquez,
+node,4441337996,-33.6055167,-70.5763632,Farmacia,Farmacias Vita,
+node,4441413608,-33.6091137,-70.5757123,Farmacia,SalcoBrand,
+node,4441484138,-33.4317938,-70.6468259,Farmacia,La Botica Cubana,Recoleta
+node,4442508421,-33.4643518,-70.5976395,Farmacia,María Medicinal Growshop,Ñuñoa
+node,4442581954,-33.5804786,-70.5922674,Farmacia,,
+node,4442627528,-33.589982,-70.5855483,Farmacia,Farmacia Fullfarma,
+node,4442750709,-33.45552,-70.631058,Farmacia,Farma Plus,
+node,4442750714,-33.4549899,-70.6269588,Farmacia,SalcoBrand,Ñuñoa
+node,4442753450,-33.588085,-70.5990665,Farmacia,Farmacia Netfarma,
+node,4442862890,-33.6097045,-70.5747809,Farmacia,Farmacia Solidaria,
+node,4442862892,-33.6093581,-70.5748627,Farmacia,Farmacia Roubillard,
+node,4442862900,-33.6081351,-70.5751681,Farmacia,Farmacias del Dr. Simi,
+node,4442876385,-33.4480573,-70.6132345,Farmacia,Cruz Verde,Ñuñoa
+node,4442908195,-33.5879648,-70.599872,Consulta médica,Consulta Medica,
+node,4442924651,-33.6065381,-70.5766958,Clínica o centro de salud,Sonomed,
+node,4442924656,-33.6072834,-70.5764917,Farmacia,Farmacias Ahumada,
+node,4442967444,-33.6100593,-70.5759732,Farmacia,Cruz Verde,
+node,4442967449,-33.6102723,-70.575949,Clínica o centro de salud,Clínica Medica y Dental,
+node,4442994008,-33.6109667,-70.5757872,Farmacia,Maicao,
+node,4442994024,-33.6113645,-70.5756771,Farmacia,Farmacias Knop,
+node,4442994029,-33.611511,-70.5756528,Farmacia,Farmacias del Dr. Ahorro,
+node,4442994037,-33.6120326,-70.5755613,Farmacia,Farmacias Ahumada,Puente Alto
+node,4442996075,-33.4236312,-70.6398892,Farmacia,Cruz Verde,
+node,4443012370,-33.6124834,-70.5744839,Clínica o centro de salud,Centro Salud,
+node,4444226160,-33.6073707,-70.57362,Clínica o centro de salud,Centro Medico y Dental Puente Alto,
+node,4444307842,-33.4431668,-70.6434264,Clínica o centro de salud,Laboratorio Clínico,
+node,4444315940,-33.59276,-70.7052951,Farmacia,Cruz Verde,San Bernardo
+node,4444322439,-33.5930903,-70.7054197,Farmacia,Galenica,San Bernardo
+node,4444327641,-33.5938043,-70.7055533,Farmacia,Farmacias Knop,San Bernardo
+node,4444409293,-33.6104199,-70.5756346,Farmacia,Farmacia Galenica,
+node,4444409304,-33.6107111,-70.575515,Farmacia,Farmacias Unidas,
+node,4444409356,-33.6119308,-70.5753112,Farmacia,Farmacias del Dr. Simi,
+node,4444417921,-33.5070663,-70.6264493,Farmacia,Farmacia Ferco,
+node,4444433546,-33.5318229,-70.6232627,Farmacia,Farmacias La Botika,
+node,4444502891,-33.4536792,-70.6289325,Farmacia,Farmacias Damyfar,
+node,4444604133,-33.6278865,-70.5901565,Farmacia,Farmacias Netfarma,
+node,4444653841,-33.4539991,-70.604532,Farmacia,Farmacias Knop,Ñuñoa
+node,4444690625,-33.4097701,-70.6906596,Farmacia,Farmacias La Botika,
+node,4444744542,-33.5922403,-70.7024818,Clínica o centro de salud,Laboratorio Macromédica,San Bernardo
+node,4444745176,-33.3830561,-70.55006,Farmacia,Farmacia Arbolaria,Vitacura
+node,4444771269,-33.4542154,-70.6064517,Farmacia,Cruz Verde,Ñuñoa
+node,4444777947,-33.6124646,-70.5758821,Consulta médica,Eltamed,
+node,4444780195,-33.455175,-70.5971903,Farmacia,Farmacias del Dr. Simi,Ñuñoa
+node,4444970064,-33.4660017,-70.6270785,Farmacia,,
+node,4445009204,-33.464858,-70.5999366,Farmacia,Farmacias Ahumada,Ñuñoa
+node,4445050976,-33.4557177,-70.5882441,Farmacia,Cruz Verde,Ñuñoa
+node,4446190513,-33.428496,-70.6549499,Clínica o centro de salud,Alfamédica,
+node,4446204308,-33.4283774,-70.6536223,Farmacia,Farmacia La Urgencia,
+node,4446260068,-33.4414548,-70.652159,Clínica o centro de salud,IntegraMédica,Santiago
+node,4446300348,-33.4414288,-70.6462166,Farmacia,Hahnemann,Santiago
+node,4446473595,-33.4994869,-70.5964138,Clínica o centro de salud,MyE Medical,
+node,4446542381,-33.4325635,-70.6357976,Farmacia,Farmacia Faresp,Providencia
+node,4446546653,-33.49254,-70.6000205,Farmacia,Farmacias del Dr. Simi,Macul
+node,4446593550,-33.4381871,-70.6457914,Farmacia,Farmacias del Dr. Simi,
+node,4446593555,-33.4369781,-70.6459382,Farmacia,Farmacia Vania,
+node,4446595990,-33.4914718,-70.5999787,Farmacia,Cruz Verde,Macul
+node,4446856256,-33.4397614,-70.6538423,Farmacia,Cruz Verde,
+node,4446880426,-33.4806764,-70.5994495,Farmacia,Cruz Verde,Macul
+node,4446914634,-33.4418846,-70.6515041,Farmacia,Farmacias KNOP,Santiago
+node,4447775743,-33.3868765,-70.5771105,Farmacia,Amancay,
+node,4447858499,-33.5927861,-70.7051134,Farmacia,Farmacias Ahumada,
+node,4447858503,-33.5928123,-70.7050124,Farmacia,SalcoBrand,San Bernardo
+node,4447870023,-33.4243953,-70.6158195,Farmacia,Farmacias Ahumada,Providencia
+node,4447917633,-33.4221379,-70.6090027,Farmacia,Farmacia Mapuche,Providencia
+node,4447944316,-33.4225177,-70.6113431,Farmacia,Cruz Verde,Providencia
+node,4448090576,-33.4471705,-70.6490554,Farmacia,Farmacias Alkosto,
+node,4448133228,-33.44703,-70.6495414,Farmacia,Cruz Verde,
+node,4448170687,-33.43633,-70.6516366,Farmacia,Cruz Verde,
+node,4448268941,-33.4350361,-70.6690965,Farmacia,Farmacias Ahumada,
+node,4448275785,-33.5918329,-70.7034425,Farmacia,Farmacias del Dr. Simi,San Bernardo
+node,4448283892,-33.5916059,-70.7044881,Farmacia,Cruz Verde,
+node,4448322306,-33.4424437,-70.6678803,Farmacia,Red Farma,
+node,4448322317,-33.444338,-70.6676877,Farmacia,Farmacia Otero,
+node,4448333453,-33.4473848,-70.667441,Farmacia,Cruz Verde,Santiago
+node,4448376390,-33.4263701,-70.6158475,Farmacia,SalcoBrand,Providencia
+node,4448383938,-33.4360947,-70.6516791,Farmacia,Farmacias Ahumada,
+node,4448407644,-33.4362512,-70.6529922,Farmacia,Farmacias del Dr. Simi,
+node,4448407645,-33.4362659,-70.6530684,Clínica o centro de salud,Consulta Médica,
+node,4448407654,-33.4367184,-70.6571631,Farmacia,Sos Farmacias,
+node,4448437821,-33.448563,-70.6510104,Farmacia,Farmacias La Rebaja,
+node,4448437823,-33.4483928,-70.6510577,Farmacia,Farmacia Paris,
+node,4448467433,-33.5615237,-70.8277093,Farmacia,Cruz Verde,
+node,4448525427,-33.4339325,-70.6494518,Farmacia,Farmacias del Dr. Simi,
+node,4452128423,-33.4347958,-70.6682625,Farmacia,Farmacia Jardín,Santiago
+node,4452268775,-33.4349058,-70.6662264,Farmacia,Farmacia Francesa,
+node,4452286166,-33.4746689,-70.7511494,Farmacia,Baofarma,
+node,4452299492,-33.434378,-70.6525508,Farmacia,Belen Farmacias,
+node,4452299501,-33.4343262,-70.6515144,Farmacia,Farmacias del Dr. Simi,
+node,4452361849,-33.4580272,-70.7072817,Farmacia,Farmacias del Dr. Simi,
+node,4452403189,-33.4351579,-70.6760398,Farmacia,Farmacia Roxana,
+node,4452435163,-33.4733418,-70.646836,Farmacia,Farmamedical,Santiago
+node,4452442113,-33.428557,-70.6201424,Farmacia,Cruz Verde,Providencia
+node,4452452012,-33.4759405,-70.6484579,Farmacia,Farmacia Todo,Santiago
+node,4452471830,-33.4352407,-70.6745771,Farmacia,Farmacias Belén,
+node,4452542730,-33.4441385,-70.6501811,Farmacia,Farmacias Ahumada,
+node,4452550334,-33.4545691,-70.6759486,Farmacia,,
+node,4452590244,-33.4371979,-70.648747,Farmacia,Farmacias Manriquez,
+node,4452590246,-33.4374371,-70.6486282,Farmacia,,
+node,4452590247,-33.4374809,-70.6486241,Farmacia,Farmacias KNOP,
+node,4452590258,-33.439083,-70.6483485,Farmacia,Farmacias Dr. Amro,
+node,4452590261,-33.4394686,-70.648238,Farmacia,Cruz Verde,
+node,4452590266,-33.4400197,-70.6481866,Farmacia,Farmacias del Dr. Simi,
+node,4452590268,-33.4401271,-70.6481762,Farmacia,Farmacia Mapuche Makelawen,Santiago
+node,4453298989,-33.4414765,-70.6593036,Farmacia,Sattva,
+node,4453553306,-33.4379557,-70.6581221,Farmacia,Farmacias Sos,
+node,4453674850,-33.4549834,-70.6088059,Farmacia,Farmacias Ahumada,Ñuñoa
+node,4453690674,-33.4404761,-70.6578516,Farmacia,Farmacia Manríquez,
+node,4453709435,-33.4446546,-70.6573172,Farmacia,Farmacia Novasalud,
+node,4453731916,-33.4425109,-70.6555634,Farmacia,Cruz Verde,Santiago
+node,4453731923,-33.4425322,-70.656179,Farmacia,Cruz Verde,Santiago
+node,4453787224,-33.4381541,-70.6490372,Farmacia,Farmacia Central,
+node,4453807073,-33.4377208,-70.6447601,Farmacia,Farmacias,
+node,4453849644,-33.4433886,-70.6505498,Farmacia,Farmacias Ahumada,
+node,4453882782,-33.4538529,-70.6092938,Clínica o centro de salud,Consalud,Ñuñoa
+node,4453903058,-33.4443,-70.6543499,Farmacia,Farmacias Ahumada,Santiago
+node,4453962892,-33.448123,-70.6354935,Farmacia,Cruz Verde,Santiago
+node,4454014511,-33.437294,-70.6515075,Farmacia,SalcoBrand,
+node,4454014512,-33.4372122,-70.6514734,Clínica o centro de salud,Consulta Medica,
+node,4454017061,-33.4376056,-70.6549728,Farmacia,,
+node,4454108028,-33.4501059,-70.6346983,Farmacia,Farmacias,
+node,4455193329,-33.4801894,-70.7523305,Farmacia,Cruz Verde,Maipú
+node,4455193337,-33.4829768,-70.7517776,Farmacia,SalcoBrand,Maipú
+node,4455210098,-33.4409466,-70.6533131,Farmacia,Cruz Verde,
+node,4455210101,-33.4408538,-70.6525099,Farmacia,SalcoBrand,
+node,4455232078,-33.4406464,-70.6506833,Farmacia,Cruz Verde,
+node,4455233207,-33.4401944,-70.6496727,Farmacia,Farmacias Ahumada,
+node,4455233219,-33.4396309,-70.6496765,Farmacia,SalcoBrand,
+node,4455249169,-33.4395815,-70.6493563,Farmacia,Farmacias Ahumada,
+node,4455249185,-33.4405226,-70.649231,Farmacia,Cruz Verde,
+node,4455266014,-33.4425341,-70.6488359,Farmacia,Dr. Ahorro,
+node,4455267906,-33.4898682,-70.7665144,Farmacia,Farmacias Econofarma,
+node,4455271541,-33.4217368,-70.7513851,Farmacia,Farmacia Mapocho,Cerro Navia
+node,4455294464,-33.4533726,-70.6871636,Farmacia,Farmacias del Dr. Simi,
+node,4455294466,-33.453354,-70.6867867,Farmacia,Farmacia Belgo Chilena,Estación Central
+node,4455319692,-33.4503814,-70.6756985,Farmacia,Farmacia Noe,
+node,4455327967,-33.445009,-70.6459488,Farmacia,,
+node,4455347820,-33.4426617,-70.6656264,Farmacia,Farmacias Ahumada,
+node,4455373362,-33.4441739,-70.6461677,Farmacia,Farmacias del Dr. Simi,
+node,4455393089,-33.4424559,-70.6494584,Farmacia,SalcoBrand,
+node,4455393097,-33.4428763,-70.6494056,Farmacia,Farmacias Knop,
+node,4455393106,-33.4433339,-70.6500553,Farmacia,Farmacias Knop,
+node,4455393108,-33.4434111,-70.650336,Farmacia,Cruz Verde,
+node,4455403201,-33.4890051,-70.763181,Consulta médica,Podología,
+node,4455403645,-33.4445677,-70.6555782,Farmacia,SalcoBrand,Santiago
+node,4455408355,-33.4395226,-70.6566067,Farmacia,Farmacia Gallery,
+node,4455506857,-33.5695188,-70.8152086,Farmacia,Cruz Verde,
+node,4455586945,-33.4303807,-70.6926583,Farmacia,Cruz Verde,
+node,4455721613,-33.4311268,-70.6513773,Farmacia,Farmacia Marsil 1,
+node,4455737206,-33.4203097,-70.7599314,Farmacia,Catagus Farmacias,
+node,4455750335,-33.4682266,-70.6718263,Farmacia,FarmaVip,Santiago
+node,4455760818,-33.4170511,-70.7502035,Farmacia,Farmacias Silva,
+node,4455773555,-33.4150385,-70.7428598,Clínica o centro de salud,Centro Médico y Dental Prontomed,
+node,4455791892,-33.447144,-70.662767,Farmacia,Farmacias del Sur,
+node,4456009008,-33.4338796,-70.620099,Clínica o centro de salud,Centro Ortopédico,Providencia
+node,4456594736,-33.4452316,-70.6326635,Farmacia,Farmacias Manriquez,
+node,4456594746,-33.4448605,-70.6327297,Consulta médica,Ortopedia,
+node,4456641542,-33.4849214,-70.7672772,Clínica o centro de salud,Centro Médico y Dental Medicina Cubana,
+node,4456691382,-33.4729061,-70.6482179,Farmacia,Farmacias,
+node,4456889173,-33.4728097,-70.6423053,Farmacia,Farmacias del Dr. Simi,
+node,4456956966,-33.5108995,-70.7595341,Farmacia,Medi Center,
+node,4456956967,-33.510881,-70.7595989,Farmacia,Farmacia Principal,
+node,4457101115,-33.4585651,-70.6430734,Farmacia,Farmacia Nobel,Santiago
+node,4457179021,-33.4993134,-70.7577278,Farmacia,Farmacias del Dr. Simi,
+node,4457198699,-33.4408113,-70.6465444,Farmacia,Farmacias Manriquez,
+node,4457201417,-33.4390623,-70.6466167,Farmacia,Red Farma,
+node,4457334393,-33.5073172,-70.6801242,Farmacia,,Lo Espejo
+node,4458068421,-33.4182539,-70.7407644,Farmacia,Tiegra del Fuego,
+node,4458113382,-33.4604182,-70.7519021,Farmacia,Farmacias del Dr.,
+node,4458128888,-33.5157353,-70.7793424,Farmacia,Farmacia El Trébol,
+node,4458147872,-33.5211628,-70.6005796,Farmacia,SalcoBrand,
+node,4458147873,-33.5211416,-70.6005109,Clínica o centro de salud,Consultas Medicas,
+node,4458164652,-33.4293572,-70.7321087,Clínica o centro de salud,Centro Medico y Dental,
+node,4458193717,-33.5098581,-70.758951,Farmacia,Farmacias del Dr. Ahorro,
+node,4458219357,-33.5211355,-70.6013659,Consulta médica,Ortopedia Suiza,
+node,4458219359,-33.5211835,-70.6012975,Farmacia,Farmacias del Dr. Simi,
+node,4458221269,-33.4296822,-70.7349355,Farmacia,Farmed,
+node,4458224089,-33.4295786,-70.7361372,Farmacia,Farmacia Italia,
+node,4458224090,-33.4295993,-70.736223,Farmacia,Centro Medico,
+node,4458314119,-33.6640715,-70.9287922,Farmacia,Mi Farmacia,
+node,4458328292,-33.4294659,-70.7341278,Farmacia,Farmacias del Dr. Simi,
+node,4458392466,-33.4300717,-70.7403958,Clínica o centro de salud,Centro Médico y Dental,
+node,4458434713,-33.5207757,-70.6361517,Farmacia,Farmacias Saint Germain,
+node,4458522040,-33.6622803,-70.9274514,Farmacia,TalaFarmacia,Talagante
+node,4458556043,-33.6626106,-70.9257516,Consulta médica,Medical Center,Talagante
+node,4458556189,-33.4319971,-70.753391,Farmacia,Farmacia Farmaund,
+node,4462108595,-33.6632371,-70.9245794,Farmacia,Farmacias FullFarma,
+node,4462108612,-33.6653785,-70.9230847,Farmacia,Farma Market,
+node,4462153562,-33.5101281,-70.7575583,Farmacia,Cruz Verde,
+node,4462153563,-33.5100118,-70.7575597,Farmacia,SalcoBrand,
+node,4462153564,-33.5096186,-70.7581975,Clínica o centro de salud,Clínica Dávila Maipú,Maipú
+node,4462153572,-33.5091003,-70.7576724,Consulta médica,Clínica Meds,
+node,4462153578,-33.5091747,-70.7581147,Farmacia,Farmacia Principal,
+node,4462156693,-33.5093511,-70.7586675,Farmacia,Farmacias Espoz,Maipú
+node,4462160480,-33.5102149,-70.7586725,Farmacia,Farmacias Knop,
+node,4462306565,-33.4321316,-70.750383,Farmacia,Farmacias Tierra del Fuego,
+node,4462380705,-33.5035137,-70.7580547,Clínica o centro de salud,Clínico Astro,
+node,4462380706,-33.5033667,-70.75757,Farmacia,SalcoBrand,
+node,4462387458,-33.4523981,-70.672937,Consulta médica,Solo Salud,
+node,4462391198,-33.4289629,-70.7663153,Clínica o centro de salud,Centro Medico y Dialisis Prodial LTDA,
+node,4462444387,-33.6047232,-70.8527919,Farmacia,Farmacia Malloco,
+node,4462477870,-33.6070414,-70.8551046,Farmacia,Cruz Verde,
+node,4463538583,-33.5378765,-70.6348276,Farmacia,Farmacias Manriquez,
+node,4463544261,-33.4606206,-70.6558292,Farmacia,Siboney,
+node,4463560186,-33.5339828,-70.634912,Farmacia,,
+node,4463562791,-33.5338792,-70.6349275,Farmacia,Farmacias del Dr. Simi,
+node,4463689705,-33.5414847,-70.6340346,Farmacia,Espoz,
+node,4463773091,-33.4388405,-70.6556128,Farmacia,Farmacia Manrriquez,
+node,4463786187,-33.4971488,-70.7579635,Clínica o centro de salud,Multi Medical,
+node,4463812714,-33.5419749,-70.633717,Farmacia,Farmacias Manríquez,La Granja
+node,4464029034,-33.659925,-70.9183604,Farmacia,Cruz Verde,Talagante
+node,4464110577,-33.4527202,-70.6142425,Clínica o centro de salud,Podología,Ñuñoa
+node,4465088428,-33.5079264,-70.7576336,Farmacia,Farmacias Cordillera,
+node,4465200066,-33.5246628,-70.7757593,Farmacia,Farmacia Pudahuelísimo,
+node,4465373451,-33.5117945,-70.7586396,Farmacia,Farmacias del Sr. Simi,
+node,4465519157,-33.5250931,-70.763259,Farmacia,Avantt Farmacia,
+node,4465535808,-33.5214199,-70.7694915,Clínica o centro de salud,SionSalud,
+node,4465548441,-33.6095835,-70.9044204,Farmacia,Farmax,
+node,4466515406,-33.4539161,-70.6524198,Farmacia,Farmacias Ahumada,Santiago
+node,4466580278,-33.4165554,-70.7109308,Farmacia,Farmàcia Emifar,
+node,4466657772,-33.5133717,-70.7555362,Clínica o centro de salud,Clínica Bellolio,
+node,4466658492,-33.5132444,-70.7545914,Clínica o centro de salud,Clínica Bellolio,
+node,4466700988,-33.4666261,-70.6744001,Farmacia,Farmacias Thomas,
+node,4467068390,-33.4211855,-70.7206078,Farmacia,Farmacias Tierra del Fuego,
+node,4468362340,-33.435754,-70.7674357,Clínica o centro de salud,Consulta Medica de La Familia,
+node,4468548986,-33.4225545,-70.6957918,Farmacia,Farmacias Espoz,
+node,4468612741,-33.4231648,-70.6941167,Farmacia,Farmacias Galenica,
+node,4468612746,-33.4232389,-70.6925965,Consulta médica,Doctor Arturo Gallo,
+node,4468683288,-33.4960934,-70.7522747,Farmacia,Farmacias Nordenflycht,
+node,4469148504,-33.430966,-70.730349,Farmacia,Farmacia del Pueblo,
+node,4469200305,-33.4507417,-70.6768463,Farmacia,Omari Farmacia,
+node,4469348059,-33.4761623,-70.7413726,Farmacia,Farmacias Saint Germain,
+node,4469389853,-33.5045103,-70.7195952,Farmacia,Farmacia la Fen,
+node,4469390647,-33.4342593,-70.7664365,Clínica o centro de salud,Cemeslab,
+node,4469390658,-33.4343744,-70.7668835,Clínica o centro de salud,Centro Medico Cemeslab,
+node,4469402294,-33.4619105,-70.6983201,Farmacia,Farmacia Leo,
+node,4469414401,-33.4391017,-70.7525953,Clínica o centro de salud,Clínica Veterinaria,
+node,4471712872,-33.4250727,-70.6131696,Clínica o centro de salud,Centro Médico y Dental RedSalud,Providencia
+node,4472083482,-33.453579,-70.569907,Farmacia,Farmacias del Dr. Simi,La Reina
+node,4472942612,-33.4718379,-70.7390459,Consulta médica,Consulta Médica Biommb,Maipú
+node,4473072600,-33.4443885,-70.7328001,Clínica o centro de salud,Universal,
+node,4473200099,-33.4503461,-70.6754281,Farmacia,Farmacias Knop,
+node,4473281502,-33.4499287,-70.6765667,Farmacia,Farmacia Mapuche,
+node,4473281503,-33.4499735,-70.6767866,Farmacia,Farmacias del Dr. Simi,
+node,4473358552,-33.4416989,-70.7071392,Farmacia,Farmacia,
+node,4473406042,-33.4687244,-70.6985027,Farmacia,Farmacia Los Alpes,
+node,4473814549,-33.4928868,-70.7384023,Farmacia,,
+node,4474194154,-33.4522412,-70.6501775,Farmacia,Farmacia Almagro,Santiago
+node,4474232716,-33.4457906,-70.648172,Farmacia,Farmacia Buena Vida,
+node,4474276917,-33.4139228,-70.5931372,Farmacia,Cruz Verde,Las Condes
+node,4474276919,-33.4143674,-70.5965309,Farmacia,SalcoBrand,Las Condes
+node,4474296878,-33.4756116,-70.543189,Clínica o centro de salud,Servimedic,
+node,4474447007,-33.4518641,-70.5403952,Farmacia,Cruz Verde,La Reina
+node,4475663046,-33.5340567,-70.5939437,Consulta médica,Exámines Médicos,
+node,4475767706,-33.4933269,-70.652233,Farmacia,Farmacias Ahumada,
+node,4475917396,-33.4844657,-70.5481136,Farmacia,Cruz Verde,Peñalolen
+node,4475932341,-33.4988702,-70.6538156,Farmacia,,
+node,4475932363,-33.5004393,-70.6542594,Farmacia,Farmacias del Dr. Simi,
+node,4475944264,-33.5030764,-70.6550423,Farmacia,Carly,
+node,4475947161,-33.5461953,-70.5885004,Farmacia,Farmacias Vita,
+node,4477147627,-33.4551962,-70.5920588,Farmacia,Ultra Solidaria,Ñuñoa
+node,4477182973,-33.5127461,-70.6577732,Farmacia,Farmacias da Vida,
+node,4477228790,-33.4718582,-70.5615614,Farmacia,Farmacia Jovita,Peñalolén
+node,4477258902,-33.5181525,-70.6593019,Farmacia,Farmacias del Dr. Ahorro,
+node,4477293434,-33.5188383,-70.6594839,Farmacia,SalcoBrand,
+node,4477293451,-33.5192077,-70.6595541,Farmacia,Farmacias del Dr. Simi,
+node,4477380557,-33.5261552,-70.6616044,Farmacia,Farmacias Manríquez,
+node,4477394372,-33.5286937,-70.6621951,Farmacia,Farmacias La Cisterna,
+node,4477456919,-33.5298515,-70.6625894,Farmacia,Farmacia la Granja,
+node,4477484160,-33.5359057,-70.6641853,Farmacia,Belén Farmacias,
+node,4477695331,-33.4955715,-70.6524693,Farmacia,Farmacia Caryvon,
+node,4477795686,-33.5698665,-70.5841148,Farmacia,Farmacias del Dr. Simi,
+node,4477930356,-33.5079374,-70.656043,Farmacia,Farmacias del Dr. Simi,
+node,4477986122,-33.4303895,-70.7205404,Farmacia,Farmàcia,
+node,4478176291,-33.4520305,-70.5593905,Consulta médica,,
+node,4478221225,-33.4519346,-70.5556718,Farmacia,Farmacias La Reina,La Reina
+node,4479008494,-33.4431334,-70.6560287,Farmacia,FarmaPrecio,Santiago
+node,4479577032,-33.5506804,-70.6181331,Farmacia,Cruz Verde,
+node,4479624723,-33.5608956,-70.6106739,Farmacia,Farmacias Farmasur,
+node,4479712743,-33.4520065,-70.5548215,Farmacia,Cruz Verde,La Reina
+node,4480352082,-33.4483401,-70.5765998,Farmacia,SalcoBrand,Ñuñoa
+node,4480396680,-33.5383633,-70.5719485,Clínica o centro de salud,Polisalud,
+node,4480683275,-33.521882,-70.597342,Farmacia,Cruz Verde,
+node,4480683280,-33.522298,-70.59713,Consulta médica,La Roca,
+node,4482203068,-33.431406,-70.6932136,Farmacia,Farmacia Hygea,
+node,4482449500,-33.4713835,-70.5639535,Clínica o centro de salud,Universal,
+node,4482457420,-33.5560482,-70.6238308,Farmacia,Farmacia Familia,
+node,4482688702,-33.5159401,-70.6429375,Farmacia,Farmacia Comunal,
+node,4482777134,-33.4076884,-70.5642529,Farmacia,La Rebaja,
+node,4482921072,-33.5227649,-70.5807843,Farmacia,Farmacia M & L,
+node,4483075945,-33.5334328,-70.6349554,Farmacia,Farmacia Centro,
+node,4483088397,-33.5453895,-70.6343064,Farmacia,Cruz Verde,
+node,4487228539,-33.5322797,-70.6473,Farmacia,Farmacia Farmavital,
+node,4487584261,-33.4253154,-70.5634164,Farmacia,Farmacia Lorena,Las Condes
+node,4488812889,-33.4533572,-70.650058,Clínica o centro de salud,Laboratorio metropolitana,Santiago
+node,4490987992,-33.4233178,-70.5388251,Farmacia,SalcoBrand,Las Condes
+node,4491056364,-33.4254704,-70.5521155,Farmacia,Cruz Verde,Las Condes
+node,4491234317,-33.410237,-70.5669918,Farmacia,Todofarma,Las Condes
+node,4491413751,-33.5469587,-70.606452,Farmacia,Farmacia Ebenezer,
+node,4491438564,-33.5074653,-70.5685552,Farmacia,Farmacias La Botika,Peñalolén
+node,4493249445,-33.5060607,-70.5784444,Farmacia,Farmacia San Luis de Macul,Peñalolen
+node,4494764335,-33.5343771,-70.6633341,Clínica o centro de salud,Consulta Médica,La Cisterna
+node,4494839104,-33.5384171,-70.6648837,Farmacia,Farmacias del Dr. Simi,
+node,4494875179,-33.4169982,-70.5653793,Farmacia,Aragón,Las Condes
+node,4495011288,-33.5446043,-70.6548265,Farmacia,Farmacias Farmatodo,
+node,4497385179,-33.5577515,-70.6699863,Farmacia,,
+node,4499536589,-33.4671613,-70.7307857,Farmacia,,
+node,4501458657,-33.3868707,-70.5306677,Consulta médica,Milano,
+node,4504636907,-33.472356,-70.5389215,Farmacia,Farmacias Gennetika,Peñalolén
+node,4505330635,-33.3576315,-70.5065564,Farmacia,Farmacias Vita,Lo Barnechea
+node,4506833629,-33.3967504,-70.550756,Clínica o centro de salud,Clínica del Colon Columbia Vertebral,
+node,4506908148,-33.3604932,-70.5057691,Farmacia,Farmacias La Botika,Lo Barnechea
+node,4507168022,-33.4164367,-70.534396,Farmacia,Farmacias del Dr. Simi,Las Condes
+node,4507330505,-33.5353421,-70.5554715,Farmacia,Farmacias Ahumada,La Florida
+node,4514097718,-33.4873285,-70.5590236,Farmacia,SalcoBrand,Peñalolen
+node,4514168990,-33.4870664,-70.5592613,Clínica o centro de salud,Ortopedia Suiza,Peñalolen
+node,4514525383,-33.4625713,-70.5724993,Farmacia,Farmacia Asyty,
+node,4515565146,-33.4078779,-70.5548053,Clínica o centro de salud,,
+node,4515699662,-33.5504509,-70.6718173,Farmacia,Farmacias del Dr. Simi,
+node,4515699664,-33.5502901,-70.6717257,Farmacia,Santo Remedio,
+node,4515825792,-33.5529238,-70.6743463,Farmacia,Ahorro Farma,
+node,4515875531,-33.5435252,-70.666846,Farmacia,Farmacia Martínez Acuña,
+node,4550108392,-33.6862208,-71.2138531,Farmacia,Cruz Verde,
+node,4550116793,-33.6860678,-71.2137877,Farmacia,SalcoBrand,
+node,4605667893,-33.3759436,-70.6246382,Consulta médica,Cesfam El Barrero,
+node,4605824835,-33.4280954,-70.6225451,Clínica o centro de salud,Centro Médico y Dental Sindicato SINAMI,Providencia
+node,4653643475,-33.4583411,-70.6377595,Clínica o centro de salud,Policlínico Genchi,Santiago
+node,4672325289,-33.3768488,-70.5711756,Farmacia,Cruz Verde,Vitacura
+node,4687617489,-33.502154,-70.600361,Farmacia,,
+node,4706012834,-33.4532949,-70.5698713,Clínica o centro de salud,Integramédica,La Reina
+node,4711603889,-33.730913,-70.7750711,Farmacia,Farmacia Salcobrand,
+node,4785112421,-33.4543725,-70.6062588,Clínica o centro de salud,Centro Médico Dávila Ñuñoa,Ñuñoa
+node,4815874433,-33.4868472,-70.6479945,Clínica o centro de salud,ACHS,
+node,4825689921,-33.5324009,-70.6609067,Clínica o centro de salud,Centro Medico y de Dialisis LTDA,
+node,4835716221,-33.4144695,-70.6036165,Farmacia,Cruz Verde,Las Condes
+node,4856410324,-33.4207989,-70.6115974,Clínica o centro de salud,Clínica Oftalmológica Providencia,Providencia
+node,4974419621,-33.556571,-70.6231223,Clínica o centro de salud,Kinefagleon,La Granja
+node,4977865431,-33.3218857,-70.6461504,Farmacia,SalcoBrand,
+node,5013274522,-33.4577424,-70.7014369,Clínica o centro de salud,Clínica Bicentenario,
+node,5015466821,-33.4468184,-70.6272659,Farmacia,Farmacia La Botica Italia,
+node,5031308226,-33.4715583,-70.5416719,Farmacia,Farmacia Doctor Simi,Peñalolén
+node,5067721522,-33.4316533,-70.6162721,Clínica o centro de salud,Inside Tattoo,Providencia
+node,5108627722,-33.5384131,-70.6631735,Farmacia,Farmacias del Dr. Simi,La Cisterna
+node,5123145721,-33.4362219,-70.6527337,Farmacia,Farmacias del Dr. Ahorro,
+node,5180985730,-33.6295321,-70.7643039,Farmacia,Farmacia Latorre,Calera de Tango
+node,5210884521,-33.4167502,-70.5952046,Farmacia,Cruz Verde,Las Condes
+node,5251206649,-33.4861614,-70.6517218,Farmacia,Cruz Verde,
+node,5251206651,-33.4861858,-70.6511525,Farmacia,SalcoBrand,
+node,5254734020,-33.4390493,-70.6684023,Farmacia,Farmacias del Dr. Simi,Santiago
+node,5258116421,-33.4404999,-70.6566351,Farmacia,Farmacias del Dr. Simi,
+node,5275028635,-33.5391514,-70.6650411,Farmacia,Cruz Verde,
+node,5280502432,-33.5764186,-70.6088534,Consulta médica,,Puente Alto
+node,5287683623,-33.4161417,-70.5868196,Farmacia,Hergofar,Las Condes
+node,5293776919,-33.4155923,-70.5893069,Farmacia,SalcoBrand,Las Condes
+node,5312804565,-33.2049009,-70.6752522,Farmacia,Farmacia Dr. Simi,
+node,5319193522,-33.4638197,-70.6487894,Farmacia,Farmacias del Dr. Simi,
+node,5325445085,-33.4050579,-70.5738113,Farmacia,Cruz Verde,Las Condes
+node,5351953021,-33.4075835,-70.5716718,Farmacia,Cruz Verde,Las Condes
+node,5379987390,-33.3901424,-70.498335,Farmacia,SalcoBrand,Las Condes
+node,5380011259,-33.3956111,-70.5062549,Farmacia,SalcoBrand,Las Condes
+node,5404555967,-33.4027432,-70.8544617,Clínica o centro de salud,Cecosf Irene Frei Montalva,Pudahuel
+node,5455482787,-33.4159866,-70.5939473,Farmacia,Espacio Salcobrand,Las Condes
+node,5579076521,-33.4288929,-70.6101102,Farmacia,Cruz Verde,
+node,5583551497,-33.533961,-70.6672467,Clínica o centro de salud,Centro Oftalmológico Municipal,
+node,5645883555,-33.5525139,-70.6888015,Clínica o centro de salud,CESFAM Santa Laura,
+node,5673367608,-33.8133053,-70.7425439,Farmacia,Cruz Verde,
+node,5674153816,-33.4538342,-70.663132,Farmacia,Bioequilibrio,Santiago
+node,5695138790,-33.4585165,-70.6455544,Farmacia,Valle de vida,
+node,5729311067,-33.4460499,-70.6490454,Farmacia,Alquimia,
+node,5764230782,-33.454395,-70.6573232,Farmacia,,
+node,5802632992,-33.447341,-70.667199,Farmacia,Farmacia Ochoa,
+node,5810538408,-33.443961,-70.6444527,Farmacia,Farmacias Gama,
+node,5859969950,-33.4391008,-70.6158847,Farmacia,Cruz Verde,Providencia
+node,5865796985,-33.4488244,-70.6350134,Consulta médica,Instituto Nacional de Acupuntura y medicina china,Santiago
+node,5871068381,-33.6846838,-71.2168508,Consulta médica,ACHS Melipilla,
+node,5873440385,-33.3879918,-70.5647747,Farmacia,Farmacia Galenica,Vitacura
+node,5904133955,-33.3985095,-70.5861442,Farmacia,Cruz Verde,Vitacura
+node,5917345460,-33.7469485,-70.8659114,Consulta médica,CECOSF La Islita,Isla de Maipo
+node,5920962879,-33.4430123,-70.6495153,Clínica o centro de salud,Clínica CELA Santiago Centro,Santiago
+node,5921435504,-33.3828786,-70.5319353,Clínica o centro de salud,Clínica CELA Las Condes,Las Condes
+node,5939634551,-33.5594569,-70.7842463,Farmacia,Cruz Verde,
+node,5959702409,-33.5111093,-70.7575844,Clínica o centro de salud,IntegraMédica Maipú,Maipú
+node,6088521752,-33.4456116,-70.6469754,Farmacia,Paris,
+node,6131372280,-33.7030357,-70.5642558,Farmacia,Farmacia El Principal,
+node,6133704846,-33.6316018,-70.7569948,Farmacia,Cruz Verde,Calera de Tango
+node,6133704847,-33.6316142,-70.7568231,Clínica o centro de salud,Clínica Calera de Tango,Calera de Tango
+node,6170419585,-33.5151545,-70.6048682,Consulta médica,Flodial,
+node,6170419588,-33.5140494,-70.6055732,Consulta médica,Mutual de Seguridad,
+node,6226221883,-33.3755482,-70.684932,Farmacia,San Andrés,
+node,6311524273,-33.5415573,-70.771238,Farmacia,Farmacias SalcoBrand,
+node,6311524274,-33.5449643,-70.7690826,Farmacia,,
+node,6347497389,-33.479004,-70.5452932,Farmacia,SalcoBrand,Peñalolén
+node,6347499141,-33.4787316,-70.5444882,Farmacia,Farmacias Ahumada,Peñalolén
+node,6365408845,-33.4252374,-70.6109018,Farmacia,Cruz Verde,
+node,6428964103,-33.7345464,-70.7386782,Consulta médica,Centro Medico Santa Catalina,
+node,6537886986,-33.6097444,-70.5759508,Consulta médica,Psiquiatra Luis Luarte,
+node,6538845577,-33.5538784,-70.6754374,Farmacia,Cruz Verde,El Bosque
+node,6554336619,-33.4124786,-70.5781803,Farmacia,Liga Chilena contra la Epilepsia,Las Condes
+node,6558926744,-33.4367768,-70.6233043,Farmacia,,
+node,6587243320,-33.5012622,-70.5928835,Clínica o centro de salud,Centro de Diagnóstico CEDINTA,
+node,6614584182,-33.418103,-70.6005634,Farmacia,SalcoBrand,Las Condes
+node,6621452310,-33.5612508,-70.8278654,Clínica o centro de salud,Clínica del Sol,
+node,6641864937,-33.4122166,-70.5664566,Clínica o centro de salud,Clínica CELA Manquehue,Las Condes
+node,6644792888,-33.4397627,-70.5361088,Clínica o centro de salud,Clínica CELA La Reina,La Reina
+node,6644900666,-33.569895,-70.5570911,Consulta médica,Clínica CELA,Puente Alto
+node,6650618285,-33.4235792,-70.608872,Consulta médica,Clini Salud,Providencia
+node,6651764177,-33.5162394,-70.5993874,Clínica o centro de salud,Clínica CELA,La Florida
+node,6702088243,-33.3675548,-70.7164338,Farmacia,Farmacia Belén,
+node,6755325043,-33.2791639,-70.6283486,Consulta médica,MEDS Piedra Roja,
+node,6765350508,-33.425816,-70.5775639,Farmacia,Cruz Verde,Las Condes
+node,6772303338,-33.4556313,-70.5975912,Farmacia,Farmacia Santa Gemita,Ñuñoa
+node,6786341819,-33.4452745,-70.6499792,Farmacia,Farmacias del Dr. Simi,
+node,6805804941,-33.4545193,-70.5997178,Farmacia,Santa Gemita,Ñuñoa
+node,6806790361,-33.4548546,-70.5999339,Farmacia,,Ñuñoa
+node,6828028774,-33.4556757,-70.5981393,Farmacia,FarmaFull,Ñuñoa
+node,6828031785,-33.4549945,-70.5986823,Farmacia,Farmacia Homeopática Nat Pharma,Ñuñoa
+node,7009112985,-33.457119,-70.7018142,Hospital,Clínica RedSalud Santiago,
+node,7026011685,-33.4437059,-70.6324879,Clínica o centro de salud,Bionet S.A.,
+node,7176094207,-33.5103591,-70.6491659,Clínica o centro de salud,CESFAM Recreo,
+node,7216914087,-33.9478572,-71.5603994,Consulta médica,Posta de salud rural nihue,
+node,7235739785,-33.3509691,-70.7392065,Farmacia,Belén,
+node,7235749386,-33.3555646,-70.7281655,Farmacia,Cruz Verde,
+node,7254082787,-33.4860801,-70.6256012,Farmacia,Farmacias del Dr. Simi,San Joaquin
+node,7297967909,-33.4246033,-70.6133651,Farmacia,Farmacias del Dr. Simi,Providencia
+node,7486128977,-33.6312524,-70.7109026,Clínica o centro de salud,Integramédica,San Bernardo
+node,7539141388,-33.3551824,-70.7281375,Clínica o centro de salud,VidaIntegra,
+node,7545674668,-33.3593616,-70.7295303,Farmacia,FarmaTout,
+node,7563053642,-33.7329954,-70.7329796,Farmacia,Farmacias Ahumada,
+node,7590867894,-33.4382158,-70.6915712,Farmacia,Farmacia Espoz,Quinta Normal
+node,7624248135,-33.419876,-70.6092226,Clínica o centro de salud,Clínica Le Ciel,Providencia
+node,7638783414,-33.4191849,-70.6091191,Clínica o centro de salud,Convatec Medical Care,
+node,7638803554,-33.4187713,-70.6090589,Clínica o centro de salud,Clínica Somno,
+node,7686137131,-33.4289274,-70.5987973,Farmacia,Cruz Verde,Providencia
+node,7934661021,-33.4363702,-70.6498656,Farmacia,Farmacia Comunitaria Doctora Eloísa Díaz,
+node,8033063604,-33.355068,-70.7287354,Farmacia,SalcoBrand,
+node,8191681307,-33.4709186,-71.1083344,Farmacia,,
+node,8271983599,-33.6342233,-70.7087514,Farmacia,Cruz Verde,San Bernardo
+node,8303894731,-33.4901055,-70.7541874,Farmacia,Farmaceus,Maipú
+node,8319734163,-33.5460822,-70.6676658,Farmacia,Farmacias Ahumada,
+node,8319734211,-33.5782517,-70.6751643,Farmacia,Farmacia Mazel Tov,El Bosque
+node,8379763285,-33.5013638,-70.6679288,Farmacia,Cruz Verde,Pedro Aguirre Cerda
+node,8487012017,-33.4430015,-70.6389095,Consulta médica,Centro del Cáncer UC Christus,
+node,8544878590,-33.4417026,-70.5436267,Farmacia,Cruz Verde,La Reina
+node,8544878591,-33.4407408,-70.5435687,Farmacia,Farmacias Ahumada,La Reina
+node,8619109909,-33.4525923,-70.6631714,Farmacia,Su Salud,Santiago
+node,8623607767,-33.4303832,-70.633549,Consulta médica,Primeros Auxilios,
+node,8818646893,-33.358832,-70.7470313,Clínica o centro de salud,Apsa Salud,
+node,8855178249,-33.3947094,-70.5635889,Consulta médica,Doctora Teresa Chomali,
+node,8949365217,-33.4531469,-70.5697376,Farmacia,Cruz Verde,La Reina
+node,8949763080,-33.3574088,-70.7286429,Farmacia,Farmacias del Dr. Simi,
+node,8952447944,-33.3684151,-70.7307794,Farmacia,Cruz Verde,
+node,8986839817,-33.3592898,-70.7467553,Farmacia,Farmacias Ahumada,
+node,9000136976,-33.4786503,-70.6366066,Clínica o centro de salud,CESFAM Yalta San Joaquín,San Joaquín
+node,9001951628,-33.4153836,-70.5829873,Clínica o centro de salud,UC Christus,Las Condes
+node,9036505621,-33.4646923,-70.5896879,Consulta médica,SAPU Ñuñoa,Ñuñoa
+node,9045286954,-33.3344333,-70.7129469,Farmacia,Cruz Verde,Quilicura
+node,9051683269,-33.3580489,-70.7329172,Farmacia,Farmaxal,Quilicura
+node,9057780087,-33.553452,-70.6768378,Farmacia,Farmacias Ahumada,El Bosque
+node,9057780090,-33.5533203,-70.6765886,Farmacia,Farmacias del Dr. Simi,El Bosque
+node,9067037533,-33.3826287,-70.532039,Farmacia,Liga Chilena contra la Epilepsia,Las Condes
+node,9080881897,-33.4175041,-70.6549904,Farmacia,Cruz Verde,
+node,9082264350,-33.420284,-70.6561168,Clínica o centro de salud,Cruz Nacional,
+node,9115408231,-33.5007401,-70.5854595,Farmacia,Farmacias 24,Peñalolén
+node,9136393135,-33.6338189,-70.7085837,Farmacia,Farmacias Ahumada,San Bernardo
+node,9159337090,-33.4422315,-70.6396116,Farmacia,Farmacias Ahumada,
+node,9228564385,-33.4175104,-70.6552738,Clínica o centro de salud,Integramédica,
+node,9306666887,-33.3589434,-70.7469636,Farmacia,Farmacias del Dr. Simi,
+node,9310490879,-33.5213782,-70.5961941,Consulta médica,Maiposalud,
+node,9310490880,-33.5214747,-70.5966101,Farmacia,Farmacias Galénica,
+node,9393189852,-33.5092027,-70.7070501,Farmacia,Farmacia Solufar,
+node,9525500598,-33.3574516,-70.7299768,Farmacia,SalcoBrand,Quilicura
+node,9617768521,-33.4000901,-70.7926334,Farmacia,Cruz Verde,Pudahuel
+node,9647577753,-33.3968327,-70.7948801,Consulta médica,Policlínico IST,Pudahuel
+node,9689186853,-33.5822025,-70.6768922,Farmacia,Farmacias Belén,El Bosque
+node,9773332244,-33.6256195,-70.6276515,Consulta médica,Vacunatorio Covid,
+node,9784310522,-33.558143,-70.6779167,Farmacia,Mival,
+node,9784384161,-33.5904471,-70.7092635,Farmacia,Lestrange,San Bernardo
+node,9789125100,-33.0847481,-70.9291989,Farmacia,Farmacia Belén,
+node,9821403928,-33.4394456,-70.6210146,Farmacia,SalcoBrand,Providencia
+node,9859607687,-33.4001138,-70.7941312,Consulta médica,Policlínico IST,Pudahuel
+node,9948012315,-33.3554374,-70.7281656,Farmacia,La Rebaja,
+node,9953218502,-33.367659,-70.6783161,Farmacia,Farmacias del Dr. Simi,Huechuraba
+node,9953218503,-33.3673279,-70.6788388,Farmacia,Cruz Verde,Huechuraba
+node,9953779769,-33.4091817,-70.6605734,Clínica o centro de salud,RedSalud,
+node,9970100445,-33.3647555,-70.7301545,Farmacia,Farmacias EsSalud,
+node,9972938845,-33.5910469,-70.5415272,Farmacia,Cruz Verde,
+node,9978723780,-33.3744753,-70.7188847,Farmacia,Cruz Verde,
+node,10062384226,-33.43801,-70.6160935,Farmacia,Más Ahorro,Providencia
+node,10062384697,-33.3556241,-70.539542,Farmacia,SalcoBrand,Lo Barnechea
+node,10080785041,-33.4455087,-70.5706304,Farmacia,Farmacias Human Pharma,La Reina
+node,10099551083,-33.3902146,-70.6201371,Farmacia,Farmacias Ahumada,
+node,10122920457,-33.4531168,-70.5743949,Farmacia,Farmabien,Ñuñoa
+node,10148497071,-33.3625369,-70.6701138,Farmacia,Farmacias del Dr. Simi,Huechuraba
+node,10164526542,-33.4412219,-70.573103,Farmacia,Farmaetika,Ñuñoa
+node,10224159664,-33.4425706,-70.6445583,Farmacia,Farmacias del Dr. Simi,
+node,10261079697,-33.482366,-70.6488854,Farmacia,Farmacias Farma+Plus,San Miguel
+node,10268906249,-33.4452215,-70.6544207,Farmacia,Cruz Verde,Santiago
+node,10268958408,-33.3765565,-70.5690003,Farmacia,Farmacias Ahumada,Vitacura
+node,10268974309,-33.4123789,-70.6028435,Clínica o centro de salud,,
+node,10276977919,-33.4180383,-70.6042631,Farmacia,Cruz Verde,Providencia
+node,10276977920,-33.4180633,-70.6041154,Farmacia,SalcoBrand,Providencia
+node,10277011019,-33.4229054,-70.6118543,Farmacia,EcoFarmacias,Providencia
+node,10277022306,-33.4298542,-70.622632,Farmacia,Farmacias La Rebaja,Providencia
+node,10293943635,-33.4230403,-70.7399408,Farmacia,Farmacias de Barrio,Cerro Navia
+node,10301286243,-33.2158591,-70.6733975,Farmacia,Farmacia del Valle,
+node,10623994693,-33.4509612,-70.5893268,Farmacia,Cruz Verde,Ñuñoa
+node,10689131499,-33.5461049,-70.6841443,Consulta médica,CECOSF Santa Laura,El Bosque
+node,10719134027,-33.440957,-70.5362276,Clínica o centro de salud,Clínica Alemana,La Reina
+node,10726889611,-33.4401112,-70.5361522,Clínica o centro de salud,Clínica Meds,La Reina
+node,10728551408,-33.4431028,-70.6448469,Farmacia,Maicao,
+node,10735958213,-33.5853832,-70.6279839,Farmacia,Farmacia Meddica,La Pintana
+node,10757995342,-33.450399,-70.6791767,Farmacia,Farmacias del Dr. Simi,
+node,10767444577,-33.5641891,-70.6826146,Farmacia,Vida Farma,El Bosque
+node,10767474284,-33.5438237,-70.6320227,Farmacia,Farmacia Comunitaria Vida Buena,La Granja
+node,10774289743,-33.5176634,-70.716548,Farmacia,SalcoBrand,
+node,10774289744,-33.5177596,-70.7167599,Farmacia,Farmacias del Dr. Simi,
+node,10774289746,-33.517887,-70.717991,Farmacia,Cruz Verde,
+node,10774289753,-33.5164044,-70.716033,Farmacia,Farmacias Ahumada,
+node,10774289778,-33.5175192,-70.7163213,Farmacia,Cruz Verde,
+node,10780143932,-33.3665985,-70.7136016,Farmacia,Farmacias Bicentenario,
+node,10780475648,-33.6326779,-70.708319,Farmacia,SalcoBrand,San Bernardo
+node,10791380705,-33.3583778,-70.721318,Farmacia,Farmacia DMedical,
+node,10806564147,-33.4515669,-70.679599,Farmacia,Farmacias del Dr. Simi,
+node,10820350158,-33.6329091,-70.707873,Farmacia,Farmacias del Dr. Simi,San Bernardo
+node,10822849634,-33.4535215,-70.6868559,Farmacia,Cruz Verde,
+node,10822930611,-33.4522499,-70.6823666,Farmacia,Naturland,
+node,10822930612,-33.4527153,-70.6823961,Farmacia,SalcoBrand,
+node,10823491967,-33.3986434,-70.5988275,Farmacia,Cruz Verde,Vitacura
+node,10846714732,-33.4521666,-70.6282196,Farmacia,Farma Oferta,
+node,10869063599,-33.3541839,-70.6784811,Farmacia,Cruz Verde,Huechuraba
+node,10869358199,-33.4351481,-70.615253,Farmacia,Farmacias Mena Penrroz,
+node,10887714950,-33.4261407,-70.6148321,Farmacia,Aravil Farmacia,
+node,10892276660,-33.4521185,-70.5404598,Farmacia,Farmacias del Dr. Simi,
+node,10903752259,-33.423911,-70.5794869,Farmacia,Farmacias del Dr. Simi,Las Condes
+node,10905309924,-33.4338767,-70.6573541,Farmacia,Farmacia Ultra Solidaria,Santiago
+node,10915399288,-33.4441405,-70.6543729,Farmacia,Cruz Verde,
+node,10921826323,-33.4213531,-70.6183017,Farmacia,Cruz Verde,
+node,10945596393,-33.4972275,-70.6147132,Farmacia,Cruz Verde,Macul
+node,10956681386,-33.5112594,-70.5912709,Farmacia,Farmacias Ahumada,
+node,10992814872,-33.4431409,-70.6454667,Clínica o centro de salud,IntegraMédica Alameda,Santiago
+node,10996558492,-33.3650576,-70.7306919,Farmacia,Cruz Verde,
+node,11005206264,-33.4368255,-70.6473375,Farmacia,Manríquez,
+node,11005206274,-33.4398249,-70.6553763,Farmacia,SalcoBrand,Santiago
+node,11005321390,-33.2182115,-70.7316384,Farmacia,Farmacia Chicureo,Colina
+node,11010943517,-33.6329467,-70.7089391,Farmacia,Farmacias Ahumada,San Bernardo
+node,11013158240,-33.5056651,-70.7570628,Farmacia,Farmacia Farma Atento,
+node,11070267147,-33.3687917,-70.7313833,Farmacia,Farmacias del Dr. Simi,Quilicura
+node,11074115171,-33.3545321,-70.7212687,Consulta médica,Centro Médico Montefiori,
+node,11082199317,-33.4515964,-70.6482898,Farmacia,Farmacias La Rebaja,Santiago
+node,11105954870,-33.4239428,-70.6537972,Farmacia,Cruz Verde,Independencia
+node,11105954871,-33.4245786,-70.6535317,Farmacia,Farmacias del Dr. Simi,Independencia
+node,11105954873,-33.42401,-70.653293,Farmacia,Farmacias Ahumada,Independencia
+node,11105954880,-33.4247554,-70.6540306,Clínica o centro de salud,Centro Médico Red Salud,Independencia
+node,11105954881,-33.4245808,-70.6530301,Farmacia,SalcoBrand,Independencia
+node,11108355754,-33.5943231,-70.6976544,Farmacia,Farmacias del Dr. Simi,
+node,11119520197,-33.4055718,-71.1363208,Farmacia,Farmacias del Dr. Simi,
+node,11119520205,-33.4047792,-71.1353271,Farmacia,Farmacia El Sol,
+node,11147498358,-33.3663542,-70.6781077,Farmacia,Cruz Verde,Huechuraba
+node,11150773962,-33.3843948,-70.5304927,Farmacia,Cruz Verde,
+node,11172535584,-33.4663653,-70.6297342,Clínica o centro de salud,CESFAM Padre Orellana,Santiago
+node,11173349309,-33.5346062,-70.6646955,Farmacia,Farmacia Municipal,La Cisterna
+node,11173349321,-33.5128931,-70.656893,Farmacia,Farmacias Ahumada,
+node,11175193639,-33.4936731,-70.7087915,Consulta médica,COSAM Cerrillos,Cerrillos
+node,11175223213,-33.5403996,-70.7703938,Consulta médica,CECOSF Futramapu,Maipu
+node,11176879520,-33.433265,-70.7317512,Consulta médica,SAPU Doctor Arturo Albertz,
+node,11176912082,-33.6696289,-70.9377254,Consulta médica,SAPU Doctor Alberto Allende Jones,
+node,11176941345,-33.7012867,-71.2179905,Consulta médica,SAPU Doctor Francisco Boris Soler,
+node,11176966755,-33.4303667,-70.7145094,Consulta médica,SAPU Garín,
+node,11177399985,-33.6108508,-70.8954421,Consulta médica,SAPU Peñaflor,
+node,11178050497,-33.4018332,-70.5752623,Farmacia,Cruz Verde,
+node,11178050499,-33.4016447,-70.5755596,Farmacia,SalcoBrand,
+node,11186685241,-33.4663611,-70.5881188,Clínica o centro de salud,CESFAM Salvador Bustos,Ñuñoa
+node,11205691079,-33.4570086,-70.5336445,Consulta médica,COSAM La Reina,La Reina
+node,11205742616,-33.4740005,-70.5742453,Clínica o centro de salud,CESFAM Padre Gerardo Whelan,Peñalolen
+node,11205759214,-33.4785596,-70.5951364,Consulta médica,COSAM Macul,Macul
+node,11207962710,-33.42384,-70.6457981,Clínica o centro de salud,CESFAM Recoleta,Santiago
+node,11210257722,-33.437983,-70.7498901,Consulta médica,SAR La Estrella,
+node,11210260204,-33.6819957,-70.9862154,Consulta médica,SAPU El Monte,
+node,11210283891,-33.442633,-70.544492,Consulta médica,SAPU La Reina,
+node,11210287454,-33.4394001,-70.7095636,Consulta médica,SAPU Santa Anita,
+node,11210315575,-33.4793898,-70.5332915,Consulta médica,CECOSF General Carol Urzúa Ibáñez,Peñalolén
+node,11210327709,-33.5571327,-70.5822792,Consulta médica,SAPU José Alvo,
+node,11210334023,-33.6412724,-70.3516123,Consulta médica,COSAM San José de Maipo,
+node,11210369645,-33.3663056,-70.5092618,Consulta médica,CECOSF Bicentenario,Lo Barnechea
+node,11210383830,-33.4779501,-70.68969,Consulta médica,CECOSF Buzeta,
+node,11210389096,-33.4376288,-70.6062704,Consulta médica,CECOSF Andacollo,
+node,11210392480,-33.4988877,-70.6328255,Consulta médica,CECOSF Martín Henríquez,
+node,11210392546,-33.4693321,-70.6025654,Consulta médica,SAPU Rosita Renard,Ñuñoa
+node,11210400726,-33.3516351,-70.5098526,Consulta médica,SAPU Lo Barnechea,Lo Barnechea
+node,11210403883,-33.4440122,-70.6961471,Consulta médica,CECOSF Plaza México,
+node,11210427727,-33.4767281,-70.5431928,Consulta médica,SAPU Carol Urzúa Ibáñez,Peñalolén
+node,11210444145,-33.4765692,-70.5928068,Consulta médica,SAPU Santa Julia,Macul
+node,11210512796,-33.4740454,-70.5740979,Consulta médica,SAPU Lo Hermida,Peñalolen
+node,11210524488,-33.3945086,-70.6580224,Consulta médica,SAPU Alberto Bachelet Martínez,Conchalí
+node,11210547186,-33.4934909,-70.6573931,Clínica o centro de salud,CESFAM Barros Luco,San Miguel
+node,11210551758,-33.3867002,-70.641692,Consulta médica,SAPU Cristo Vive,Recoleta
+node,11210563435,-33.3885965,-70.6713678,Consulta médica,SAPU Lucas Sierra,Conchali
+node,11210574636,-33.3542576,-70.7378866,Consulta médica,SAPU Presidente Salvador Allende Gossens,Quilicura
+node,11210589418,-33.4391591,-70.7090685,Clínica o centro de salud,CESFAM Santa Anita,Lo Prado
+node,11210598676,-33.4867994,-70.6236359,Clínica o centro de salud,CESFAM/ SAPU San Joaquín,San Jaoquín
+node,11210726469,-33.503598,-70.6627546,Consulta médica,CECOSF Atacama,
+node,11210730299,-33.6787761,-70.9553324,Consulta médica,CECOSF VilLa Los Presidentes,
+node,11210755401,-33.5340495,-70.6523895,Consulta médica,CECOSF Eduardo Frei Montalva,
+node,11210876835,-33.5226967,-70.6974858,Clínica o centro de salud,CESFAM Julio Acuña Pinzón,Lo Espejo
+node,11218710505,-33.7346279,-70.7846017,Clínica o centro de salud,CESFAM Maipo,Buin
+node,11222860635,-33.4186867,-70.7410532,Clínica o centro de salud,CESFAM Doctor Adalberto Steeger,Cerro Navia
+node,11222889096,-33.4304339,-70.7141744,Clínica o centro de salud,CESFAM Garín,Quinta Normal
+node,11222921308,-33.436383,-70.7508828,Clínica o centro de salud,CESFAM PudahuEl Estrella,Pudahuel
+node,11223015423,-33.7013524,-71.2181933,Clínica o centro de salud,CESFAM Doctor Francisco Boris Soler,Melipilla
+node,11223025438,-33.6823691,-70.9859342,Clínica o centro de salud,CESFAM El Monte,El Monte
+node,11223027519,-33.8947534,-71.455601,Clínica o centro de salud,CESFAM San Pedro,San Pedro
+node,11223027520,-34.0322288,-71.1001926,Clínica o centro de salud,CESFAM Villa Alhué,Alhué
+node,11223048033,-33.4190372,-70.7019836,Consulta médica,COSAM Quinta Normal,Quinta Normal
+node,11223050448,-33.4173732,-70.7286383,Consulta médica,COSAM Cerro Navia,Cerro Navia
+node,11223053142,-33.6698575,-70.9376127,Clínica o centro de salud,CESFAM Doctor Alberto Allende Jones,Talagante
+node,11223057217,-33.4394432,-70.7199344,Consulta médica,COSAM Lo Prado,Lo Prado
+node,11223059772,-33.4480269,-70.7516398,Consulta médica,COSAM Pudahuel,Pudahuel
+node,11223075016,-33.6697022,-70.937334,Consulta médica,COSAM Talagante,Talagante
+node,11223158055,-33.6898447,-71.218121,Consulta médica,COSAM Melipilla,Melipilla
+node,11223159798,-33.6000855,-70.6773152,Consulta médica,CECOSF Doctor Raúl Brañes,
+node,11223173529,-33.6027626,-70.8528937,Consulta médica,COSAM Peñaflor,Peñaflor
+node,11223198841,-33.7283,-70.9870147,Consulta médica,CECOSF San Vicente De Naltagua,
+node,11223257034,-33.6863123,-71.0222991,Consulta médica,CECOSF Lo Chacón,
+node,11225263890,-33.4060631,-70.6710324,Consulta médica,CECOSF Las Enredaderas,
+node,11225290270,-33.5888782,-70.5795542,Consulta médica,COSAM CEIF Puente Alto Norte,
+node,11225292664,-33.5353324,-70.5574992,Consulta médica,CECOSF Las Lomas,
+node,11225296340,-33.662406,-70.9170092,Consulta médica,SAR Oriente María Eugenia Torres,
+node,11225545594,-33.4181566,-70.7088357,Consulta médica,CECOSF Catamarca,
+node,11225564441,-33.4049002,-70.712866,Consulta médica,COSAM Renca,Renca
+node,11225567261,-33.4157016,-70.7674366,Consulta médica,CECOSF Los Lagos,Cerro Navia
+node,11225591487,-33.663256,-70.92933,Consulta médica,SAPU Marcela Jacques Vargas,Talagante
+node,11228252281,-33.5104779,-70.7626949,Consulta médica,COSAM Maipú,Maipú
+node,11229720952,-33.3684912,-70.7308304,Farmacia,SalcoBrand,
+node,11229900168,-33.3668398,-70.7205789,Farmacia,Farmacia Real,
+node,11235826651,-33.4500114,-70.6214016,Farmacia,Farmacias Ahumada,
+node,11239834847,-33.493368,-70.6700931,Consulta médica,COSAM Pedro Aguirre Cerda,Pedro Aguirre Cerda
+node,11239900443,-33.4917934,-70.6382365,Consulta médica,COSAM San Joaquín,San Joaquín
+node,11241003326,-33.5092312,-70.6776043,Consulta médica,COSAM Lo Espejo,Lo Espejo
+node,11241038190,-33.4861141,-70.6325325,Consulta médica,CECOSF Sierra Bella,San Joaquín
+node,11242100412,-33.5632083,-70.7058103,Consulta médica,CECOSF Rapa Nui,San Bernardo
+node,11242117877,-33.5002723,-70.68544,Consulta médica,CECOSF Cooperación,Pedro Aguirre Cerda
+node,11242147641,-33.5126246,-70.6366089,Consulta médica,CECOSF Juan Aravena,San Joaquín
+node,11242152076,-33.6682095,-70.745701,Consulta médica,CECOSF Lo Herrera,San Bernardo
+node,11242154049,-33.4981522,-70.6242446,Consulta médica,CECOSF Reverendo Javier Peró,San Joaquin
+node,11242693653,-33.4484535,-70.8440798,Farmacia,Farmacia CDLV,
+node,11243762085,-33.5076206,-70.6940069,Consulta médica,SAPU Dental Valledor Tres,Lo Espejo
+node,11272489002,-33.5116246,-70.5784089,Consulta médica,COSAM La Florida,La Florida
+node,11272491694,-33.5369055,-70.6411733,Consulta médica,COSAM La Rinconada,San Ramón
+node,11272522688,-33.6089538,-70.5770348,Consulta médica,COSAM Puente Alto,Puente Alto
+node,11284339296,-33.5197779,-70.642687,Clínica o centro de salud,CESFAM Modelo,San Ramón
+node,11291963164,-33.4543775,-70.6053566,Farmacia,Cruz Verde,
+node,11308822081,-33.4437526,-70.7234309,Farmacia,Farmacias Díaz,Lo Prado
+node,11330928246,-33.4435016,-70.6470006,Farmacia,Mundo Natural,
+node,11336738012,-33.6803362,-71.2100938,Farmacia,Cruz Verde,
+node,11337151635,-33.3651947,-70.721394,Farmacia,FarmaTout,
+node,11338363354,-33.4616533,-70.7502593,Consulta médica,CECOSF Padre Félix Gutiérrez Donoso,Pudahuel
+node,11338540368,-33.449967,-70.7462017,Consulta médica,CECOSF Santa Corina,Pudahuel
+node,11338546695,-33.463656,-70.7484844,Consulta médica,CECOSF Río Claro,Pudahuel
+node,11338675149,-33.6788081,-71.206957,Consulta médica,CECOSF Padre Demetrio Bravo,Melipilla
+node,11338708401,-33.7355901,-70.8617869,Consulta médica,CECOSF La Islita,IsLa De Maipo
+node,11338767153,-33.3932963,-71.1255605,Consulta médica,CECOSF Curacaví,Curacavi
+node,11338768007,-33.6788745,-71.2320356,Consulta médica,CECOSF Obispo Pablo Lizama,Melipilla
+node,11338777124,-33.6139184,-70.9016336,Consulta médica,SAPU Santa Rosa de Chena,
+node,11338792669,-33.7606432,-71.3286978,Consulta médica,CECOSF Codigua,Melipilla
+node,11338795861,-33.5179175,-70.775111,Hospital,Hospital Clínico Metropolitano El Carmen Doctor Luis Valentín Ferrada,Maipú
+node,11339161511,-33.3760042,-70.6845808,Farmacia,Farmacia Municipal de Conchalí,
+node,11356658747,-33.4185886,-70.7410077,Consulta médica,SAPU Doctor Adalberto Steeger,
+node,11356679710,-33.4499788,-70.7297715,Consulta médica,SAPU Pablo Neruda,
+node,11356713786,-33.4567498,-70.742908,Consulta médica,SAPU Violeta Parra,
+node,11359040200,-33.4286949,-70.7155636,Farmacia,Farmacias Mevic,Quinta Normal
+node,11367128466,-33.3642179,-70.7301092,Farmacia,BlueFarma,
+node,11382064013,-33.3568076,-70.7173894,Farmacia,Farmacias Higia,Quilicura
+node,11382064054,-33.3619488,-70.7207984,Farmacia,Farmacias Antonio,
+node,11384461647,-33.5835777,-70.6771931,Farmacia,Farmacia Comunitaria,San Bernardo
+node,11390578485,-33.2847828,-70.8774714,Farmacia,Farmacia Leticia,
+node,11390578521,-33.2847973,-70.8766202,Farmacia,Farmacias del Dr. Simi,
+node,11413570681,-33.4157724,-70.5397757,Clínica o centro de salud,Integramédica,Las Condes
+node,11413570689,-33.4160724,-70.539832,Farmacia,SalcoBrand,Las Condes
+node,11413570715,-33.41575,-70.5408298,Farmacia,Cruz Verde,Las Condes
+node,11419307099,-33.4695154,-70.6475601,Consulta médica,Núcleo Salud,Santiago
+node,11419396355,-33.3641944,-70.7342124,Farmacia,Farmacia Mediahorro,Quilicura
+node,11430253533,-33.3704719,-70.7209009,Farmacia,Farmacia Genérica,Quilicura
+node,11446371717,-33.5461161,-70.6840476,Consulta médica,SAPU Santa Laura,El Bosque
+node,11446371723,-33.3911067,-70.6988078,Consulta médica,SAPU Huamachuco,Renca
+node,11446371749,-33.4195052,-70.6511825,Consulta médica,Servicio Médico y Dental de Alumnos (SEMDA),
+node,11506623197,-33.0742908,-70.7180899,Consulta médica,Posta de Salud Rural Colorado,El Colorado
+node,11506653538,-33.3044562,-70.6901318,Consulta médica,Posta de Salud Rural Las Canteras,Las Canteras
+node,11506660955,-32.9656812,-70.8353975,Consulta médica,Posta de Salud Rural Montenegro,
+node,11506663486,-33.0832122,-70.9283233,Consulta médica,Posta de salud rural la capilla de caleu,
+node,11506670675,-33.0081751,-70.8919453,Consulta médica,Posta de salud rural rungue,Tiltil
+node,11506674997,-33.268541,-70.6790299,Consulta médica,Posta de Salud Rural Los Ingleses,
+node,11506687587,-33.7213059,-71.0105299,Consulta médica,Posta de salud rural san antonio de naltagua,Isla de Maipo
+node,11506687686,-33.7133008,-70.8549487,Consulta médica,Posta de salud rural aliro cárcarmo,Lonquen
+node,11506691568,-33.0286922,-70.6945541,Consulta médica,Posta de Salud Rural Chacabuco,Colina
+node,11506809033,-33.7323997,-70.9072333,Consulta médica,Posta de Salud Gacitúa,Isla de Maipo
+node,11506809034,-33.7845668,-70.8858919,Consulta médica,Posta de Salud Rural Las Mercedes,Isla De Maipo
+node,11506832923,-33.5716394,-71.0975609,Consulta médica,Posta de Salud Rural Pahuilmo,Pahuilmo
+node,11506843960,-33.6906694,-70.7015771,Consulta médica,Posta de Salud Rural El Recurso,Buin
+node,11506849801,-33.9109366,-71.6074796,Consulta médica,Posta de Salud Rural La Manga,La Manga
+node,11506859278,-33.4669089,-71.1025525,Consulta médica,Posta de salud rural santa emilia,Santa Emilia
+node,11506865775,-33.9258509,-71.4872417,Consulta médica,Posta de salud rural el prado,El Prado
+node,11506877600,-33.9842238,-71.0630524,Consulta médica,Posta de salud rural pichi,Pichi
+node,11506877749,-33.8118175,-70.8606347,Consulta médica,Posta de salud rural valdivia de paine,Buin
+node,11506878970,-34.0325849,-71.0024307,Consulta médica,Posta de salud rural el asiento,El Asiento
+node,11506879226,-33.6465456,-70.5341251,Consulta médica,Posta de Salud Rural Santa Rita,
+node,11506887254,-33.6706776,-70.6656546,Consulta médica,Posta de salud rural los morros,
+node,11506892649,-33.8508265,-70.9428341,Consulta médica,Posta de salud rural rangue,
+node,11506901495,-33.6403057,-70.7662752,Consulta médica,Posta de Salud Rural Santa Inés,Calera de Tango
+node,11506916965,-33.6688814,-70.6209364,Consulta médica,Posta de salud rural san vicente,
+node,11506924903,-33.6910398,-70.5780571,Consulta médica,Posta de salud rural lo arcaya,Lo Arcaya
+node,11506926879,-33.7837751,-70.2334053,Consulta médica,Posta de salud rural san gabriel,San José de Maipo
+node,11506930027,-33.588052,-70.471453,Consulta médica,Posta de Salud Rural Las Vertientes,San José de Maipo
+node,11507724201,-33.4426198,-70.5997191,Farmacia,La Farma,Providencia
+node,11507771093,-33.5204059,-70.5997113,Farmacia,Knop,La Florida
+node,11507771100,-33.5178379,-70.6018021,Farmacia,Novasalud,
+node,11507771170,-33.4764806,-70.6492495,Farmacia,Farmacias del Dr. Simi,
+node,11507808300,-33.5587034,-70.5860445,Farmacia,Farmacia Ciudadana La Florida,La Florida
+node,11515375870,-33.4529166,-70.6234857,Farmacia,Farmacia integral,
+node,11515375871,-33.4535371,-70.6230546,Farmacia,Farmacia Pucón,
+node,11515380270,-33.451634,-70.6178332,Farmacia,Farmacia Ekonoplus,
+node,11516987455,-33.4424414,-70.612949,Farmacia,Farmacia El Químico,
+node,11543317769,-33.4348992,-70.6017804,Consulta médica,Grupo Petrinovic,
+node,11563084823,-33.4423119,-70.6520628,Farmacia,Farmacias del Dr. Simi,
+node,11645706464,-33.271077,-70.6234874,Farmacia,Cruz Verde,
+node,11765217550,-33.324061,-70.5384599,Farmacia,SalcoBrand,
+node,11832106483,-33.3697411,-70.7325022,Farmacia,Su Farmacia,Quilicura
+node,11872254760,-33.4420678,-70.6512292,Farmacia,Farmacias La Rebaja,
+node,11879381567,-33.3736198,-70.5184615,Farmacia,Farmacias del Dr. Simi,
+node,11895176782,-33.4090128,-70.5526648,Clínica o centro de salud,Clínica Santa María,Las Condes
+node,11920471086,-33.5008608,-70.7008734,Farmacia,DeltaPharma,
+node,11942859728,-33.4137309,-70.6539049,Consulta médica,COSAM Independencia,Independencia
+node,11942899262,-33.2071846,-70.6763301,Consulta médica,Cosam Colina,Colina
+node,11942899860,-33.4046721,-70.6462356,Clínica o centro de salud,Cosam Recoleta,Recoleta
+node,11942902676,-33.3725907,-70.6364767,Consulta médica,Cosam Huechuraba,Huechuraba
+node,11942903030,-33.0876833,-70.9214585,Clínica o centro de salud,Cosam Til Til,Tiltil
+node,11943167161,-33.229906,-70.8125705,Clínica o centro de salud,Cecosf Batuco,Lampa
+node,11943172038,-33.4103295,-70.6313644,Consulta médica,Sapu Valdivieso,Recoleta
+node,11943197769,-33.3656278,-70.746802,Clínica o centro de salud,Sapu Irene Frei de Cid,Quilicura
+node,11944781058,-33.4089846,-70.5710089,Consulta médica,Clínica Belenus,
+node,11945086949,-33.397766,-70.7499467,Clínica o centro de salud,Cesfam Bicentenario Renca,renca
+node,11945128731,-33.4581157,-70.7606138,Clínica o centro de salud,Cesfam Dr. Gustavo Molina Guzmán,Pudahuel
+node,11945151554,-33.4367003,-70.7405655,Clínica o centro de salud,Cesfam Dr Carlos Avendaño,Lo Prado
+node,11945191747,-33.6099528,-70.871559,Clínica o centro de salud,Cesfam Dr. Fernando Monckeberg,Peñaflor
+node,11945548254,-33.516985,-71.1248789,Consulta médica,SAPU María Pinto,María Pinto
+node,11945553983,-33.7733845,-71.2577057,Clínica o centro de salud,Cesfam San Manuel Melipilla,Melipilla
+node,11945607296,-33.4555442,-71.0286581,Consulta médica,Posta Rural María Salas,Curacavi
+node,11945614009,-33.4185213,-70.7147691,Consulta médica,Cecosf Antumalal,Quinta Normal
+node,11947864593,-33.4928983,-70.7197543,Clínica o centro de salud,Cesfam Dr. Norman Voulliéme,Cerrillos
+node,11947877222,-33.514037,-70.7968731,Clínica o centro de salud,Cesfam Doctora Ana María Juricic,Maipu
+node,11947942012,-33.4842238,-70.7716036,Clínica o centro de salud,Cesfam Dr. Ivan Insunza,Maipú
+node,11948512235,-33.4730555,-70.7250478,Clínica o centro de salud,Cecosf lo Errazuriz,Maipú
+node,11948524306,-33.5048866,-70.757702,Consulta médica,Sapu Maipú,Maipú
+node,11948565045,-33.3602114,-70.5069936,Clínica o centro de salud,COSAM Lo Barnechea,Lo Barnechea
+node,11949130889,-33.4570075,-70.7058715,Farmacia,Cruz Verde,
+node,11949130891,-33.4570123,-70.7062183,Farmacia,SalcoBrand,
+node,11952640842,-33.4560112,-70.5591201,Consulta médica,Centro Médico Antroposófico,La Reina
+node,11956245987,-33.3534753,-70.5104527,Farmacia,Farmacias del Dr. Simi,Santiago
+node,11958620657,-33.5901373,-70.6832039,Consulta médica,COSAM San Bernardo,San Bernardo
+node,11959195129,-33.5787256,-70.577462,Consulta médica,Hospital de Campaña Sótero del Río,Puente Alto
+node,11959203456,-33.6367791,-70.5754244,Clínica o centro de salud,CESFAM Dr. José Manuel Balmaceda,Pirque
+node,11962956742,-33.5841229,-70.6040589,Consulta médica,SAPU Bernardo Leighton,Puente Alto
+node,11963015044,-33.6722564,-70.5323108,Clínica o centro de salud,COSAM Pirque,Pirque
+node,11963035587,-33.6073094,-70.5793653,Consulta médica,SAPU Dr. Alejandro del Río,Puente Alto
+node,11963053101,-33.6235866,-70.5880772,Consulta médica,SAPU San Gerónimo,Puente Alto
+node,11963239614,-33.735603,-70.6841104,Consulta médica,Posta de Salud Rural Alto Jahuel,
+node,11963246675,-33.5437116,-70.5929808,Consulta médica,SAPU Santa Amalia,
+node,11963258469,-34.0735843,-71.201225,Consulta médica,Posta de Salud Rural Santa María,
+node,11974395436,-33.4470293,-70.6286841,Farmacia,Farmacia Montes,Providencia
+node,11974648485,-33.2809858,-70.7559453,Consulta médica,Posta de Salud Rural Juan Pablo II de Lampa,
+node,11989020236,-33.5113504,-70.6058767,Farmacia,SalcoBrand,La Florida
+node,12007700829,-33.4688278,-70.5232729,Farmacia,SalcoBrand,
+node,12022914260,-33.4886644,-70.5572002,Farmacia,Farmacias Ahumada,
+node,12027000152,-33.5701772,-70.6671499,Clínica o centro de salud,CESFAM Dra. Haydée López Cassou,
+node,12040769992,-33.4616856,-70.7466865,Farmacia,Farmacia Popular Pudahuel Sur,Pudahuel
+node,12058240832,-33.4171439,-70.6016545,Farmacia,SalcoBrand,Las Condes
+node,12058240837,-33.4176065,-70.60089,Farmacia,Knop,Las Condes
+node,12065383592,-33.6314467,-70.7111019,Farmacia,Cruz Verde,San Bernardo
+node,12065383593,-33.6317928,-70.710839,Farmacia,SalcoBrand,San Bernardo
+node,12081804863,-33.3969249,-70.7946027,Farmacia,Cruz Verde,
+node,12106554490,-33.3499158,-70.7421281,Farmacia,Farmacia Dayra,
+node,12140566389,-33.4276947,-70.6743919,Farmacia,Farma Express,Avenida Presidente Balmaceda
+node,12143312657,-33.5722379,-70.7012511,Farmacia,Farmacias Ahumada,San Bernardo
+node,12143313439,-33.4416766,-70.6518765,Clínica o centro de salud,VidaIntegra,Santiago
+node,12145033363,-33.4528907,-70.6823235,Farmacia,Cruz Verde,
+node,12145069168,-33.406543,-70.5601665,Consulta médica,Centro del Alérgico,Las Condes
+node,12145069169,-33.4064455,-70.5600102,Farmacia,Manquehue,Las Condes
+node,12146680814,-33.5471511,-70.6084791,Consulta médica,SAPU Trinidad,La Florida
+node,12148900986,-33.4121417,-70.5119747,Farmacia,Farmacias del Dr. Simi,
+node,12148900989,-33.4122492,-70.5123941,Farmacia,Cruz Verde,
+node,12148901051,-33.3989549,-70.507407,Consulta médica,Clini,
+node,12155855519,-33.3804818,-70.6470606,Farmacia,Cruz Verde,
+node,12155855520,-33.380617,-70.6466952,Farmacia,Farmacias del Dr. Simi,
+node,12189185065,-33.4877123,-70.5570741,Farmacia,Cruz Verde,
+node,12232864918,-33.4139603,-70.5844149,Farmacia,SalcoBrand,
+node,12232864925,-33.4142686,-70.5845472,Farmacia,Farmacias del Dr. Simi,
+node,12232864926,-33.4144253,-70.5846198,Farmacia,Farmacias Ahumada,
+node,12233182874,-33.4226616,-70.6453556,Farmacia,Farmacias del Dr. Simi,Recoleta
+node,12233751032,-33.4129387,-70.5821101,Farmacia,SalcoBrand,
+node,12233751033,-33.4128737,-70.5819679,Farmacia,Cruz Verde,
+node,12233751036,-33.4124461,-70.5810332,Clínica o centro de salud,Red Salud Apoquindo,
+node,12239969198,-33.362048,-70.5062759,Farmacia,Farmacias del Dr. Simi,
+node,12240159110,-33.5068522,-70.7569112,Farmacia,Bio Cuba,Maipú
+node,12269649017,-33.400584,-70.7441045,Farmacia,Farmacia Más Médica,Renca
+node,12270071308,-33.3896835,-70.6191542,Farmacia,SalcoBrand,
+node,12271862517,-33.5182086,-70.6000577,Farmacia,Farmacias del Dr. Simi,La Florida
+node,12271862519,-33.5165939,-70.6000489,Farmacia,Farmacias del Dr. Simi,
+node,12287275069,-33.6570153,-70.9121422,Farmacia,Redfarma,Talagante
+node,12287334607,-33.7364757,-70.9123923,Farmacia,Go Farma,Isla de Maipo
+node,12290634342,-33.5594386,-70.5861521,Farmacia,Cruz Verde,
+node,12290670206,-33.5266958,-70.5961062,Farmacia,Cruz Verde,
+node,12290670208,-33.5690147,-70.5831475,Farmacia,Cruz Verde,
+node,12290670211,-33.5687442,-70.5843914,Farmacia,Farmacias del Dr. Simi,
+node,12290695006,-33.4540372,-70.6088332,Farmacia,Cruz Verde,
+node,12290997035,-33.4339668,-70.619523,Farmacia,Farmacia Medicar,Providencia
+node,12293775923,-33.3681891,-70.7300592,Farmacia,Farmacias del Dr. Simi,Quilicura
+node,12374984788,-33.2831418,-70.6508744,Farmacia,Cruz Verde,
+node,12374984789,-33.2867101,-70.6520237,Farmacia,SalcoBrand,
+node,12375011105,-33.2785625,-70.6278505,Farmacia,SalcoBrand,
+node,12377401688,-33.402635,-70.643396,Farmacia,Cruz Verde,
+node,12381319273,-33.5673875,-70.6852625,Farmacia,Farmacia Dra. Inés,El Bosque
+node,12385603375,-33.4045081,-70.5685653,Farmacia,SalcoBrand,
+node,12388465999,-33.3560217,-70.7282042,Farmacia,Farmacias Ahumada,Quilicura
+node,12392964997,-33.4507136,-70.5429207,Farmacia,Farmacia Comunitaria La Reina,La Reina
+node,12435877977,-33.4565341,-70.613839,Farmacia,SalcoBrand,
+node,12437545783,-33.8086198,-70.7420185,Farmacia,SalcoBrand,
+node,12454378030,-33.4397814,-70.5560292,Farmacia,Cruz Verde,La Reina
+node,12472914865,-33.5172981,-70.5959077,Farmacia,Farmacias Ahumada,
+node,12474935443,-33.5190487,-70.599703,Farmacia,Cruz Verde,La Florida
+node,12484237140,-33.461054,-70.6057888,Farmacia,,
+node,12513051660,-33.3762938,-70.5694848,Farmacia,SalcoBrand,
+node,12518950342,-33.3918849,-70.5433448,Farmacia,Farmacias del Dr. Simi,Las Condes
+node,12519070895,-33.4503731,-70.5882414,Farmacia,Farmacias La Botika,
+node,12519179809,-34.0319967,-71.100671,Farmacia,Farmacias Alhué,Alhué
+node,12519179816,-34.03175,-71.1002262,Farmacia,Farmacia Comunitaria,Alhué
+node,12536970539,-33.4533824,-70.6132701,Farmacia,Farmacias del Dr. Simi,Ñuñoa
+node,12540034193,-33.3265676,-70.766838,Farmacia,Farmacias Sanafarm,Lampa
+node,12549220130,-33.4635294,-70.5747965,Farmacia,Cruz Verde,Ñuñoa
+node,12554887463,-33.2179893,-70.6856753,Farmacia,Cruz Verde,Colina
+node,12554887535,-33.3061137,-70.6643849,Farmacia,Cruz Verde,
+node,12559645386,-33.2772011,-70.6285638,Farmacia,Cruz Verde,
+node,12582922550,-33.5237436,-70.7339461,Farmacia,Farmacias del Dr. Simi,
+node,12582922564,-33.5219574,-70.7330934,Farmacia,Farmacias Ahumada,
+node,12598734098,-33.8740288,-70.879707,Consulta médica,Consulta Médica Pintué,Paine
+node,12607926401,-33.8969693,-71.4543121,Farmacia,Farmacia San Enrique,
+node,12623321431,-33.4105029,-70.572576,Farmacia,Cruz Verde,
+node,12631154876,-33.4032577,-70.5902906,Farmacia,Todofarma,Vitacura
+node,12673102199,-33.583648,-70.6283448,Farmacia,Farmacias del Dr. Simi,La Pintana
+node,12673540385,-33.4053447,-70.7036877,Farmacia,Farmacia Comunitaria,Renca
+node,12673540392,-33.4068432,-70.7008142,Farmacia,Cruz Verde,Renca
+node,12713915846,-33.6848127,-70.915789,Farmacia,Go Farma,
+node,12714128999,-33.598616,-70.5180347,Farmacia,Cruz Verde,
+node,12723568844,-33.5803633,-70.5692536,Farmacia,Cruz Verde,Puente Alto
+node,12726592845,-33.2358107,-70.806443,Farmacia,Farma Cuida,Lampa
+node,12763160522,-33.3553563,-70.5397402,Clínica o centro de salud,Clinica MEDS La Dehesa - Torre Nucleo Los Trapenses,
+node,12784770498,-33.4389919,-70.6539325,Farmacia,Cruz Verde,
+node,12796258291,-33.4882622,-70.5788114,Farmacia,Farmacias Ahumada,
+node,12804551801,-33.4458291,-70.6608684,Farmacia,Redfarma,Santiago
+node,12824921800,-33.4352001,-70.6505996,Consulta médica,Sanasalud,Santiago
+node,12825024901,-33.4350885,-70.6508724,Farmacia,SalcoBrand,Santiago
+node,12825024902,-33.435321,-70.6507069,Farmacia,Cruz Verde,
+node,12825024920,-33.4455325,-70.6596673,Farmacia,Farmacia Knop,Santiago
+node,12838428823,-33.4432717,-70.6469052,Farmacia,Farmacia La Rebaja,Santiago
+node,12838428824,-33.4427002,-70.6469338,Farmacia,Farmacias del Dr. Simi,
+node,12843221692,-33.4327438,-70.680986,Farmacia,Farmacias Ahumada,
+node,12849630301,-33.5177496,-70.6018091,Clínica o centro de salud,Unicof,
+node,12880174967,-33.4791929,-70.622217,Farmacia,Farmacia Amaya,San Joaquín
+node,12920157434,-33.4955519,-70.6869632,Consulta médica,Centro Médico Higueras,
+node,12920183703,-33.4986744,-70.68813,Farmacia,Farmacia Dr. Simi,
+node,12947401570,-33.5035569,-70.6905426,Farmacia,Farmacias la Botika,
+node,12978968445,-33.5778836,-70.60801,Farmacia,Shalom,
+node,12981457708,-33.4741911,-70.6053414,Consulta médica,Policlínico ESUCAR,Macul
+node,12990577010,-33.637381,-70.7081757,Farmacia,Farmacia Nos,San Bernardo
+node,12990999186,-33.5521359,-70.6755707,Farmacia,,
+node,12991024967,-33.5164671,-70.6587417,Farmacia,Maicao,La Cisterna
+node,12997883082,-33.504628,-70.7801546,Farmacia,Farmacias La Botika,
+node,13014657254,-33.4389176,-70.5610871,Farmacia,EcoFarmacias,
+node,13014666855,-33.4536477,-70.6110536,Farmacia,,
+node,13016586452,-33.4531727,-70.569595,Farmacia,Farmacias Ahumada,La Reina
+node,13016586458,-33.4526423,-70.5702685,Farmacia,SalcoBrand,
+node,13018267926,-33.5192258,-70.5997003,Farmacia,Farmacias del Dr. Simi,La Florida
+node,13018267927,-33.5188221,-70.5994014,Farmacia,SalcoBrand,La Florida
+node,13018267928,-33.5186885,-70.599157,Farmacia,SalcoBrand,La Florida
+node,13018267934,-33.5189029,-70.5965791,Farmacia,Farmacias Ahumada,
+node,13018267935,-33.5178712,-70.5976064,Farmacia,SalcoBrand,La Florida
+node,13019433811,-33.4553366,-70.5964023,Consulta médica,Óptica Cruz Nórdica,Ñuñoa
+node,13034253809,-33.630578,-70.761901,Farmacia,Farmacia Comunitaria Jaime Cruz,
+node,13062011487,-33.431041,-70.6191226,Farmacia,Nueva Farmacia,
+node,13069854344,-33.426011,-70.617345,Farmacia,Oxfar,Providencia
+node,13089225154,-33.4189675,-70.5719142,Farmacia,SalcoBrand,
+node,13089635628,-33.1846475,-70.6777277,Farmacia,Farmacia Cumbres,Colina
+node,13096413693,-33.5138352,-70.6929721,Farmacia,Nefres,
+node,13104593111,-33.6102366,-70.5756578,Farmacia,SalcoBrand,
+node,13121342920,-33.4546373,-70.5989656,Farmacia,Farcamcias Latinoamericana,
+node,13158821455,-33.5830072,-70.6764434,Clínica o centro de salud,Fast Clinic,San Bernardo
+node,13186821802,-33.4618324,-70.5844251,Farmacia,Farmacias Farmalym,
+node,13200664200,-33.5008473,-70.7093664,Farmacia,Farmacias del Dr. Simi,
+node,13234457835,-33.4072876,-71.1403021,Consulta médica,Centro Clínico Lambert,
+node,13238257049,-33.3662246,-70.7203722,Farmacia,Farmacias Ahumada,
+node,13239383931,-33.3233809,-70.7463826,Farmacia,Cruz Verde,
+node,13244710965,-33.5928424,-70.6999365,Consulta médica,"Centro Cardiológico ""Bolivar""",San Bernardo
+node,13256803101,-33.6041882,-70.6829396,Farmacia,Farmacias Mirophar,
+node,13256803104,-33.6155197,-70.6836011,Farmacia,SalcoBrand,
+node,13265727352,-33.465005,-70.5975947,Farmacia,Farmacias Ahumada,
+node,13265849459,-33.3931963,-70.6416149,Farmacia,Farmacias Ahumada,Recoleta
+node,13268617976,-33.5229066,-70.5902048,Farmacia,Cruz Verde,La Florida
+node,13286167253,-33.4320027,-70.6289886,Farmacia,Cruz Verde,
+node,13298465822,-33.6377519,-70.5770258,Farmacia,SalcoBrand,
+node,13298465827,-33.6380334,-70.5777085,Consulta médica,Centro Médico Pirque,Pirque
+node,13298465842,-33.6365612,-70.5751403,Farmacia,Cruz Verde,
+node,13302541737,-33.354795,-70.6783731,Farmacia,Punto Farma,Huechuraba
+node,13302541741,-33.3523448,-70.6698325,Farmacia,Cruz Verde,Huechuraba
+node,13302541749,-33.348368,-70.6698555,Farmacia,SalcoBrand,
+node,13302541773,-33.3678359,-70.6781954,Farmacia,Farmacias Ahumada,Huechuraba
+node,13302541778,-33.364621,-70.6783661,Farmacia,Farmacias Ahumada,Huechuraba
+node,13302541781,-33.3644939,-70.6797635,Farmacia,Cruz Verde,Huechuraba
+node,13302541782,-33.3649222,-70.6802251,Clínica o centro de salud,Mora Pavic,Huechuraba
+node,13302541784,-33.365617,-70.6795276,Farmacia,Farmacias del Dr. Simi,Huechuraba
+node,13302541786,-33.365975,-70.6790664,Farmacia,SalcoBrand,Huechuraba
+node,13311313519,-33.5469055,-70.6670246,Farmacia,Farmacias del Dr. Simi,El Bosque
+node,13368344476,-33.4405256,-70.5319529,Farmacia,SalcoBrand,
+node,13370234524,-33.4856893,-70.6508174,Clínica o centro de salud,Integramédica El Llano,San Miguel
+node,13370442630,-33.5974526,-70.6996667,Farmacia,Farmacias Ahumada,San Bernardo
+node,13370442631,-33.5948622,-70.7059134,Farmacia,Ecofarmacias,San Bernardo
+node,13370522155,-33.4407444,-70.5334649,Farmacia,Farmacias del Dr. Simi,La Reina
+node,13387037553,-33.5708668,-71.1905324,Farmacia,Farmacia Bollenar,
+node,13388616328,-33.7531099,-70.902749,Farmacia,Farmacia puntoSalud,Isla de Maipo
+node,13396060296,-33.5703957,-70.5827483,Farmacia,Farmacias Ahumada,
+node,13396105301,-33.5703558,-70.582431,Farmacia,Cruz Verde,
+node,13396105302,-33.5704356,-70.5831115,Farmacia,SalcoBrand,Puente Alto
+node,13396105305,-33.5707121,-70.5820522,Farmacia,Farmacias del Dr. Simi,
+node,13396168063,-33.4080355,-70.544735,Farmacia,Farmacias del Dr. Simi,
+node,13416597090,-33.439962,-70.6081217,Farmacia,Farmacias Ahumada,
+node,13416640660,-33.2870213,-70.6998035,Farmacia,Farmacia Comunal Chicureo,Colina
+node,13436713998,-33.4850872,-70.6942507,Farmacia,Farmacias del Dr. Simi,Cerrillos
+node,13535120718,-33.6862275,-71.2145128,Farmacia,Farmacias Ahumada,
+node,13535120719,-33.6862193,-71.214622,Farmacia,Cruz Verde,
+node,13535120721,-33.6859057,-71.2154112,Consulta médica,Centro Traumatologico Melipilla,
+node,13535120724,-33.6848135,-71.2140275,Farmacia,Farmacias del Dr. Simi,
+node,13568516915,-33.4923991,-70.6521522,Farmacia,My Pharma,
+node,13574037944,-33.6409531,-70.3525546,Farmacia,Farmacia San José,San José de Maipo
+node,13602778645,-33.685529,-71.2153551,Farmacia,Ekonofarma,
+node,13602778654,-33.683828,-71.2131334,Clínica o centro de salud,Centro Médico Melipilla,
+node,13628750641,-33.427913,-70.5401832,Farmacia,Cruz Verde,
+node,13628750713,-33.4911998,-70.5399042,Farmacia,Farmacias Ahumada,Peñalolén
+node,13628750720,-33.491496,-70.5399253,Farmacia,Farmacia Gundian,Peñalolén
+node,13628750726,-33.4997499,-70.5527469,Farmacia,SalcoBrand,
+node,13628750734,-33.499006,-70.5540361,Farmacia,Cruz Verde,
+node,13631100830,-33.4552147,-70.7394577,Farmacia,Medical Store,Pudahuel
+node,13631100845,-33.4572523,-70.7032111,Farmacia,Farmacias del Dr. Simi,
+node,13656855989,-33.4956179,-70.670656,Farmacia,,
+node,13682226681,-33.3661977,-70.7205505,Farmacia,Farmacias del Dr. Simi,
+node,13712006174,-33.399806,-70.7583722,Farmacia,Farmacias Ahumada,
+node,13712429423,-33.5231523,-70.5952205,Farmacia,SalcoBrand,
+node,13718668776,-33.4161138,-70.5411706,Farmacia,Farmacias Ahumada,Las Condes
+node,13718668777,-33.4149464,-70.5407505,Farmacia,Farmacias del Dr. Simi,Las Condes
+node,13724331708,-33.4922649,-70.5405484,Farmacia,Cruz Verde,Peñalolén
+node,13732327447,-33.4092691,-70.5701718,Farmacia,SalcoBrand,Las Condes
+node,13735078417,-33.6368192,-70.5751735,Farmacia,Farmacias del Dr. Simi,
+node,13736017864,-33.4450219,-70.657746,Consulta médica,Centro Médico Clini,Santiago
+node,13760838744,-33.4578164,-70.6430692,Farmacia,Farmacias del Dr. Simi,
+node,13761083083,-33.4545346,-70.6045406,Consulta médica,Podólogos Chile,
+node,13761797104,-33.4536261,-70.6081249,Farmacia,Farnatención,
+node,13761802896,-33.454814,-70.6088749,Farmacia,Farmacias del Dr. Simi,
+node,13761806021,-33.4582875,-70.644107,Farmacia,San Nicolás,
+node,13762187574,-33.4559153,-70.7013318,Farmacia,La Familia,
+node,13771194408,-33.453771,-70.6887723,Farmacia,Farmacia Belgochilena,
+node,13771222052,-33.4558165,-70.7064346,Consulta médica,,
+node,13771230170,-33.4564144,-70.7052506,Farmacia,Cruz Verde,Estación Central
+node,13771238914,-33.456333,-70.7053248,Farmacia,Farmacias Ahumada,Estación Central
+node,13771467249,-33.4567509,-70.7078722,Clínica o centro de salud,Maytal,
+node,13771468745,-33.4569928,-70.7083025,Clínica o centro de salud,,
+node,13771484826,-33.457587,-70.7118094,Farmacia,Farmacia Chilena,
+node,13772704048,-33.4189036,-70.6039476,Farmacia,Farmacias del Dr. Simi,
+node,13791557768,-33.6691073,-71.2154336,Farmacia,Farmacia Henalva,
+node,13805150538,-33.4133185,-70.5815507,Farmacia,Ecofarmacias,Las Condes
+node,13892687679,-33.574733,-70.6907498,Farmacia,Farmacia Rincón Salud,El Bosque
+node,13892687680,-33.5743318,-70.6904542,Farmacia,Farmacias Nueva,El Bosque
+node,13892687681,-33.5733496,-70.690292,Farmacia,Farmacias del Dr. Simi,
+node,13892687698,-33.5731098,-70.6655383,Farmacia,Farmacia Segal,El Bosque
+node,13905836501,-33.5164722,-70.5998226,Farmacia,SalcoBrand,
+node,13905836502,-33.5169326,-70.6007076,Farmacia,Farmacias Ahumada,
+node,13921573536,-33.3873468,-70.5758892,Farmacia,SalcoBrand,
+node,13928986948,-33.4188419,-70.6059384,Farmacia,Cruz Verde,Providencia
+node,13930198541,-33.4221056,-70.6119122,Farmacia,Novasalud,Providencia
+node,13948792238,-33.4534902,-70.6870172,Farmacia,Farmacias Ahumada,
+node,13953277307,-33.4107126,-70.5668515,Farmacia,Cruz Verde,
+node,13953277320,-33.4096529,-70.5691378,Farmacia,Farmacias del Dr. Simi,
+node,13953277376,-33.4093849,-70.5679862,Farmacia,Ecofarmacias,
+node,13962542702,-33.4473813,-70.6352652,Farmacia,,
+node,13962547501,-33.4465471,-70.6356561,Farmacia,,
+node,13972836232,-33.4230546,-70.6172671,Farmacia,SalcoBrand,
+node,13987443393,-33.4748378,-70.7410151,Farmacia,Cruz Verde,
+node,13989216390,-33.4482158,-70.5983499,Farmacia,Farmacias Ahumada,
+node,13989244320,-33.4251008,-70.5533439,Farmacia,Farmacias Ahumada,
+node,13993527158,-33.4282846,-70.6725855,Farmacia,Farmacias del Dr. Simi,
+node,13996724609,-33.5745954,-70.6913953,Farmacia,Cruz Verde,El Bosque
+node,13996724610,-33.5828022,-70.676405,Farmacia,Cruz Verde,San Bernardo
+node,14001034818,-33.4182153,-70.6035761,Farmacia,Farmacias del Dr. Simi,
+node,14002898272,-33.4243858,-70.6397925,Farmacia,Farmaintegra,
+node,14023378135,-33.5701373,-70.5560248,Farmacia,Farmacias Ahumada,
+node,14023378136,-33.5705525,-70.5564906,Farmacia,Cruz Verde,
+node,14023378145,-33.568463,-70.5578741,Farmacia,Farmacias del Dr. Simi,
+node,14023378148,-33.5686175,-70.5579296,Farmacia,SalcoBrand,
+node,14023378157,-33.5700022,-70.5575925,Farmacia,Cruz Verde,
+node,14023378158,-33.5701152,-70.5575137,Farmacia,Farmacias del Dr. Simi,
+node,14023397806,-33.5672683,-70.5577284,Farmacia,Cruz Verde,
+node,14023397807,-33.5674629,-70.5577401,Farmacia,Farmacias Ahumada,
+node,14060069174,-33.4187193,-70.6642246,Farmacia,Farmacias Ahumada,Independencia
+node,14082205801,-33.4427776,-70.6447599,Farmacia,Farmacias del Dr. Simi,
+node,14090567706,-33.3612586,-70.7281432,Consulta médica,BodyDrop Salud,Quilicura
+node,14093148734,-33.4636098,-70.6490767,Farmacia,La Rebaja,Santiago
+node,14127160827,-33.4175134,-70.655369,Farmacia,Novasalud,Independencia
+node,14138759705,-33.3572284,-70.5145925,Farmacia,Farmacias Ahumada,Lo Barnechea
+node,14138759706,-33.3572387,-70.514878,Farmacia,SalcoBrand,Lo Barnechea
+node,14138759707,-33.3570646,-70.5147017,Farmacia,Cruz Verde,Lo Barnechea
+node,14143231131,-33.3995186,-70.5763039,Clínica o centro de salud,Clínica Somno,Vitacura
+node,14145479615,-33.4613067,-70.6278648,Farmacia,Movimed,
+node,14167386656,-33.6804312,-71.2141259,Farmacia,Arcd Farmacias,
+node,14181916494,-33.4024674,-70.578466,Farmacia,Cruz Verde,Las Condes
+node,14181916495,-33.4021806,-70.5766039,Farmacia,SalcoBrand,Las Condes
+node,14181916496,-33.4022224,-70.5776527,Farmacia,Farmacias Ahumada,Las Condes
+node,14181916497,-33.4028565,-70.578641,Farmacia,SalcoBrand,Las Condes
+node,14280418828,-33.516787,-70.7089387,Farmacia,Farmacias Ahumada,
+node,14285500454,-33.4055621,-70.5031432,Farmacia,SalcoBrand,
+node,14291009995,-33.4395109,-70.6086353,Consulta médica,Podimed,
+node,14291019325,-33.4386109,-70.6085696,Farmacia,Oliveros,
+node,14291839089,-33.4501575,-70.6056364,Farmacia,Only Pharma,
+node,14291904317,-33.4452215,-70.6064249,Farmacia,Farmacias del Dr. Simi,
+node,14291947993,-33.443337,-70.6062477,Farmacia,Pharmed,
+node,14339545685,-33.3617373,-70.5446776,Farmacia,Cruz Verde,
+node,14386904601,-33.4494303,-70.6233213,Clínica o centro de salud,Centro Quiropráctico Sport Pits,
+way,23393396,-33.3964354,-70.5471208,Hospital,Hospital Clínico de la Fuerza Aérea de Chile Doctor Raúl Yazigi,Las Condes
+way,23672826,-33.4166889,-70.5278258,Hospital,Hospital de la Dirección de Previsión de Carabineros,
+way,31926304,-33.4005251,-70.5086486,Hospital,Clínica UC San Carlos de Apoquindo,Las Condes
+way,36977066,-33.3845465,-70.5305676,Hospital,Clínica Las Condes,Las Condes
+way,36977067,-33.3821813,-70.5351839,Hospital,Clínica RedSalud Vitacura,Vitacura
+way,37356304,-33.4325853,-70.6286429,Hospital,Clínica Santa María,Providencia
+way,41391269,-33.5765765,-70.57933,Hospital,Complejo Hospitalario Sótero del Río,Puente Alto
+way,41391275,-33.5003414,-70.5790405,Hospital,Hospital Doctor Luis Tisné,Peñalolén
+way,41547819,-33.4165416,-70.6007615,Clínica o centro de salud,Centro Médico Dávila Las Condes,Las Condes
+way,41764746,-33.4431764,-70.6326985,Hospital,Hospital del Trabajador,
+way,45331837,-33.4275809,-70.6195017,Clínica o centro de salud,Clínica Plus Médica,Providencia
+way,46884651,-33.4244563,-70.6165743,Clínica o centro de salud,Integramédica La Concepción,Providencia
+way,51961249,-33.4384161,-70.561595,Farmacia,Cruz Verde,La Reina
+way,56177886,-33.4188594,-70.6051128,Hospital,Hospital Metropolitano,Providencia
+way,60777313,-33.4497492,-70.6839593,Clínica o centro de salud,Centro de Salud Amengual de la Usach,
+way,61699542,-33.4314442,-70.6082825,Clínica o centro de salud,Centro Médico y Profesional Las Lilas,Providencia
+way,93165179,-33.4391265,-70.5572396,Farmacia,SalcoBrand,La Reina
+way,95340294,-33.5911656,-70.5952635,Clínica o centro de salud,CESFAM Laurita Vicuña,
+way,96491478,-33.3549381,-70.5250549,Clínica o centro de salud,Clínica Alemana La Dehesa,Lo Barnechea
+way,98034818,-33.6796656,-71.1868565,Hospital,Hospital San José de Melipilla,Melipilla
+way,103593736,-33.4501596,-70.5375866,Hospital,Hospital Militar de Santiago,La Reina
+way,107896201,-33.6041252,-70.864025,Consulta médica,Centro de Salud Integral Las Praderas,Peñaflor
+way,107900529,-33.6100555,-70.8716601,Consulta médica,SAPU Doctor Fernando Monckeberg,
+way,107908069,-33.6090618,-70.8960412,Clínica o centro de salud,CESFAM Peñaflor,Peñaflor
+way,107969490,-33.6101865,-70.9037623,Hospital,Hospital de Peñaflor,
+way,112183890,-33.4428873,-70.5444004,Clínica o centro de salud,Cesfam Ossandón,La Reina
+way,113876558,-33.8078458,-70.7390491,Clínica o centro de salud,Salud Alternativa,
+way,113877566,-33.8131314,-70.745088,Consulta médica,CESFAM Paine,Paine
+way,115359188,-33.8327766,-70.6432918,Consulta médica,Posta de salud rural huelquén,Paine
+way,115512159,-33.809707,-70.7421542,Clínica o centro de salud,Mutual de Seguridad,Paine
+way,115512963,-33.8123006,-70.7419339,Hospital,Santa Catalina,
+way,115686669,-33.8134211,-70.7440248,Consulta médica,ACHS Policlínico Paine,Paine
+way,124604396,-33.2060942,-70.6704601,Clínica o centro de salud,CESFAM Colina,Colina
+way,135783771,-33.6955381,-71.2146726,Hospital,Hospital San José de Melipilla,Melipilla
+way,138284884,-33.5063505,-70.6245134,Consulta médica,CESFAM/SAPU Santa Teresa de los Andes,San Joaquín
+way,147546481,-33.8684604,-70.7480233,Clínica o centro de salud,CESFAM Doctor Raúl Moya,Hospital
+way,147709122,-33.7352663,-70.6841018,Clínica o centro de salud,CESFAM Alto Jahuel,
+way,152907976,-33.4633018,-70.6163906,Clínica o centro de salud,Instituto de Salud Pública de Chile (ISP),Ñuñoa
+way,154083951,-33.5080114,-70.7741814,Hospital,Hospital Metropolitano El Carmen Doctor Luis Valentín Ferrada,Maipú
+way,154084104,-33.5346711,-70.6963809,Clínica o centro de salud,CESFAM Pueblo Lo Espejo,
+way,155060113,-33.7327633,-70.7388863,Farmacia,Farmacias Unidas,
+way,155060961,-33.7345807,-70.7395648,Hospital,Hospital San Luis de Buin,
+way,157653648,-33.4423738,-70.6399051,Hospital,Centro de Especialidades Médicas UC,Santiago
+way,157755853,-33.4970631,-70.6149034,Clínica o centro de salud,Centro Médico UC San Joaquín,San Joaquín
+way,158307217,-33.4527021,-70.5612478,Farmacia,Farmacias Ahumada,La Reina
+way,158794284,-33.4619729,-70.5744299,Farmacia,SalcoBrand,
+way,162129444,-33.4173736,-70.6686263,Consulta médica,SAPU Juan Antonio Ríos,Independencia
+way,166794122,-33.3730654,-70.636961,Clínica o centro de salud,CESFAM La Pincoya,
+way,170142405,-33.4934269,-70.615169,Consulta médica,Cesfam Padre Alberto Hurtado,Macul
+way,171314117,-33.7490229,-70.9033472,Clínica o centro de salud,Cesfam Isla de Maipo,Isla de Maipo
+way,172598428,-33.4902101,-70.7449289,Clínica o centro de salud,CESFAM Clotario Blest,Maipu
+way,172600918,-33.4384324,-70.615535,Farmacia,SalcoBrand,Providencia
+way,173961580,-33.5012549,-70.7333406,Consulta médica,Cesfam Sofía Pincheira,
+way,173965687,-33.4930602,-70.7195842,Consulta médica,SAPU Doctor Norman Voulliéme,Cerrillos
+way,174857952,-33.4229197,-70.6513476,Hospital,Clínica Dental Universidad de Chile,Independencia
+way,176262778,-33.4171256,-70.5331636,Clínica o centro de salud,Policlínico Aníbal Ariztía,
+way,177708296,-33.5084339,-70.7715605,Clínica o centro de salud,Centro de Referencia de Salud de Maipú,Maipú
+way,185099928,-33.4568144,-70.6995255,Consulta médica,Instituto de Rehabilitación Teletón,Estación Central
+way,185100546,-33.4571245,-70.7007123,Hospital,Hospital Clínico Mutual de Seguridad,Estación Central
+way,185100548,-33.4577463,-70.7014377,Hospital,Clínica Bicentenario,Estación Central
+way,190428380,-33.4396613,-70.6074012,Farmacia,SalcoBrand,Providencia
+way,190595210,-33.4368367,-70.5991844,Farmacia,Farmacias Ahumada,Providencia
+way,193405725,-33.5953711,-70.6218626,Clínica o centro de salud,CESFAM Juan Pablo II,
+way,193600675,-33.4610077,-70.641455,Hospital,Hospital San Borja Arriarán,Santiago
+way,193760181,-33.5523314,-70.6350792,Hospital,Hospital Padre Hurtado,San Ramón
+way,197800172,-33.4274125,-70.6481912,Hospital,Clínica Dávila,
+way,207694367,-33.6676822,-70.9198808,Hospital,Hospital de Talagante,
+way,220526208,-33.3897625,-70.5548845,Clínica o centro de salud,Consultorio CESFAM Siervo de Dios Nicola D'Onofrio,Vitacura
+way,220778340,-33.5832269,-70.6339572,Consulta médica,COSAM La Pintana,La Pintana
+way,221517270,-33.4229524,-70.6489302,Consulta médica,Instituto Psiquiátrico Doctor José Horwitz Barak,Recoleta
+way,221918261,-33.7491641,-70.9033233,Consulta médica,SAPU Isla de Maipo,Isla de Maipo
+way,222403435,-33.584746,-70.6747495,Hospital,Hospital El Pino,San Bernardo
+way,222921894,-33.3976168,-70.7497806,Consulta médica,SAPU Bicentenario,
+way,223902926,-33.5753356,-70.5494533,Consulta médica,Hospital Psiquiatrico El Peral,
+way,226725445,-33.4301538,-70.6022303,Farmacia,Farmacias Ahumada,Providencia
+way,226725458,-33.4302526,-70.6029593,Farmacia,SalcoBrand,Providencia
+way,231172995,-33.5841962,-70.6043298,Clínica o centro de salud,CESFAM Bernardo Leighton,Puente Alto
+way,232168181,-33.4373721,-70.624016,Hospital,Hospital del Salvador,Providencia
+way,234509765,-33.3792529,-70.5827187,Clínica o centro de salud,Clínica Lo Curro,Vitacura
+way,237055877,-33.4485311,-70.5804557,Farmacia,Cruz Verde,Ñuñoa
+way,240331939,-33.5257262,-70.7677388,Clínica o centro de salud,CESFAM Presidenta Michelle Bachelet,Maipú
+way,242111217,-33.4072573,-70.5031993,Clínica o centro de salud,Clínica Universidad de los Andes,santiago
+way,244044818,-33.596692,-70.5564339,Consulta médica,Centro de Salud Familiar San Alberto Hurtado (CESFAM),Puente Alto
+way,249967870,-33.4147148,-70.5888085,Consulta médica,Centro Médico Alcántara,Las Condes
+way,249967881,-33.4148268,-70.5883378,Consulta médica,Centro Médico Apoquindo,Las Condes
+way,255796613,-33.4576668,-70.7025158,Hospital,Clínica Hospital del Profesor,Estación Central
+way,255796617,-33.4373278,-70.7491759,Consulta médica,Corporación de Ayuda al Niño Quemado (COANIQUEM),Pudahuel
+way,255796619,-33.4368542,-70.7404186,Consulta médica,SAPU Doctor Avendaño,Lo Prado
+way,255809206,-33.4452878,-70.7411881,Clínica o centro de salud,Centro de Referencia de Salud Doctor Salvador Allende Gossens,Pudahuel
+way,262147750,-33.4377243,-70.7480196,Hospital,Fundación Gantz -Hospital de Niños con Fisuras,Pudahuel
+way,262564340,-33.4042943,-70.5970323,Farmacia,Cruz Verde,Vitacura
+way,263521311,-33.4425976,-70.7644049,Consulta médica,SAPU Pudahuel Poniente,Pudahuel
+way,263991039,-33.4443749,-70.7407779,Farmacia,Cruz Verde,Pudahuel
+way,264213642,-33.5284735,-70.7667753,Farmacia,,
+way,264694865,-33.4447227,-70.7238131,Farmacia,Cruz Verde,Lo Prado
+way,264694876,-33.4438902,-70.7534921,Farmacia,Farmacia Espoz,Pudahuel
+way,264694892,-33.4304227,-70.7411912,Consulta médica,CECOSF Mar Caribe,
+way,264745761,-33.4378985,-70.6040683,Farmacia,Cruz Verde,Providencia
+way,265828167,-33.4282123,-70.5955626,Clínica o centro de salud,Clínica El Bosque,Providencia
+way,272642345,-33.4308101,-70.5549166,Farmacia,Farmacias Ahumada,La Reina
+way,273257119,-33.4165115,-70.5653028,Farmacia,SalcoBrand,Las Condes
+way,273257133,-33.4170329,-70.5650648,Farmacia,Cruz Verde,Las Condes
+way,273274040,-33.4084369,-70.545491,Farmacia,Cruz Verde,Las Condes
+way,277709937,-33.4919872,-70.6526717,Clínica o centro de salud,Cruz Roja San Miguel,San Miguel
+way,278387416,-33.4216636,-70.5982591,Farmacia,Farmacias Ahumada,Providencia
+way,280557537,-33.4011123,-70.544721,Farmacia,SalcoBrand,Las Condes
+way,282064110,-33.4240437,-70.6045915,Clínica o centro de salud,"Clínica NovaLight, Cirugía plástica",Providencia
+way,292669936,-33.4234185,-70.6048159,Clínica o centro de salud,Clínica Oftalmológica,Providencia
+way,296684564,-33.4370681,-70.6256958,Consulta médica,Uromed,Providencia
+way,296684578,-33.4363551,-70.6259898,Clínica o centro de salud,Centro de Salud Clini,Providencia
+way,296684582,-33.4364828,-70.6259445,Clínica o centro de salud,Centro de Salud Clini,Providencia
+way,296685045,-33.4378883,-70.6255153,Consulta médica,Instituto de la Visión,Providencia
+way,297288268,-33.4254313,-70.6120682,Clínica o centro de salud,Sanasalud,Providencia
+way,299941266,-33.4378496,-70.6035098,Farmacia,SalcoBrand,Providencia
+way,299943443,-33.4381619,-70.6072458,Farmacia,Cruz Verde,Providencia
+way,300384020,-33.4278703,-70.6110705,Clínica o centro de salud,Clínica Europa,Providencia
+way,300387076,-33.4295375,-70.6121519,Consulta médica,Instituto Milton H. Erickson,Providencia
+way,300414104,-33.4490676,-70.6608756,Consulta médica,Sociedad Española,Santiago
+way,301706378,-33.4504677,-70.6603827,Clínica o centro de salud,Clínica Psicológica UDP,Santiago
+way,301824984,-33.4581715,-70.5983198,Farmacia,Cruz Verde,Ñuñoa
+way,305805720,-33.5066361,-70.6549962,Clínica o centro de salud,Centro Médico y Dental RedSalud,San Miguel
+way,305914582,-33.4656192,-70.7283859,Clínica o centro de salud,CESFAM Santiago Occidente,
+way,306739288,-33.5933227,-70.5592688,Farmacia,,
+way,307633936,-33.4298475,-70.6146263,Hospital,Hospital de Niños Calvo Mackenna,Providencia
+way,313205102,-33.4556829,-70.5855376,Farmacia,Farmacias Ahumada,Ñuñoa
+way,313205104,-33.4664021,-70.5878761,Consulta médica,Centro Asistencial de Ñuñoa,Ñuñoa
+way,313205106,-33.4481811,-70.591048,Farmacia,Farmacias Ahumada,Ñuñoa
+way,313205109,-33.4493872,-70.5975365,Farmacia,SalcoBrand,Ñuñoa
+way,313205110,-33.4457559,-70.6064341,Farmacia,Farmacias Ahumada,Ñuñoa
+way,313205112,-33.445607,-70.6057682,Farmacia,Cruz Verde,Ñuñoa
+way,313311085,-33.4292109,-70.6231092,Farmacia,Farmacia Profar,Providencia
+way,313588835,-33.5987245,-70.6802591,Clínica o centro de salud,CESFAM/ SAPU Raúl Brañes,San Bernardo
+way,315607962,-33.737805,-70.7413342,Clínica o centro de salud,Policlínico Héctor García,
+way,318900593,-33.5010319,-70.7106424,Farmacia,Cruz Verde,
+way,319091039,-33.4255306,-70.5503935,Hospital,Clínica Cordillera,
+way,319495632,-33.501692,-70.6808085,Clínica o centro de salud,CESFAM Villa Sur,Pedro Aguirre Cerda
+way,319505756,-33.4896322,-70.6760697,Clínica o centro de salud,CESFAM / SAPU - Centro de Salud Familiar Padre Pierre Dubois,
+way,319505915,-33.4801555,-70.6690347,Clínica o centro de salud,CESFAM / SAPU - Centro de Salud Familiar Dr. Edgardo Enríquez Froedden,
+way,319652193,-33.4881956,-70.6863666,Clínica o centro de salud,CESFAM Lo Valledor Norte,
+way,320970846,-33.5035639,-70.6761744,Clínica o centro de salud,CESFAM / SAPU - Centrol de Salud Familiar Dr. Amador Neghme,
+way,331261514,-33.3958509,-70.5830978,Clínica o centro de salud,Clínica Fundación Médica San Cristóbal,Vitacura
+way,338370077,-33.443186,-70.5977606,Consulta médica,SAPU El Aguilucho,Providencia
+way,340680973,-33.4059976,-70.5036901,Clínica o centro de salud,Clinica Universidad de los Andes,
+way,352177169,-33.5311771,-70.6044182,Clínica o centro de salud,CESFAM/ SAPU Villa O'Higgins,Santiago
+way,370734198,-33.5639701,-70.6476488,Consulta médica,Consultorio/ SAPU El Roble,La Pintana
+way,371296099,-33.4644443,-70.7053661,Farmacia,Saint Germain,
+way,372012303,-33.4737161,-70.7060162,Consulta médica,SAPU San José de Chuchunco,
+way,379909474,-33.4033056,-70.5950467,Farmacia,Farmacias Ahumada,Vitacura
+way,385508286,-33.4581186,-70.7609302,Consulta médica,SAPU Doctor Gustavo Molina,Pudahuel
+way,386103347,-33.5863322,-70.7025872,Clínica o centro de salud,Asociación Chilena de Seguridad ACHS,San Bernardo
+way,386398973,-33.470384,-70.5322019,Clínica o centro de salud,Cesfam Cardenal Silva Henríquez (Peñalolén Alto),Peñalolén
+way,390069856,-33.3673108,-70.7310527,Consulta médica,SAPU Rodrigo Rojas de Negri,Quilicura
+way,393041074,-33.5060622,-70.7579477,Farmacia,Farmacias Ahumada,Maipú
+way,400842305,-33.4465808,-70.6108278,Farmacia,SalcoBrand,Ñuñoa
+way,403351062,-33.4500997,-70.6020484,Farmacia,Cruz Verde,Ñuñoa
+way,403351063,-33.448396,-70.6009859,Farmacia,SalcoBrand,Ñuñoa
+way,404789962,-33.4238712,-70.7417692,Hospital,Hospital Clínico Félix Bulnes,Cerro Navia
+way,406047567,-33.3886885,-70.5684827,Farmacia,Cruz Verde,Vitacura
+way,410375121,-33.5082094,-70.5779648,Consulta médica,Cesfam San Luis,
+way,410375122,-33.5037411,-70.5740042,Consulta médica,SAPU San Luis,Peñalolén
+way,413771180,-33.5142061,-70.5986865,Hospital,Hospital Clínico Metropolitano de La Florida Doctora Eloísa Díaz Insunza,La Florida
+way,426457037,-33.5170577,-70.6011253,Clínica o centro de salud,IntegraMédica Plaza Vespucio,La Florida
+way,436198167,-33.4499895,-70.7302405,Clínica o centro de salud,Centro familiar Pablo Neruda,Lo Prado
+way,441842914,-33.3997683,-70.5914143,Farmacia,SalcoBrand,Vitacura
+way,444921720,-33.412864,-70.6079905,Clínica o centro de salud,Clínica Traumatológica Los Conquistadores,Providencia
+way,444932779,-33.2299254,-70.8127359,Clínica o centro de salud,Dirección de Salud,
+way,444945348,-33.4337393,-70.6430222,Clínica o centro de salud,C.E. Medico y Dental Puente Loreto,Santiago
+way,444959503,-33.2404363,-70.7366714,Consulta médica,Posta de Salud Rural Santa Marta de Liray,Liray
+way,444971451,-33.4024053,-70.6306715,Farmacia,Farmacias Ochoa,Recoleta
+way,444973083,-33.3925802,-70.5542629,Farmacia,Cruz Verde,
+way,444980047,-33.2850349,-70.6947093,Clínica o centro de salud,Quillay,
+way,444996589,-33.4212881,-70.6079421,Farmacia,Cruz Verde,Providencia
+way,445060970,-33.2849432,-70.6786135,Clínica o centro de salud,Clínica Los Pinos,
+way,445073667,-33.3921167,-70.6427425,Farmacia,Farmacias Galénica,
+way,445075804,-33.2829859,-70.6512603,Clínica o centro de salud,Centro Médico Chicureo Clínica Las Condes,Colina
+way,445078390,-33.3911676,-70.6392308,Farmacia,Farmacias Bicentenario,
+way,445078605,-33.207009,-70.6775454,Consulta médica,SAR Colina,
+way,445080693,-33.4058129,-70.6430164,Farmacia,Cruz Verde,Recoleta
+way,445080695,-33.4055491,-70.642978,Farmacia,Farmacias del Dr. Simi,Recoleta
+way,445081221,-33.2074808,-70.6778243,Consulta médica,ACHS Colina,
+way,445092960,-33.3985213,-70.6721421,Clínica o centro de salud,RedSalud,
+way,445105930,-33.4147196,-70.6727609,Clínica o centro de salud,Help,
+way,445110033,-33.4545011,-70.6922541,Farmacia,Farmacias del Dr. Simi,
+way,445112533,-33.4087763,-70.6671575,Farmacia,Farmacia Formas,
+way,445127013,-33.4081565,-70.5533013,Farmacia,Cruz Verde,Las Condes
+way,445128359,-33.4132687,-70.5808411,Farmacia,SalcoBrand,Las Condes
+way,445128362,-33.4125098,-70.5788265,Farmacia,Farmacias Ahumada,Las Condes
+way,445129426,-33.408746,-70.5515702,Farmacia,SalcoBrand,Las Condes
+way,445506931,-33.4382677,-70.6088094,Consulta médica,Centro Medico Casablanca,Providencia
+way,445548570,-33.5125558,-70.6003778,Clínica o centro de salud,CESFAM Bellavista Transitorio,La Florida
+way,445733321,-33.4703136,-70.6567954,Farmacia,Cruz Verde,
+way,445782298,-33.3690971,-70.6882625,Farmacia,Belén,
+way,445926684,-33.4418187,-70.5732458,Farmacia,Farmacias Ahumada,Ñuñoa
+way,445990679,-33.3800545,-70.6732382,Farmacia,La Palmilla,
+way,445996922,-33.359278,-70.7485472,Consulta médica,CECOSF La Foresta,Quilicura
+way,446008843,-33.3997822,-70.5899505,Farmacia,Cruz Verde,Vitacura
+way,446094593,-33.5895343,-70.706762,Farmacia,SalcoBrand,San Bernardo
+way,446094601,-33.5910193,-70.7010497,Clínica o centro de salud,Clínica Oftalmológica Ioares,San Bernardo
+way,446106569,-33.5976357,-70.7149235,Clínica o centro de salud,Consultorio Raúl Cuevas,
+way,446150964,-33.3686217,-70.7279376,Clínica o centro de salud,Centro Médico Quilicura,
+way,446168146,-33.416296,-70.6538728,Hospital,Hospital San José,Independencia
+way,446174846,-33.3685766,-70.7380533,Consulta médica,Davita Quilicura,Quilicura
+way,446178414,-33.3880084,-70.5662224,Farmacia,SalcoBrand,Vitacura
+way,446179471,-33.3969768,-70.6709469,Farmacia,Belen Farmacias,
+way,446183565,-33.4154832,-70.657542,Farmacia,Farmacias Hernandez,
+way,446183566,-33.4160785,-70.6572678,Clínica o centro de salud,Cenin,
+way,446188746,-33.4122145,-70.6542296,Clínica o centro de salud,Centro de Trastornos del Movimiento,
+way,446189612,-33.3856428,-70.5558838,Farmacia,Farmacias Espacio Salcobrand,Vitacura
+way,446189819,-33.3661514,-70.7231723,Clínica o centro de salud,Centro Medico y Dental,Quilicura
+way,446192272,-33.3852563,-70.554286,Farmacia,Cruz Verde,Vitacura
+way,446195299,-33.3545077,-70.7380255,Clínica o centro de salud,CESFAM Presidente Salvador Allende,Quilicura
+way,446204742,-33.5990503,-70.7098705,Farmacia,Farma Oferta,
+way,446354511,-33.4016605,-70.5857869,Clínica o centro de salud,Centralklinic,Vitacura
+way,446354556,-33.5159827,-70.5972591,Clínica o centro de salud,Medicenter,La Florida
+way,446359159,-33.4417616,-70.6235691,Clínica o centro de salud,Clínica Cath,Providencia
+way,446373862,-33.4947346,-70.5920483,Clínica o centro de salud,Centro de Salud San Ramón,
+way,446399524,-33.3967313,-70.6259227,Farmacia,,
+way,446403339,-33.5926307,-70.5788321,Clínica o centro de salud,Diaverum,
+way,446403344,-33.5914734,-70.5790508,Clínica o centro de salud,,
+way,446422077,-33.623427,-70.5845436,Farmacia,Farmacia Fenix Puente Alto,Puente Alto
+way,446443260,-33.4557626,-70.6055142,Farmacia,Cruz Verde,Ñuñoa
+way,446578814,-33.3956386,-70.642404,Farmacia,Farmacia Cruz del Sur,
+way,446595269,-33.4072887,-70.6613324,Clínica o centro de salud,Clínica Astra,
+way,446603668,-33.4738524,-70.5989829,Farmacia,Farmacias del Dr. Simi,Macul
+way,446608123,-33.4554915,-70.6088414,Farmacia,SalcoBrand,Ñuñoa
+way,446610472,-33.4810042,-70.596309,Clínica o centro de salud,Clínica Nefrológica y de Diálisis,
+way,446871499,-33.3917414,-70.5626708,Farmacia,Farmacias Ahumada,Vitacura
+way,446875529,-33.6068746,-70.5788524,Clínica o centro de salud,Centro de Salud Doctor Alejandro del Río,Puente Alto
+way,446877331,-33.552303,-70.5647712,Farmacia,Farmacias Mariquez,
+way,446890179,-33.5440861,-70.666633,Clínica o centro de salud,Centro Médico 27,
+way,446890180,-33.5439491,-70.6666286,Clínica o centro de salud,,
+way,446897752,-33.4053916,-70.7046799,Farmacia,Farmacias Ahumada,
+way,446897756,-33.4038434,-70.7062487,Consulta médica,Consulta Médica Doctora Carro,
+way,446899453,-33.5321167,-70.6627362,Clínica o centro de salud,Centro Médico y Dental,
+way,446903580,-33.3856957,-70.5701137,Farmacia,Cruz Verde,Vitacura
+way,446907875,-33.523855,-70.6600964,Farmacia,Farmacias Ahumada,
+way,446907878,-33.5230273,-70.6598761,Farmacia,Cruz Verde,
+way,446920205,-33.6057598,-70.5774088,Clínica o centro de salud,Centro Médico,
+way,446920207,-33.6059073,-70.5785061,Clínica o centro de salud,Centro Médico Diagonal Sur,
+way,446921850,-33.3884281,-70.5718479,Clínica o centro de salud,Clínica Orema,Vitacura
+way,447052153,-33.5973334,-70.7000384,Farmacia,Ahorro Farma,San Bernardo
+way,447095861,-33.4579955,-70.6001309,Clínica o centro de salud,Diálisis CID,Ñuñoa
+way,447101153,-33.6088247,-70.5762522,Farmacia,Cruz Verde,
+way,447103812,-33.3874783,-70.5496718,Farmacia,Farmacias del Dr. Simi,Vitacura
+way,447263200,-33.3880542,-70.5769876,Clínica o centro de salud,Clínica Oftalmológica Pasteur,Vitacura
+way,447263204,-33.3886916,-70.5773952,Farmacia,Farmacias Ahumada,Vitacura
+way,447263545,-33.4445712,-70.6432239,Consulta médica,Ortopedicos Theoduloz,
+way,447270672,-33.391846,-70.5800459,Clínica o centro de salud,Porta Vitae,Vitacura
+way,447270675,-33.3934011,-70.5810384,Farmacia,SalcoBrand,Vitacura
+way,447285336,-33.4538574,-70.6289424,Farmacia,Cruz Verde,Ñuñoa
+way,447293201,-33.3930735,-70.5625953,Consulta médica,Theoduloz,Vitacura
+way,447293203,-33.3919611,-70.5630638,Farmacia,SalcoBrand,Vitacura
+way,447294570,-33.392988,-70.5927462,Farmacia,SalcoBrand,Vitacura
+way,447294890,-33.4528504,-70.617543,Farmacia,Farmarecet,Ñuñoa
+way,447296261,-33.4062683,-70.7276416,Farmacia,,
+way,447301756,-33.4073212,-70.6977487,Farmacia,Farmacias del Dr. Simi,
+way,447311307,-33.5936659,-70.7059151,Farmacia,SalcoBrand,San Bernardo
+way,447311309,-33.5937918,-70.7059366,Farmacia,Cruz Verde,San Bernardo
+way,447337226,-33.4611174,-70.6198196,Clínica o centro de salud,Centro Médico y Dental S.A.H.,
+way,447571189,-33.4209889,-70.6165453,Clínica o centro de salud,Clínica Indisa - Centro Médico Los Españoles,Providencia
+way,447597442,-33.3809995,-70.5706683,Farmacia,Cruz Verde,Vitacura
+way,447599096,-33.4780085,-70.5993181,Farmacia,Farmacias Ahumada,
+way,447614371,-33.4930123,-70.5995153,Clínica o centro de salud,NeoVida,Macul
+way,447720562,-33.5924693,-70.7071989,Clínica o centro de salud,Laboratorio Clínico Comunal de Exámenes,
+way,447727824,-33.4207502,-70.6070734,Clínica o centro de salud,Vida Integra,Providencia
+way,447737531,-33.5926485,-70.702344,Farmacia,Full Salud,
+way,447737534,-33.5924736,-70.7021003,Clínica o centro de salud,Integramédica Santa Lucía,San Bernardo
+way,447742505,-33.5909621,-70.7007775,Clínica o centro de salud,,
+way,447744086,-33.4450075,-70.6372187,Farmacia,Cruz Verde,Santiago
+way,447779499,-33.4313119,-70.6504657,Farmacia,Farmacia Minay,
+way,448177744,-33.4902228,-70.6485184,Clínica o centro de salud,Clínica San Miguel,
+way,448183548,-33.4918574,-70.6332086,Clínica o centro de salud,Centro de Salud Doctor Arturo Baeza Goni,
+way,448191885,-33.4478217,-70.6373316,Clínica o centro de salud,CMT,
+way,448197627,-33.4567378,-70.647913,Farmacia,Farmacia Santiago,Santiago
+way,448200382,-33.4581059,-70.7073336,Farmacia,Farmacia Espoz,
+way,448211844,-33.4578707,-70.7063385,Clínica o centro de salud,Centro de Salud Las Rejas,
+way,448329576,-33.4385383,-70.6134677,Clínica o centro de salud,Centro de Rehabilitación Infantil del Ejército,Providencia
+way,448340275,-33.4640319,-70.6353302,Farmacia,Farmacia Sierra Bella,
+way,448340282,-33.4581912,-70.6369256,Clínica o centro de salud,Clínica Sierra Bella,
+way,448365985,-33.4446614,-70.6576698,Clínica o centro de salud,Mega Salud,Santiago
+way,448415487,-33.4331609,-70.6160346,Consulta médica,Centro Médico Oncológico FALP Antonio Varas,Santiago
+way,448436973,-33.4241293,-70.5915787,Clínica o centro de salud,Doctora Yaisy Picrin D.,Las Condes
+way,448517230,-33.4573594,-70.6332277,Clínica o centro de salud,Lifante,
+way,448519644,-33.560858,-70.7805561,Farmacia,Farmacias Ahumada,Maipú
+way,448525708,-33.4239504,-70.5802186,Farmacia,SalcoBrand,Las Condes
+way,448567705,-33.6672851,-70.928991,Clínica o centro de salud,Centro Médico,
+way,448569732,-33.6657666,-70.9328187,Clínica o centro de salud,Centro Salud Libertad,
+way,448570960,-33.4587482,-70.7583117,Farmacia,Farmarod,Pudahuel
+way,448572593,-33.6660488,-70.9288613,Clínica o centro de salud,Maipo Salud,
+way,448572928,-33.4473148,-70.632587,Farmacia,SalcoBrand,
+way,448575921,-33.4574049,-70.7441429,Farmacia,Farmacia Romina,
+way,448594740,-33.4335215,-70.617578,Farmacia,Cruz Verde,Providencia
+way,448666723,-33.5697599,-70.8052102,Consulta médica,Posta Juan Pablo Segundo,Padre Hurtado
+way,448679113,-33.5642924,-70.8027391,Clínica o centro de salud,Consulta Oriental,
+way,448710732,-33.4598611,-70.6489204,Farmacia,Cruz Verde,Santiago
+way,448717727,-33.5046173,-70.7570816,Consulta médica,Ultravisión,
+way,448717729,-33.5042532,-70.7568572,Clínica o centro de salud,Asociación Chilena de Seguridad (ACHS),
+way,448726063,-33.4640723,-70.642326,Clínica o centro de salud,Clínica Juan Pablo II,
+way,448733447,-33.5066594,-70.757694,Farmacia,Cruz Verde,
+way,448733452,-33.5046079,-70.7576791,Clínica o centro de salud,Centro de Salud Maipú,Maipú
+way,448845248,-33.5113559,-70.6110644,Clínica o centro de salud,Fonasa,
+way,448852007,-33.4702276,-70.7483436,Farmacia,Farmacias Saint Germain,Maipú
+way,448858008,-33.6651,-70.9270042,Clínica o centro de salud,Centro Médico Unión,
+way,448859758,-33.4288794,-70.7309136,Farmacia,Farmacia Las Torres,
+way,448863951,-33.6662129,-70.932647,Clínica o centro de salud,Centro Medico y Dental,
+way,448863994,-33.4606067,-70.7504448,Farmacia,Farmacia Las Almendras,
+way,448872765,-33.6646969,-70.9289077,Farmacia,Farmacia El Sol,
+way,448875853,-33.4614653,-70.7612695,Farmacia,Farmacia Unidas,
+way,448880195,-33.6624394,-70.9278468,Consulta médica,,
+way,448883443,-33.6613659,-70.9261157,Farmacia,AMET,
+way,449282485,-33.6107691,-70.8719412,Clínica o centro de salud,Centro Médico Peñaflor,
+way,449297699,-33.4243809,-70.5843615,Farmacia,Cruz Verde,Las Condes
+way,449309333,-33.42966,-70.6195288,Farmacia,Farmacias Ahumada,Providencia
+way,449420063,-33.5050643,-70.7564715,Clínica o centro de salud,Centro Médico del Hospital del Profesor,
+way,449465939,-33.4464997,-70.6141906,Clínica o centro de salud,Centro de Salud Provisam,Providencia
+way,449465944,-33.4455878,-70.6144034,Clínica o centro de salud,Lifextension,Providencia
+way,449478300,-33.4314464,-70.6189719,Clínica o centro de salud,CESFAM Doctor Leng,Providencia
+way,449565166,-33.5293401,-70.7707757,Clínica o centro de salud,Podología,
+way,449565383,-33.4497432,-70.7097705,Farmacia,Farmacia Los Ediles,Estación Central
+way,449569627,-33.4216188,-70.7178087,Farmacia,Farmacias Barroso,Quinta Normal
+way,449578831,-33.5097535,-70.7597681,Consulta médica,Traumatología y Ortopedia,
+way,449593997,-33.4437948,-70.7550144,Consulta médica,Centro Medico Doctor Orellana,
+way,449606559,-33.6094485,-70.9044229,Clínica o centro de salud,San Victor,
+way,449716302,-33.4463488,-70.654708,Clínica o centro de salud,Integral Podologico,
+way,449729512,-33.5121536,-70.7555178,Clínica o centro de salud,Clinic Bellolio,
+way,449731510,-33.5136473,-70.7630671,Clínica o centro de salud,Centro Clínico,
+way,449747419,-33.4966208,-70.7601915,Farmacia,Farmacia Navy,
+way,449772666,-33.4223625,-70.7132591,Farmacia,Farmacia Macarena,
+way,449940026,-33.5044578,-70.722121,Clínica o centro de salud,Clínica Nefrológica Padre Hurtado,
+way,449940223,-33.4232657,-70.6926406,Farmacia,Farmacia Mendoza,
+way,449960871,-33.4384577,-70.6183094,Clínica o centro de salud,Clínica Edelweiss,Providencia
+way,450007210,-33.4724256,-70.7384525,Farmacia,Farmacias del Dr. Simi,Maipú
+way,450110967,-33.4358548,-70.6796876,Farmacia,Farmacia Salamovich,Quinta Normal
+way,450224398,-33.4341945,-70.6193904,Clínica o centro de salud,Kine Treat,Providencia
+way,450284714,-33.4527814,-70.5619334,Farmacia,SalcoBrand,La Reina
+way,450297502,-33.4520323,-70.5598468,Clínica o centro de salud,Dialisis La Reina,La Reina
+way,450373790,-33.4442696,-70.7408587,Farmacia,Farmacias del Dr. Simi,
+way,450385909,-33.4619322,-70.7049128,Clínica o centro de salud,Centro Médico y Dental,
+way,450399533,-33.4600121,-70.5687126,Clínica o centro de salud,Clínica Los Tiempos,La Reina
+way,450436722,-33.4310654,-70.6939242,Clínica o centro de salud,Centro Medico SEM,
+way,450532985,-33.4384833,-70.5569952,Farmacia,Farmacias Ahumada,La Reina
+way,450616452,-33.4290416,-70.5802339,Consulta médica,Clínical Service,Las Condes
+way,450663017,-33.495189,-70.6531199,Farmacia,Cruz Verde,
+way,450674235,-33.5438054,-70.5896799,Farmacia,Farmacias Ahumada,
+way,450674244,-33.5463667,-70.5884789,Clínica o centro de salud,Clínica Sur Este,
+way,450675830,-33.5061939,-70.6559242,Consulta médica,Clínica Astra,
+way,450675831,-33.5065644,-70.6563187,Farmacia,Cruz Verde,
+way,450676039,-33.5035057,-70.6331964,Farmacia,Farmacia San Luis,San Joaquín
+way,450676259,-33.5309556,-70.5944717,Clínica o centro de salud,Comed,
+way,450677654,-33.5465942,-70.5884136,Farmacia,Cruz Verde,
+way,450812207,-33.5130631,-70.6580448,Clínica o centro de salud,Vida Integra,
+way,450819520,-33.553022,-70.5870883,Farmacia,Farmacia Cruz del Sur,
+way,450850660,-33.5496236,-70.625507,Farmacia,Farmacia Los Paltos,
+way,450869373,-33.4991087,-70.6533747,Consulta médica,Centro Medico Rem Sur,
+way,450891382,-33.4384147,-70.5685641,Clínica o centro de salud,Centro Kero La Reina,La Reina
+way,450891578,-33.4427543,-70.5729515,Farmacia,Cruz Verde,Ñuñoa
+way,450895062,-33.438481,-70.5620289,Farmacia,Farmacias del Dr. Simi,La Reina
+way,450940490,-33.4411478,-70.5347807,Farmacia,Cruz Verde,La Reina
+way,451085255,-33.4403529,-70.5799803,Consulta médica,CECOSF Amapolas,Ñuñoa
+way,451087458,-33.5569838,-70.6165642,Clínica o centro de salud,CESFAM/ SAPU Santo Tomás,
+way,451148393,-33.5337569,-70.6671231,Consulta médica,Consultorio Especialidades Universidad Finis Terrae,La Cisterna
+way,451165277,-33.4445963,-70.5770878,Farmacia,Farmacia Blanco,Ñuñoa
+way,451180409,-33.5517579,-70.5643138,Clínica o centro de salud,Centro Cienfuegos,
+way,451191425,-33.5604021,-70.6059616,Clínica o centro de salud,CESFAM/ SAPU Los Quillayes,
+way,451213956,-33.5363416,-70.5727653,Clínica o centro de salud,Centro Médico Panay,
+way,451248437,-33.4173034,-70.5542121,Farmacia,SalcoBrand,Las Condes
+way,451251832,-33.4012131,-70.5604991,Farmacia,Cruz Verde,Las Condes
+way,451378046,-33.4043162,-70.5662312,Clínica o centro de salud,Clínica Terapia Oriental,
+way,451402235,-33.4028185,-70.5626266,Clínica o centro de salud,Terré,Las Condes
+way,451429598,-33.5106321,-70.6492022,Farmacia,Farmacias La Rebaja,
+way,451444430,-33.4061362,-70.5606409,Clínica o centro de salud,Centro Médico Achs Salud,Las Condes
+way,451451113,-33.5226121,-70.5746655,Farmacia,Belen Farmacias,
+way,451460726,-33.3941093,-70.546046,Farmacia,SalcoBrand,Las Condes
+way,451475552,-33.5468496,-70.6337403,Farmacia,Farmacias Salud,
+way,451943975,-33.4150317,-70.5657327,Farmacia,Cruz Verde,Las Condes
+way,451952695,-33.426096,-70.5705742,Farmacia,Cruz Verde,Las Condes
+way,452574930,-33.5501198,-70.5927279,Clínica o centro de salud,Centro de Medicina,
+way,452578157,-33.557846,-70.5904768,Farmacia,Farmacia Rey Farma,
+way,452743659,-33.5438502,-70.6462837,Clínica o centro de salud,Centro Medico Goycolea,
+way,452751697,-33.5416896,-70.658419,Clínica o centro de salud,Espacio de Salud,
+way,452772440,-33.5456169,-70.6459001,Farmacia,Farmacias 24,
+way,452926285,-33.5606925,-70.6708511,Farmacia,Farmacia Más,
+way,452927916,-33.5555222,-70.6753234,Farmacia,Farmacia Doctor Jorge Pérez Rifo,
+way,454328932,-33.5256154,-70.597764,Clínica o centro de salud,Red Salud La Florida,La Florida
+way,454526763,-33.4521982,-70.5436091,Clínica o centro de salud,Grupo Medical,La Reina
+way,454895523,-33.4257269,-70.5904845,Consulta médica,Instituto de Seguridad del Trabajo,Las Condes
+way,454949217,-33.4759145,-70.5735302,Farmacia,Farmacia El Valle,Peñalolen
+way,454966012,-33.4682341,-70.555581,Consulta médica,SAPU La Faena,Peñalolén
+way,454966013,-33.4679948,-70.5559301,Clínica o centro de salud,Centro de Salud Familiar (CESFAM) La Faena,Peñalolén
+way,454966014,-33.4675542,-70.5558041,Consulta médica,COSAM La Faena,Peñalolén
+way,454979535,-33.4683041,-70.5568306,Farmacia,Farmacias Los Orientales,Peñalolén
+way,455145343,-33.5480728,-70.6704922,Clínica o centro de salud,Urgencias Dentales,
+way,458738750,-33.591615,-70.5693672,Consulta médica,Podología,Santiago
+way,461210679,-33.4509497,-70.5430982,Consulta médica,COSAM La Reina,La Reina
+way,464989614,-33.6497039,-71.1505256,Consulta médica,Cesfam Alfarera Rosa Reyes,Pomaire
+way,468589674,-33.4222717,-70.6518039,Consulta médica,Instituto Psiquiátrico - Unidad de Imputados,
+way,478160864,-33.4443848,-70.6203876,Clínica o centro de salud,CESFAM Doctor Hernán Alessandri,Providencia
+way,488751065,-33.5691555,-71.210807,Consulta médica,Posta de Salud Rural Bollenar,Bollenar
+way,524652177,-33.3839989,-70.5528196,Clínica o centro de salud,Vitasalud,Vitacura
+way,526887902,-33.6259595,-70.7823825,Clínica o centro de salud,CESFAM Los Bajos de San Agustín,Calera de Tango
+way,527635115,-33.4454758,-70.6733028,Clínica o centro de salud,CESFAM Erasmo Escala,Santiago
+way,527667036,-33.6327285,-70.7399644,Clínica o centro de salud,Clínica MEDS Calera de Tango,
+way,538383617,-33.4013531,-70.5877113,Clínica o centro de salud,Clínica Oncológica Iram,Vitacura
+way,538383621,-33.4026597,-70.5873082,Clínica o centro de salud,Ensalud,Vitacura
+way,539436284,-33.4123875,-70.5780791,Clínica o centro de salud,Instituto Oftalmológico Puerta del Sol,Las Condes
+way,540205123,-33.5036305,-71.2561166,Consulta médica,Posta de salud rural chorombo,Chorombo
+way,544053272,-33.4246118,-70.6104395,Clínica o centro de salud,Integramédica Barcelona,Providencia
+way,544814401,-33.4211292,-70.6183664,Hospital,Clínica Indisa,
+way,546181257,-33.4176776,-70.5849302,Clínica o centro de salud,Clínica Oftalmológica 20/20,Las Condes
+way,550471075,-33.5481537,-70.645955,Farmacia,Farmacias Sozafar,
+way,550681863,-33.5471313,-70.6435347,Farmacia,Farmacia Farmatodo,
+way,550936505,-33.5796552,-70.6394484,Consulta médica,SAPU San Rafael,
+way,551515260,-33.2064036,-70.6701846,Farmacia,Farmacia Municipal,
+way,555037186,-33.4911245,-70.6570225,Farmacia,Farmacia San José,San Miguel
+way,555274743,-33.4179641,-70.5849107,Clínica o centro de salud,Centro Oftalmológico LASER,Las Condes
+way,555510405,-33.4271699,-70.6106628,Consulta médica,Mutual de Seguridad,Providencia
+way,555726711,-33.8049108,-70.7410435,Clínica o centro de salud,CESFAM Doctor Miguel Solar,Paine
+way,556388540,-33.5506975,-70.6720264,Consulta médica,SAPU Cóndores de Chile,El Bosque
+way,563654608,-33.6142574,-70.8171411,Clínica o centro de salud,Clínica Neurológica Fundación San Pedro,Calera de Tango
+way,565117308,-33.6233652,-70.5883326,Consulta médica,Consultorio San Gerónimo,Puente Alto
+way,570566109,-33.434499,-70.6257684,Clínica o centro de salud,Clínica RedSalud Providencia,Providencia
+way,573340100,-33.4605237,-70.5620172,Clínica o centro de salud,Cecosf Dragones De La Reina,La Reina
+way,574900975,-33.471987,-70.5937024,Consulta médica,COSAM Ñuñoa,Ñuñoa
+way,578685228,-33.4208589,-70.6049213,Clínica o centro de salud,Vacunatorio Internacional Bio Salud,Providencia
+way,580591290,-33.6140968,-70.5987314,Clínica o centro de salud,Centro Referencia Salud Hospital Provincia Cordillera,Puente Alto
+way,584023991,-33.5170797,-71.1249417,Clínica o centro de salud,CESFAM Adriana Madrid de Costabal,María Pinto
+way,584069774,-33.5295498,-70.6673168,Consulta médica,Consultorio Santa Anselma,La Cisterna
+way,584290298,-33.5522079,-70.6758348,Farmacia,Farmacia Municipal El Bosque,El Bosque
+way,584489306,-33.4179294,-70.5327192,Consulta médica,Sapu Aníbal Ariztía,Las Condes
+way,587540824,-33.4421359,-70.6237594,Consulta médica,Centro de Estudios Reumatológicos,Providencia
+way,587557073,-33.4176885,-70.7173342,Clínica o centro de salud,CESFAM Lo Amor,Quinta Normal
+way,589549242,-33.4248526,-70.610707,Clínica o centro de salud,Integramédica Barcelona (Torre 2),Providencia
+way,589552666,-33.4554799,-70.6527911,Clínica o centro de salud,CESFAM Nº1 Ramón Corbalán Melgarejo,Santiago
+way,589555294,-33.4899767,-70.6520321,Clínica o centro de salud,Integramédica San Miguel,San Miguel
+way,589876167,-33.3759438,-70.684399,Consulta médica,SAR de Conchalí,Conchali
+way,590598721,-33.5106,-70.5976367,Hospital,Clínica Bupa Santiago,La Florida
+way,595118960,-33.3923333,-70.7907016,Clínica o centro de salud,SUM DGAC,
+way,602762727,-33.535917,-70.7742043,Consulta médica,CECOSF Europa,Maipu
+way,603923581,-33.4200548,-70.6172172,Consulta médica,Clínica INDISA Centro Médico Los Conquistadores,Providencia
+way,604384336,-33.4323216,-70.6184602,Clínica o centro de salud,Centro Médico Manuel Montt,Providencia
+way,605407806,-33.7118617,-70.7394738,Consulta médica,Consultorio Nuevo Buin,
+way,606519605,-33.4748629,-70.7154367,Clínica o centro de salud,Cecosf Villa Francia,Estación Central
+way,606928386,-33.4653126,-70.595861,Consulta médica,SEMDA Juan Gómez Millas,
+way,607843743,-33.3734063,-70.6370401,Consulta médica,SAR La Pincoya,Huechuraba
+way,609313393,-33.429933,-70.5851754,Clínica o centro de salud,Clínica MEDS,Las Condes
+way,614266669,-33.4349848,-70.6218317,Hospital,Hospital Instituto Nacional de Geriatría,Providencia
+way,614515071,-33.4025015,-70.5783263,Clínica o centro de salud,Centro Médico Red Salud Arauco,Las Condes
+way,614569167,-33.6145207,-70.5525406,Clínica o centro de salud,CESFAM Madre Teresa de Calcuta,
+way,614968833,-33.5074542,-70.6942041,Clínica o centro de salud,Consultorio Mariela Salgado,Lo Espejo
+way,617900639,-33.5008476,-70.5795206,Consulta médica,Centro de Referencia en Salud Cordillera Oriente,
+way,618568232,-33.4426597,-70.5970899,Clínica o centro de salud,Cesfam El Aguilucho,Providencia
+way,618966485,-33.5180579,-70.7565173,Consulta médica,Centro Médico Pajaritos,Maipú
+way,619440501,-33.7823713,-70.7920389,Consulta médica,Posta de salud rural viluco,Buin
+way,620520588,-33.4398364,-70.6241649,Consulta médica,Imared,Providencia
+way,621494347,-33.6814914,-71.2259428,Consulta médica,SAPU Doctor Edelberto Elgueta,
+way,621494348,-33.6823556,-71.2344897,Clínica o centro de salud,Cesfam Florencia,Melipilla
+way,622841307,-33.4898124,-70.5447723,Clínica o centro de salud,Centro Medico CLC - Peñalolén,Peñalolén
+way,622848545,-33.4740028,-70.6603714,Hospital,"Hospital Penitenciario, Santiago",Santiago
+way,627258670,-33.5047613,-70.6426501,Consulta médica,SAR Plaza Llico,
+way,629363202,-33.4884354,-71.1849699,Consulta médica,Posta de salud rural las mercedes,Las Mercedes
+way,629753469,-33.5541529,-70.6667965,Clínica o centro de salud,CESFAM Doctor Carlos Lorca Tobar,El Bosque
+way,630680487,-33.5616027,-70.674674,Clínica o centro de salud,CESFAM Cóndores de Chile,El Bosque
+way,634980740,-33.6360089,-70.8110198,Clínica o centro de salud,Consultorio Calera de Tango,Calera de Tango
+way,637361043,-33.472813,-70.6919275,Clínica o centro de salud,CESFAM/ SAPU Padre Vicente Irarrázaval,
+way,637977394,-33.5184869,-70.6020067,Clínica o centro de salud,CESFAM Bellavista,
+way,640526644,-33.3871707,-70.6498504,Consulta médica,SAR Recoleta,Recoleta
+way,640736520,-33.5766821,-70.6497957,Clínica o centro de salud,CESFAM/ SAPU Pablo de Rokha,La Pintana
+way,643999377,-33.4242129,-70.6046334,Clínica o centro de salud,Clínica WLK,Providencia
+way,646979923,-33.4343664,-70.6209473,Consulta médica,Centro de Salud Sexual y Reproductiva APROFA,Providencia
+way,650853428,-33.5908659,-70.7028446,Consulta médica,Mutual de Seguridad,San Bernardo
+way,655680350,-33.5139686,-70.796639,Consulta médica,SAPU Doctora Ana María Juricic,Maipu
+way,656377079,-33.8562613,-70.7680683,Clínica o centro de salud,Centro Medico Mediccare,
+way,663063881,-33.4198569,-70.61492,Clínica o centro de salud,Instituto Médico Cardiovascular - IMEC,Providencia
+way,665209255,-33.3755443,-70.6849306,Farmacia,San Andrés,
+way,665211349,-33.3782993,-70.6923208,Clínica o centro de salud,CESFAM Doctor José Symon Ojeda,Conchali
+way,684878812,-33.5923774,-70.6967657,Hospital,Hospital Parroquial de San Bernardo,San Bernardo
+way,685639274,-33.4498217,-70.6089199,Hospital,Hospital de Carabineros Hoscar,Ñuñoa
+way,685648590,-33.5978919,-70.7148295,Consulta médica,SAPU Dr Raúl Cuevas,
+way,690784060,-33.4374052,-70.7507023,Consulta médica,Consultorio Pudahuel Estrella,Pudahuel
+way,690784072,-33.4376532,-70.7502891,Consulta médica,SAPU Estrella,Pudahuel
+way,703228305,-33.6103776,-70.5245149,Clínica o centro de salud,CESFAM Vista Hermosa,Puente Alto
+way,712562667,-33.4567979,-70.5326048,Clínica o centro de salud,CESFAM Juan Pablo II,
+way,719434589,-33.8265151,-70.6445128,Farmacia,,
+way,726001416,-33.4530802,-70.5910766,Clínica o centro de salud,Clínica Institucional PDI,Ñuñoa
+way,732238645,-33.4764241,-70.5928661,Clínica o centro de salud,CESFAM Santa Julia,
+way,733132096,-33.5542941,-70.6662846,Consulta médica,Centro Gerontológico,
+way,737751330,-33.4331304,-70.7613231,Consulta médica,CECOSF Concejal Guillermo Flores,Pudahuel
+way,743179128,-33.5613544,-70.5658629,Consulta médica,Clínica Familia,
+way,745180984,-33.5131033,-70.8256023,Consulta médica,Posta de salud rural rinconada de maipú,El Maitén
+way,746267440,-33.4440139,-70.638097,Hospital,Hospital de Urgencia Asistencia Pública,Santiago
+way,755071665,-33.6109886,-70.5740242,Clínica o centro de salud,Centro Médico y Clínico Policenter 2,Puente Alto
+way,755494699,-33.487437,-70.5768716,Hospital,Clínica Universidad de Chile Paseo Quilín,
+way,761360938,-33.8157639,-70.1702759,Consulta médica,Posta de Salud Rural el Volcán,
+way,768965532,-33.4952873,-70.68351,Hospital,CESFAM - Centro de Salud Familiar Lo Valledor Norte,
+way,770096475,-33.4534065,-70.630728,Farmacia,,Santiago
+way,776285807,-33.4159681,-70.6965815,Clínica o centro de salud,Cesfam Lo Franco,
+way,783758213,-33.2854975,-70.6511635,Clínica o centro de salud,Centro Médico Clínica Alemana de Chicureo,Colina
+way,788718143,-33.8949509,-71.4562381,Consulta médica,Posta de salud rural san pedro,San Pedro
+way,791115486,-33.0872307,-70.924463,Hospital,Hospital de Til Til,
+way,791185970,-33.1674911,-70.8870072,Consulta médica,Posta de Salud Rural Polpaico,
+way,800622652,-33.3709159,-70.5090053,Clínica o centro de salud,Clínica La Parva,Las Condes
+way,804787867,-33.4771126,-70.5628516,Clínica o centro de salud,CESFAM Lo Hermida,Peñalolen
+way,807922775,-33.5146673,-70.5858322,Clínica o centro de salud,CESFAM/ SAPU La Florida,La Florida
+way,808663735,-33.6040499,-70.5765373,Clínica o centro de salud,Medicenter,
+way,808704438,-33.6057508,-70.5777693,Clínica o centro de salud,Vida Integra,
+way,810387633,-33.4544721,-70.6072058,Clínica o centro de salud,Centro Médico y Dental RedSalud,Ñuñoa
+way,810407846,-33.3953614,-70.5729021,Clínica o centro de salud,Fundación Oftalmológica Clínica Los Andes,Vitacura
+way,812572898,-33.7003849,-71.2183075,Clínica o centro de salud,Consultorio de Salud Doctor Francisco Boris Soler,
+way,812601970,-33.3693009,-70.7317849,Clínica o centro de salud,CESFAM Marta Ugarte Román,Quilicura
+way,813069071,-33.5118554,-70.7561099,Clínica o centro de salud,Centro Médico y Dental RedSalud,
+way,813130467,-33.5942851,-70.7112524,Clínica o centro de salud,Centro Médico y Dental RedSalud,
+way,816360448,-33.5526481,-70.7646769,Clínica o centro de salud,CESFAM Doctor Salvador Allende Gossens,Maipú
+way,817719989,-33.6279344,-70.6164227,Clínica o centro de salud,CESFAM/ SAPU Cardenal Raúl Silva Henríquez,
+way,818843618,-33.6186443,-70.5873876,Clínica o centro de salud,Centro de Especialidades San Lázaro,
+way,819315869,-33.4647507,-70.642821,Clínica o centro de salud,Nueva Clínica Madre e Hijo,
+way,824067320,-33.4006502,-70.5642278,Clínica o centro de salud,Cesfam Apoquindo,Las Condes
+way,829563034,-33.4152641,-70.654831,Hospital,Hospital de Niños Doctor Roberto del Río,Independencia
+way,830723606,-33.5256701,-70.5981901,Clínica o centro de salud,Centro Médico y Dental RedSalud,
+way,831175368,-33.5729788,-70.5825092,Clínica o centro de salud,Centro Médico y Dental RedSalud Puente Alto,Puente Alto
+way,832441081,-33.4478462,-70.6323797,Consulta médica,COSAMSantiago,Santiago
+way,835597154,-33.4768179,-70.6587653,Hospital,Edificio Institucional SML,Pedro Aguirre Cerda
+way,845863841,-33.5901245,-70.7003581,Consulta médica,,
+way,856165853,-33.4126204,-70.6076828,Clínica o centro de salud,Somedica,Providencia
+way,857783411,-33.3553657,-70.524986,Consulta médica,Alemana Sport,Lo Barnechea
+way,888507250,-33.4544733,-70.6647453,Clínica o centro de salud,Estación Médica San Emilio,Santiago
+way,891550778,-33.438228,-70.6225215,Hospital,Hospital Instituto Nacional del Tórax,Providencia
+way,891550779,-33.4368946,-70.6227598,Hospital,Instituto de Neurocirugía Doctor Alfonso Asenjo,Providencia
+way,895049781,-33.5683874,-70.672192,Consulta médica,COSAM El Bosque,El Bosque
+way,901976591,-33.4852435,-70.6452843,Hospital,Hospital de Enfermedades Infecciosas Lucio Córdova,San Miguel
+way,901976592,-33.4849138,-70.6481522,Hospital,Hospital de Niños Doctor Exequiel González Cortés,San Miguel
+way,903988892,-33.6108907,-70.5742163,Clínica o centro de salud,Cruz Roja Chilena,Puente Alto
+way,907100427,-33.4842421,-70.7713512,Consulta médica,SAPU Iván Insunza,Maipú
+way,909201233,-33.4692136,-70.6458305,Clínica o centro de salud,CESFAM Matta Sur,Santiago
+way,910549925,-33.3704728,-70.6830176,Clínica o centro de salud,CESFAM Juanita Aguirre,Conchali
+way,910549926,-33.3700377,-70.6828049,Hospital,COSAM Conchalí,Conchalí
+way,934439680,-33.5380448,-70.6145985,Consulta médica,CECOSF/ COSAM San Gregorio,La Granja
+way,934447700,-33.5366406,-70.6336649,Clínica o centro de salud,CESFAM La Granja,La Granja
+way,934449914,-33.5458668,-70.6134055,Consulta médica,CECOSF Millalemu,La Granja
+way,934452979,-33.5276253,-70.6212754,Clínica o centro de salud,CESFAM Malaquías Concha,La Granja
+way,948031865,-33.4385703,-70.6612272,Consulta médica,Centro de Referencia Sociosanitario,Santiago
+way,949743895,-33.4155093,-70.6542914,Hospital,Instituto Nacional del Cáncer,
+way,950084263,-33.4845468,-70.6417082,Consulta médica,Instituto Nacional del Cáncer Sede Sur,
+way,953182462,-33.591193,-70.6662707,Clínica o centro de salud,CESFAM El Manzano,
+way,954455998,-33.3518457,-70.5098886,Clínica o centro de salud,CESFAM Lo Barnechea,
+way,956951096,-33.6900031,-71.2146399,Clínica o centro de salud,Diaverum,Melipilla
+way,956951098,-33.6864789,-71.2133759,Clínica o centro de salud,Clínica San Agustín,Melipilla
+way,956951099,-33.6861001,-71.2129546,Clínica o centro de salud,Centro Médico San Agustín,Melipilla
+way,957369567,-33.2850124,-70.877448,Consulta médica,SAPU José Bauzá Frau,Lampa
+way,964048744,-33.4731905,-70.7558448,Clínica o centro de salud,CESFAM Doctor Luis Ferrada Urzúa,
+way,969275341,-33.3639847,-70.7585432,Consulta médica,CECOSF Beato Padre Hurtado,Quilicura
+way,971757671,-33.3658433,-70.7465945,Clínica o centro de salud,CESFAM Irene Frei de Cid,
+way,972436296,-33.5149401,-70.6761519,Clínica o centro de salud,CESFAM/ SAPU Clara Estrella,Lo Espejo
+way,972632381,-33.4359812,-70.6242298,Hospital,Nuevo Hospital del Salvador,Providencia
+way,975114878,-33.3563693,-70.729416,Farmacia,Nueva Real,
+way,975520101,-33.4660009,-70.587719,Consulta médica,Centro Integral de la Persona Mayor,Ñuñoa
+way,976497508,-33.4692331,-70.6028862,Clínica o centro de salud,CESFAM Rosita Renard,
+way,978576939,-33.4513785,-70.5703068,Consulta médica,Centro Médico Clínica Alemana,La Reina
+way,986054340,-33.503893,-70.5781416,Clínica o centro de salud,CESFAM Las Torres,Peñalolen
+way,990494967,-33.4605824,-70.5699298,Consulta médica,Instituto Nacional de Rehabilitación Pedro Aguirre Cerda,Peñalolén
+way,992275485,-33.5188066,-70.5966709,Hospital,Clínica Dávila Vespucio,La Florida
+way,995889388,-33.356048,-70.5251428,Clínica o centro de salud,Centro del Niño Clínica Alemana,
+way,1003322470,-33.3555548,-70.5013599,Consulta médica,CECOSF Cerro 18,
+way,1009657094,-33.4898533,-70.6658425,Clínica o centro de salud,Vacunatorio Municipal Plaza Cívica,
+way,1024339084,-33.4762169,-70.6514572,Clínica o centro de salud,Hospital Clínico IST,
+way,1025053021,-33.4676273,-70.6332661,Farmacia,Farmacia Nueva Bogotá,Santiago
+way,1040347129,-33.3912617,-70.6990143,Clínica o centro de salud,CESFAM Huamachuco,Renca
+way,1043102192,-33.3767856,-70.7510539,Clínica o centro de salud,ACHS Centro Vespucio Oeste,Quilicura
+way,1050086604,-33.4474381,-70.7630299,Clínica o centro de salud,CESFAM Pudahuel Poniente,
+way,1054331610,-33.5558654,-70.6753399,Clínica o centro de salud,Policlínico Tantauco,El Bosque
+way,1074579642,-33.4388992,-70.6223897,Hospital,FALP,Providencia
+way,1076674976,-33.5729477,-70.5839188,Clínica o centro de salud,Centro de Innovación en Salud Áncora San Francisco,Puente Alto
+way,1079186869,-33.4781629,-70.7544524,Hospital,Clínica Indisa Maipú,Maipú
+way,1085232412,-33.3690096,-70.7311942,Clínica o centro de salud,Apsa Salud,Quilicura
+way,1088179718,-33.3688719,-70.7282161,Clínica o centro de salud,Centro Traumatológico y Especialidades Médicas,Quilicura
+way,1088496384,-33.3644302,-70.729673,Consulta médica,Daricam,
+way,1097563262,-33.5755458,-70.8002867,Clínica o centro de salud,CESFAM Juan Pablo II de Padre Hurtado,Padre Hurtado
+way,1099776441,-33.5508132,-70.6317408,Consulta médica,Centro de Diálisis Municipal de La Granja,La Granja
+way,1103691775,-33.3892572,-70.6215276,Clínica o centro de salud,Clínica Colonial,Huechuraba
+way,1106730371,-33.5009352,-70.7331506,Consulta médica,"Servicio de Atención Primaria de Urgencia de Alta Resolución, SAR Enfermera Sofía Pincheira",
+way,1124340787,-33.5106377,-70.6236857,Consulta médica,CECOSF Coñimo,
+way,1125064989,-33.4569201,-70.7427548,Clínica o centro de salud,CESFAM Violeta Parra Sandoval,Pudahuel
+way,1129346344,-33.5454236,-70.6447508,Consulta médica,Centro de Salud Familiar (CESFAM) La Bandera,San Ramón
+way,1129346377,-33.5908025,-70.6667936,Consulta médica,Consultorio Rosita Benveniste,
+way,1129346398,-33.5889637,-70.6186359,Clínica o centro de salud,CESFAM/ SAPU Santiago de la Nueva Extremadura,La Pintana
+way,1131313618,-33.7346255,-70.8618366,Clínica o centro de salud,Cesfam La Islita,Isla De Maipo
+way,1131825720,-33.384455,-70.6448979,Clínica o centro de salud,CESFAM Doctor Juan Petrinovic,Recoleta
+way,1133843733,-33.4115474,-70.728454,Clínica o centro de salud,CESFAM Doctor Hernán Urzúa Merino,Renca
+way,1149681854,-33.5593648,-70.6697213,Consulta médica,SAPU Doctor Carlos Lorca Tobar,El Bosque
+way,1149681856,-33.5594174,-70.669542,Consulta médica,Centro de Especialidades Salud Municipal El Bosque,El Bosque
+way,1149681862,-33.5777994,-70.6781936,Consulta médica,,
+way,1149681867,-33.5779961,-70.677965,Clínica o centro de salud,CESFAM Orlando Letelier,El Bosque
+way,1149802019,-33.5328143,-70.6426324,Clínica o centro de salud,CESFAM Doctor Salvador Allende,San Ramón
+way,1151931751,-33.4452347,-70.666578,Clínica o centro de salud,Liga Chilena contra la Epilepsia,Santiago
+way,1155275235,-33.3770528,-70.7260347,Consulta médica,CECOSF Pucará de Lasana,
+way,1162464142,-33.3646734,-70.7017127,Clínica o centro de salud,Mutual de Seguridad,
+way,1163742210,-33.4523365,-70.6827052,Clínica o centro de salud,Integramédica,
+way,1164513656,-33.365898,-70.7459882,Consulta médica,COSAM Familiar Doctor Luis Paz Campos,
+way,1166247035,-33.3986551,-70.585766,Clínica o centro de salud,Clinica Santa Maria Vitacura,Vitacura
+way,1168166262,-33.4421432,-70.6418352,Clínica o centro de salud,Centro Médico Santa Lucía,Santiago
+way,1168791706,-33.3524685,-70.6770386,Clínica o centro de salud,CESFAM Víctor Castro Wiren,
+way,1171264957,-33.4424197,-70.6407855,Clínica o centro de salud,Centro Médico Monseñor Carlos Casanueva,Santiago
+way,1173097277,-33.6721215,-70.5323018,Consulta médica,Posta Santa Rita,
+way,1173846318,-33.3888824,-70.6713217,Clínica o centro de salud,CESFAM Doctor Lucas Sierra,
+way,1174457908,-33.277477,-70.8753783,Hospital,Consultorio Doctor José Bauzá Frau,Lampa
+way,1175343343,-33.4194909,-70.6163171,Clínica o centro de salud,Clínica Indisa Centro Médico de Diálisis,
+way,1178665637,-33.5448832,-70.6446422,Consulta médica,SAR La Bandera,
+way,1180535944,-33.5844792,-70.6921348,Clínica o centro de salud,CESFAM/ SAPU Juan Pablo II,
+way,1181224091,-33.4964589,-70.7629975,Clínica o centro de salud,Cecosf Bueras,Maipú
+way,1182790016,-33.5976474,-70.8944715,Consulta médica,Enfermería Parque Trapiche,Peñaflor
+way,1182950587,-33.3543085,-70.7202102,Clínica o centro de salud,CESFAM Manuel Bustos Huerta,Quilicura
+way,1183522047,-33.5278211,-70.7964347,Consulta médica,Cesfam Carlos Godoy,Maipú
+way,1184317422,-33.394734,-70.6823882,Consulta médica,CECOSF Haydée Sepúlveda,
+way,1188129184,-33.5728157,-70.5838622,Clínica o centro de salud,Centro de Salud Ancora San Francisco,
+way,1189776489,-33.5178626,-70.5592554,Consulta médica,Centro de Medicina Biológica Los Alerces,La Florida
+way,1193056222,-33.6140929,-70.6977993,Clínica o centro de salud,CESFAM Padre Joan Alsina,San Bernardo
+way,1193584108,-33.3658653,-70.7249281,Consulta médica,Centro Médico Sinaí,
+way,1194115507,-33.1841088,-70.6532695,Clínica o centro de salud,CESFAM Esmeralda,
+way,1194171784,-33.8593998,-70.8506008,Consulta médica,Posta de salud rural abrantes,
+way,1194171785,-33.8593997,-70.8506259,Hospital,,
+way,1195944830,-33.419327,-70.7506508,Clínica o centro de salud,Cesfam Cerro Navia,Cerro Navia
+way,1195944831,-33.4195227,-70.7512811,Consulta médica,SAPU Cerro Navia,
+way,1197172694,-33.2832028,-70.7578206,Clínica o centro de salud,CESFAM Juan Pablo II,
+way,1198724331,-33.4093648,-71.1457676,Hospital,Hospital de Curacaví,
+way,1199303730,-33.5838443,-70.5562707,Hospital,Consultorio (CESFAM-SAR) Padre Manuel Villaseca,
+way,1199994427,-33.4030079,-70.6345973,Clínica o centro de salud,CESFAM Quinta Bella,Recoleta
+way,1199994464,-33.4103084,-70.6312358,Clínica o centro de salud,CESFAM Doctor Patricio Hevia Rivas,
+way,1199994476,-33.3632622,-70.6329836,Clínica o centro de salud,CESFAM Salvador Allende Gossens,Huechuraba
+way,1205668646,-33.5854134,-70.6358106,Consulta médica,"Centro Comunitario de Rehabilitación Física ""Patricia Fernández Medallo""",La Pintana
+way,1205668647,-33.5854482,-70.6362859,Clínica o centro de salud,CESFAM Flor Fernández,La Pintana
+way,1208356071,-33.4767135,-70.6907796,Consulta médica,Policlínica Santa Teresa de Los Andes,
+way,1208407080,-33.4640375,-70.6205661,Consulta médica,CECOSF Villa Olimpica,
+way,1209899014,-33.3453164,-70.6704452,Farmacia,Farmacia Popular La Pincoya,
+way,1210079809,-33.3049047,-70.8529581,Consulta médica,CECOSF Sol De Septiembre,Lampa
+way,1211249907,-33.4521146,-70.7038142,Clínica o centro de salud,CESFAM Las Mercedes,Estación Central
+way,1220648507,-33.4757698,-70.734585,Consulta médica,COSAM Lo Errázuriz,Maipú
+way,1222110300,-33.4447756,-70.6222228,Clínica o centro de salud,Clínica San Andrés,Providencia
+way,1224893567,-33.5819665,-70.6686655,Clínica o centro de salud,CESFAM Doctor Mario Salcedo,El Bosque
+way,1224893592,-33.5796309,-70.6391192,Clínica o centro de salud,CESFAM San Rafael,La Pintana
+way,1226272657,-33.5389624,-70.6623863,Clínica o centro de salud,CESFAM-SAPU Eduardo Frei Montalva,La Cisterna
+way,1226715685,-33.4445358,-70.6201296,Hospital,Centro de Salud Familiar Doctor Hernán Alessandri,Providencia
+way,1228298815,-33.4656178,-70.6935373,Clínica o centro de salud,Cosam Estación Central,Estación Central
+way,1228754274,-33.4333306,-70.7317037,Clínica o centro de salud,CESFAM Doctor Arturo Albertz,
+way,1228940517,-33.5253523,-70.7677847,Consulta médica,SAR Maipú,Maipú
+way,1228940520,-33.5006583,-70.624907,Consulta médica,Centro Médico Los Galenos,San Joaquín
+way,1228975220,-33.6260272,-70.6257175,Clínica o centro de salud,CESFAM/ SAPU Karol Wojtyla,Puente Alto
+way,1229195949,-33.5758635,-70.7036921,Consulta médica,CESFAM/ SAPU Carol Urzúa de San Bernando,San Bernardo
+way,1229195966,-33.5897439,-70.682891,Clínica o centro de salud,CESFAM/ SAPU Confraternidad,San Bernardo
+way,1229196045,-33.5496919,-70.6456101,Consulta médica,COSAM La Bandera,San Ramón
+way,1229196053,-33.5515905,-70.6407468,Clínica o centro de salud,Cesfam/ SAPU Gabriela Mistral,
+way,1230345965,-33.4561386,-70.5177523,Consulta médica,Sala Primeros Auxilios,La Reina
+way,1231153201,-33.3806252,-70.6674374,Consulta médica,CECOSF Alberto Bachelet,
+way,1232063526,-33.3649858,-70.7470813,Farmacia,Helifarma,Quilicura
+way,1234768055,-33.4435524,-70.6247766,Consulta médica,Centro Comunitario de Salud Familiar Marín,Providencia
+way,1234768057,-33.4441585,-70.6268639,Clínica o centro de salud,Clínica Merced,Providencia
+way,1236064095,-33.4342666,-70.6930776,Clínica o centro de salud,CESFAM Andes,Quinta Normal
+way,1236947546,-33.4518195,-70.715973,Clínica o centro de salud,CESFAM Doctor Raúl Yazigi,Lo Prado
+way,1261988779,-33.3709195,-70.7170153,Consulta médica,Unidad de Atención Primaria Oftalmológica,Quilicura
+way,1272108237,-33.5227375,-70.6974077,Consulta médica,SAPU Julio Acuña Pinzón,Lo Espejo
+way,1272108239,-33.5326343,-70.7047414,Consulta médica,Mutual de Seguridad,Lo Espejo
+way,1272611558,-33.4151685,-70.6565653,Consulta médica,SAPU Doctor Agustín Cruz Melo,Independencia
+way,1272611559,-33.415254,-70.6569728,Clínica o centro de salud,CESFAM Doctor Agustín Cruz Melo,Independencia
+way,1272611577,-33.4112377,-70.658719,Farmacia,Farmacia Rosario,
+way,1273197006,-33.4384558,-70.6252521,Consulta médica,Instituto de la Visión,Providencia
+way,1278364854,-33.2942001,-70.8685136,Clínica o centro de salud,LaraMed,Lampa
+way,1279173928,-33.4430549,-70.6239371,Farmacia,Farmacia Comunitaria de Providencia,Providencia
+way,1279173937,-33.446759,-70.628745,Farmacia,Farmacias del Dr. Simi,
+way,1286040606,-33.3547717,-70.7204117,Farmacia,Farmacia Los Jardines,Quilicura
+way,1287520310,-33.360073,-70.6835006,Consulta médica,CECOSF/ SAPU Los Libertadores,Huechuraba
+way,1287745763,-33.2416009,-70.8141558,Clínica o centro de salud,Cesfam Batuco,Lampa
+way,1287768043,-33.1357468,-70.7994585,Clínica o centro de salud,Cesfam Huertos Familiares,
+way,1287782149,-33.2856111,-70.8855953,Clínica o centro de salud,Cosam Lampa- Batuco,Lampa
+way,1288112254,-33.4555856,-71.0288472,Clínica o centro de salud,Cecosf María Salas,Curacavi
+way,1289241311,-33.4404522,-70.6247946,Consulta médica,Fundación Instituto Nacional de Heridas,Providencia
+way,1296275472,-33.4503861,-70.6335792,Farmacia,TodoFarma,Santiago
+way,1301625352,-33.4182014,-70.6523349,Hospital,Instituto Nacional del Cáncer,Independencia
+way,1304001943,-33.3639961,-70.7371159,Farmacia,Farmalu,Quilicura
+way,1304357553,-33.5128844,-70.7601098,Consulta médica,Club de Leones de Maipú,Maipú
+way,1306434404,-33.5695374,-70.5539208,Hospital,Hospital Josefina Martínez,Puente Alto
+way,1309982985,-33.5714637,-70.6306911,Consulta médica,SEMDA Campus Sur,
+way,1312063355,-33.5571848,-70.581904,Clínica o centro de salud,CESFAM José Alvo,La Florida
+way,1312063356,-33.5602654,-70.5785209,Clínica o centro de salud,CESFAM/ SAPU Doctor Maffioletti,La Florida
+way,1313834519,-33.4037035,-70.7099819,Clínica o centro de salud,CESFAM Renca,Renca
+way,1315853240,-33.5109,-70.7563906,Clínica o centro de salud,Clínica Cruz Nacional,Maipú
+way,1316022317,-33.1888083,-70.6747453,Clínica o centro de salud,Cesfam La Reina,
+way,1316029961,-33.543732,-70.5928366,Clínica o centro de salud,CESFAM Santa Amalia,
+way,1317436233,-33.4035829,-70.7022855,Consulta médica,SAR Renca,Renca
+way,1329478646,-33.4430656,-70.5427002,Consulta médica,SAR La Reina,La Reina
+way,1343886066,-33.5548019,-70.7954761,Farmacia,Cruz Verde,Maipú
+way,1349893252,-33.4486565,-70.5917328,Farmacia,Farmacias Real,Ñuñoa
+way,1353228249,-33.3385336,-70.7088011,Clínica o centro de salud,Asociación Chilena de Seguridad Quilicura,Quilicura
+way,1355425054,-33.3603661,-70.7550045,Consulta médica,SAR Quilicura,Quilicura
+way,1356520174,-33.2178737,-70.6851168,Consulta médica,Centro Médico Liray,Colina
+way,1364801832,-33.7511075,-70.7356046,Consulta médica,CECOSF Doctor Ramón Galindo,Buin
+way,1366091590,-33.4608666,-70.6632927,Consulta médica,Enfermería,
+way,1368434968,-33.4005655,-70.7219151,Farmacia,Farmacia Comunitaria Renca,Renca
+way,1377078670,-33.6682256,-70.921474,Hospital,ImatecSalud Talagante,Talagante
+way,1383774807,-33.4647425,-70.5894824,Clínica o centro de salud,CESFAM Salvador Bustos,Ñuñoa
+way,1422491570,-33.5364611,-70.6608882,Clínica o centro de salud,CESFAM Eduardo Frei Montalva,La Cisterna
+way,1466878823,-33.5307954,-70.66986,Consulta médica,SAR Santa Anselma,La Cisterna
+way,1475030606,-33.3944967,-70.65834,Clínica o centro de salud,CESFAM Alberto Bachelet Martínez,
+way,1481235127,-33.4290087,-70.7711149,Clínica o centro de salud,Cesfam Cardenal Raúl Silva Henríquez,
+way,1502059976,-33.5014037,-70.59388,Clínica o centro de salud,CESFAM Feliz de Amesti,Macul
+way,1502059977,-33.5040113,-70.5971802,Clínica o centro de salud,CESFAM Félix de Amesti,Macul
+way,1502661380,-33.5041607,-70.643041,Consulta médica,CESFAM Recreo,San Miguel
+way,1504683921,-33.4780715,-70.5957024,Consulta médica,CEM Centro de Especialidades Médicas de Macul,Macul
+way,1518729570,-33.4511208,-70.6736991,Clínica o centro de salud,Centro de Salud Familiar N° 5,Santiago
+way,1523077345,-33.6413012,-70.351918,Hospital,Hospital San José de Maipo,
+way,1524148563,-33.3886466,-70.6714449,Clínica o centro de salud,CESFAM Doctor Lucas Sierra,
+way,1536985264,-33.3362868,-70.2895771,Consulta médica,Centro Médico La Parva,La Parva
+way,1584504328,-33.6104926,-70.5735361,Clínica o centro de salud,Centro Médico y Clínico Policenter,Puente Alto
+relation,12245220,-33.44215,-70.6791051,Hospital,Hospital San Juan de Dios,Santiago
+relation,12253128,-33.4853315,-70.6452225,Hospital,Hospital Barros Luco - Trudeau,San Miguel
+relation,13179277,-33.3924848,-70.5727395,Hospital,Clínica Alemana,Vitacura
+relation,14316751,-33.5084552,-70.7718753,Hospital,CRS,
+relation,15576168,-33.4349447,-70.6581602,Consulta médica,Instituto Traumatológico Doctor Teodoro Gebauer Weisser,Santiago
+relation,15834505,-33.442045,-70.6403683,Clínica o centro de salud,Hospital Clínico Universidad Católica,Santiago
+relation,18850962,-33.4022957,-70.7271707,Consulta médica,CESFAM Cerro Colorado,Renca
+relation,19012228,-33.3557428,-70.53617,Clínica o centro de salud,Clínica MEDS,
+relation,20773546,-33.5722017,-70.6670676,Consulta médica,Cesfam Dra. Hyadeé López,
