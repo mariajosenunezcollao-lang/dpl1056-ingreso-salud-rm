@@ -27,6 +27,24 @@ Las diferencias de ingreso pesan más entre países pobres. Es una correlación:
 
 Providencia, Las Condes y Santiago suman el 31,8 % de los registros que declaran comuna. Más puntos registrados no equivale a mejor acceso: el 47 % de los registros no informa comuna y faltan población y distancias.
 
+## Cómo reproducir
+
+[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/mariajosenunezcollao-lang/dpl1056-ingreso-salud-rm/blob/main/notebooks/e1_analisis.ipynb)
+
+**En Colab:** abra la insignia y ejecute *Entorno de ejecución → Reiniciar y ejecutar todo*. El notebook consulta las APIs; si no responden, lee los respaldos de `data/` desde GitHub. La última celda descarga `figures.zip`.
+
+**En su computador:**
+
+```bash
+git clone https://github.com/mariajosenunezcollao-lang/dpl1056-ingreso-salud-rm.git
+cd dpl1056-ingreso-salud-rm
+pip install -r requirements.txt
+jupyter notebook notebooks/e1_analisis.ipynb   # análisis y figuras
+python src/base_datos.py                       # base SQLite data/analisis.db
+```
+
+Dependencias (versiones en `requirements.txt`): requests, pandas, numpy, matplotlib, seaborn y plotly; `kaleido` es opcional para exportar el ranking en PNG.
+
 ## Estructura
 
 - `notebooks/`: análisis
