@@ -47,6 +47,11 @@ Dependencias (versiones en `requirements.txt`): requests, pandas, numpy, matplot
 
 ## Estructura
 
-- `notebooks/`: análisis
-- `figures/`: figuras exportadas
-- `data/`: respaldos de datos y su documentación
+| Carpeta o archivo | Contenido |
+|---|---|
+| `notebooks/` | `e1_analisis.ipynb`: análisis completo, sin salidas |
+| `figures/` | Figuras exportadas por el notebook (PNG y HTML interactivos) |
+| `data/` | Respaldos CSV, base SQLite `analisis.db` y `README.md` con fuente, licencia y fecha |
+| `src/` | `base_datos.py`: genera la base SQLite desde los respaldos |
+| `requirements.txt` | Bibliotecas con versión fija |
+| `LICENSE` | Licencia MIT del código |
