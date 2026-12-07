@@ -7,6 +7,26 @@
 1. ¿Cómo se relacionan el ingreso de un país y su esperanza de vida (2023)? (Banco Mundial)
 2. ¿Dónde se concentran los puntos de salud registrados en OpenStreetMap en la Región Metropolitana? (OpenStreetMap)
 
+## Hallazgos
+
+### 1. A mayor grupo de ingreso, más años de vida: 17,7 años separan a los países de ingreso alto y bajo
+
+![Curvas de densidad de la esperanza de vida por grupo de ingreso: las curvas se desplazan a la derecha a medida que sube el ingreso, con superposición entre grupos](figures/b1_esperanza_vida_por_ingreso.png)
+
+La mediana sube en cada grupo (63,6 → 67,5 → 74,0 → 81,3 años), pero los grupos se superponen: algunos países de ingreso medio superan a otros de ingreso alto.
+
+### 2. El PIB per cápita y la esperanza de vida se asocian fuertemente (r = 0,86 en escala logarítmica)
+
+![Dispersión del PIB per cápita en escala logarítmica contra la esperanza de vida, 197 países en 2023: los puntos forman una nube creciente](figures/b2_pib_esperanza_vida.png)
+
+Las diferencias de ingreso pesan más entre países pobres. Es una correlación: no demuestra que el PIB cause por sí solo una vida más larga. Chile: 81,2 años con un PIB per cápita de 29.600 USD PPA.
+
+### 3. Tres comunas concentran casi un tercio de los puntos de salud registrados en OSM
+
+![Barras horizontales con las 10 comunas con más puntos de salud registrados: Providencia, Las Condes y Santiago encabezan, con predominio de farmacias](figures/b4_ranking_comunas.png)
+
+Providencia, Las Condes y Santiago suman el 31,8 % de los registros que declaran comuna. Más puntos registrados no equivale a mejor acceso: el 47 % de los registros no informa comuna y faltan población y distancias.
+
 ## Estructura
 
 - `notebooks/`: análisis
