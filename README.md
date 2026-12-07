@@ -64,3 +64,13 @@ Dependencias (versiones en `requirements.txt`): requests, pandas, numpy, matplot
 | © colaboradores de OpenStreetMap, vía API Overpass | Farmacias, hospitales, clínicas y consultas médicas de la RM | [ODbL 1.0](https://opendatacommons.org/licenses/odbl/) |
 
 El código del repositorio se publica bajo licencia MIT (`LICENSE`); los datos conservan la licencia de su fuente.
+
+## Equipo, contribuciones y uso de IA
+
+| Integrante | Usuario GitHub | Rol | Pull requests principales |
+|---|---|---|---|
+| María José Núñez Collao | [@mariajosenunezcollao-lang](https://github.com/mariajosenunezcollao-lang) | Estructura del repositorio, reproducibilidad y base de datos | #4 notebook reproducible y figuras · #6 base SQLite · #7 README |
+| _(integrante 2 completa su fila)_ | | | |
+| _(integrante 3 completa su fila)_ | | | |
+
+**Uso de IA generativa.** Se usó Claude (Anthropic), en Claude Code, como asistente para: configurar Git y GitHub CLI, proponer la estructura del repositorio, adaptar el notebook para leer los respaldos desde GitHub y exportar las figuras, escribir el script de la base SQLite y redactar borradores del README y de las descripciones de issues y pull requests. Los commits que tuvieron esa asistencia lo indican con `Co-Authored-By`. El análisis, las preguntas y las conclusiones provienen de la Entrega 1 del equipo; cada integrante revisó y puede explicar el código que integró.
