@@ -55,3 +55,12 @@ Dependencias (versiones en `requirements.txt`): requests, pandas, numpy, matplot
 | `src/` | `base_datos.py`: genera la base SQLite desde los respaldos |
 | `requirements.txt` | Bibliotecas con versión fija |
 | `LICENSE` | Licencia MIT del código |
+
+## Fuentes y licencias
+
+| Fuente | Datos | Licencia |
+|---|---|---|
+| Banco Mundial, World Development Indicators (API v2) | Esperanza de vida, PIB per cápita PPA, población y grupo de ingreso, 2023 | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) |
+| © colaboradores de OpenStreetMap, vía API Overpass | Farmacias, hospitales, clínicas y consultas médicas de la RM | [ODbL 1.0](https://opendatacommons.org/licenses/odbl/) |
+
+El código del repositorio se publica bajo licencia MIT (`LICENSE`); los datos conservan la licencia de su fuente.
